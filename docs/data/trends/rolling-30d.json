@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-11-27",
-  "window_start": "2026-10-29",
-  "window_end": "2026-11-27",
+  "as_of": "2026-11-30",
+  "window_start": "2026-11-01",
+  "window_end": "2026-11-30",
   "coverage": {
-    "market_sessions": 29,
+    "market_sessions": 27,
     "native_daily_days": 11,
-    "reconstructed_daily_days": 14,
-    "reconstructed_days": 4,
-    "partial_days": 4,
+    "reconstructed_daily_days": 11,
+    "reconstructed_days": 5,
+    "partial_days": 3,
     "verified_event_days": 0,
     "historical_series_start": "2025-08-01"
   },
@@ -88,192 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-10-29",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "Hawkish Fed Hold / BoC Hike / AI FCF Divergence / Energy Premium",
-      "dominant_theme_id": "fed_policy_path",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↑",
-        "rates": "↑",
-        "earnings": "→",
-        "liquidity": "→",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "2026-10-28美联储10比2维持3.75%–4.00%，两名官员主张加息",
-          "evidence": "官方政策声明确认维持利率，反对者偏向加息25bp；由此前会议预期切换为可验证已公布决议，分歧偏向通胀风险；以上均以原稿已列来源和历史时点为界，不代表后续结果已发生。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "核心通胀预期→短债政策路径→长端贴现/信用利差→AI估值",
-          "confirmation": "10月29日BEA数据与债券收益率同时间戳回应；利率高位抬升长期AI投资项目的折现率，PCE与GDP将决定债券是否重新计价。",
-          "invalidation": "如后续通胀及增长显著转弱，当前加息倾向可能降温；核心通胀预期→短债政策路径→长端贴现/信用利差→AI估值",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "2026-10-28加拿大央行加息25基点至2.50%，明确关注能源通胀外溢",
-          "evidence": "加拿大央行公开提高隔夜利率目标至2.5%，并公布货币政策报告；由会前预测变为真实加息；是否再加息仍取决于数据；以上均以原稿已列来源和历史时点为界，不代表后续结果已发生。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "能源进口成本→央行反应函数→CAD/短端利率→房地产与消费融资",
-          "confirmation": "加拿大通胀扩散数据和央行下次措辞；加拿大2年期债券、CAD及房贷成本会重新反映通胀约束，不能从一次加息推出完整周期。",
-          "invalidation": "油价回落且核心通胀保持低位将削弱连续加息依据；能源进口成本→央行反应函数→CAD/短端利率→房地产与消费融资",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "2026-10-28 Microsoft与Alphabet季报显示AI云增长和自由现金流显著分化",
-          "evidence": "Microsoft Azure +48%且拥有正自由现金流；Alphabet Google Cloud +103%但据Reuters披露FCF为负90.7亿美元。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "AI资本支出→净现金流/融资需求→信用利差→大型科技与半导体估值",
-          "confirmation": "后续完整现金流量表及资本支出指引，次日美股现金市场价格发现。",
-          "invalidation": "如果高投入持续带来高可分配现金流且融资条件改善，负面情景减弱。",
-          "source_mode": "reconstructed_daily"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "AI Capex Scrutiny / Strong Growth / Sticky Inflation",
-      "dominant_theme_id": "ai_earnings",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↑",
-        "rates": "↓",
-        "earnings": "↓",
-        "liquidity": "→",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "10月29日AI资本开支回报再定价：纳指跌1.37%，Amazon及Intel盘后承压",
-          "evidence": "Alphabet业绩与云基础设施支出争议打压科技权重；Amazon和Intel财报后延续压力；公司现金流与指引而非单纯收入增速成为AI估值约束。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "事件/财务/政策信号→现金流或通胀预期→利率及信用贴现→股票相对估值",
-          "confirmation": "下一交易时段观察相应现货及期货、行业宽度和利率的同步程度。",
-          "invalidation": "若后续权威数据推翻相关方向性信号，应及时修正情景判断。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "10月29日美国GDP强劲但9月PCE通胀仍高，利率与风险偏好信号分化",
-          "evidence": "BEA公布Q3实际GDP年化+3.4%；PCE同比仍居高位，10Y收益率反而回落；需用债券实际收盘及股市板块验证政策反应。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "事件/财务/政策信号→现金流或通胀预期→利率及信用贴现→股票相对估值",
-          "confirmation": "下一交易时段观察相应现货及期货、行业宽度和利率的同步程度。",
-          "invalidation": "若后续权威数据推翻相关方向性信号，应及时修正情景判断。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "10月29日ECB维持政策、能源地缘供给风险仍未消退",
-          "evidence": "ECB未加息但承认能源通胀风险；Brent结算114.88美元，外交接触与实际供给仍有距离；通胀抬升和利差扩张同时压缩欧洲融资条件。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "事件/财务/政策信号→现金流或通胀预期→利率及信用贴现→股票相对估值",
-          "confirmation": "下一交易时段观察相应现货及期货、行业宽度和利率的同步程度。",
-          "invalidation": "若后续权威数据推翻相关方向性信号，应及时修正情景判断。",
-          "source_mode": "reconstructed_daily"
-        }
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "AI Cash-Return Repricing · Oil Supply Premium · Defensive Duration Bid",
-      "dominant_theme_id": "market_structure",
-      "signals": {
-        "growth": "→",
-        "inflation": "↑",
-        "rates": "↓",
-        "earnings": "↓",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "2026-10-30美股科技重挫，Nasdaq -2.86%、SOX约-7.20%",
-          "evidence": "10月30日纳指收于25,437.00点、下跌2.86%；芯片板块指数单日下跌约7.20%，个股Intel下跌近28.6%，科技股抛压集中。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "AI建设投入与折旧↑→可分配自由现金流↓→估值倍数压缩→SOX/Nasdaq与企业信用敏感性↑",
-          "confirmation": "11月2日现金开盘市场广度持续恶化、相关发行利差扩大且企业自由现金流指引下修。",
-          "invalidation": "真实财报盈利质量改善、项目现金生成领先投入增速，且科技股反弹伴随市场广度改善。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "2026-10-30油价上行：12月Brent结算117.64美元并出现新的油轮安全报道",
-          "evidence": "10月30日12月Brent合约结算每桶117.64美元、上涨2.4%，WTI结算104.12美元；路透报道油轮附近爆炸，并转述武装组织的攻击声明。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "海运安全担忧→油轮费率/实际供给风险→Brent/WTI ↑→通胀补偿和企业利润率压力 ↑",
-          "confirmation": "政府和独立航运数据确认设施损害、船舶绕行或保费上升，且同到期合约跨周保持高价。",
-          "invalidation": "确认油运正常、设施未受实质影响或外交进展经多方验证使风险溢价回落。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "2026-10-30美国Q3雇佣成本指数上涨0.8%，Fed/BoC/BoJ政策路径分化",
-          "evidence": "美国第三季度雇佣成本指数环比上涨0.8%，工资上涨0.7%；10月28日美联储维持政策利率，加拿大央行加息25bp至2.50%，日本央行维持1.25%。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "工资与能源通胀→政策终点利率预期→FX及主权收益率→融资成本和股票久期敏感性",
-          "confirmation": "各央行正式会议记录及下期官方通胀和就业读数，与短端利率真实交易变化相匹配。",
-          "invalidation": "随后官方数据明显转弱且政策委员会明确改变路径，或相关利差在真实市场不再扩大。",
-          "source_mode": "reconstructed_daily"
-        }
-      ]
-    },
     {
       "date": "2026-11-01",
       "source_mode": "reconstructed_daily",
@@ -1641,15 +1455,15 @@
     {
       "date": "2026-11-23",
       "source_mode": "objective_market_reconstruction",
-      "regime_code": "unavailable",
-      "regime_label": "Insufficient data",
+      "regime_code": "risk_on",
+      "regime_label": "Risk-On",
       "dominant_theme_id": "growth_duration_rotation",
       "signals": {
         "growth": "↑",
         "inflation": "→",
         "rates": "→",
         "earnings": "↑",
-        "liquidity": "?",
+        "liquidity": "→",
         "geopolitics": "↓"
       },
       "catalysts": [
@@ -1694,7 +1508,7 @@
         }
       ],
       "data_quality": {
-        "status": "partial",
+        "status": "complete",
         "available_driver_count": 3,
         "available_series": [
           "NASDAQCOM",
@@ -1703,26 +1517,25 @@
           "DGS2",
           "DGS10",
           "DCOILBRENTEU",
+          "DTWEXBGS",
           "BAMLH0A0HYM2"
         ],
-        "missing_series": [
-          "DTWEXBGS"
-        ],
+        "missing_series": [],
         "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
       }
     },
     {
       "date": "2026-11-24",
       "source_mode": "objective_market_reconstruction",
-      "regime_code": "unavailable",
-      "regime_label": "Insufficient data",
+      "regime_code": "neutral",
+      "regime_label": "Neutral",
       "dominant_theme_id": "growth_duration_rotation",
       "signals": {
         "growth": "→",
         "inflation": "↑",
         "rates": "→",
         "earnings": "↓",
-        "liquidity": "?",
+        "liquidity": "→",
         "geopolitics": "→"
       },
       "catalysts": [
@@ -1753,21 +1566,21 @@
           "rank": 2
         },
         {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move +0.66%",
-          "evidence": "DCOILBRENTEU +0.66%",
-          "market_bias": "risk_off",
+          "theme_id": "usd_financial_conditions",
+          "theme_label": "USD Financial Conditions",
+          "category": "liquidity_credit",
+          "title": "Broad USD daily move -0.03%",
+          "evidence": "DTWEXBGS -0.03%",
+          "market_bias": "risk_on",
           "importance_level": 3,
           "importance": "★★★",
-          "transmission": "Oil ↑ → inflation expectations ↑ → rates pressure ↑",
+          "transmission": "USD ↓ → global conditions ease",
           "source_mode": "objective_market_reconstruction",
           "rank": 3
         }
       ],
       "data_quality": {
-        "status": "partial",
+        "status": "complete",
         "available_driver_count": 3,
         "available_series": [
           "NASDAQCOM",
@@ -1776,11 +1589,10 @@
           "DGS2",
           "DGS10",
           "DCOILBRENTEU",
+          "DTWEXBGS",
           "BAMLH0A0HYM2"
         ],
-        "missing_series": [
-          "DTWEXBGS"
-        ],
+        "missing_series": [],
         "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
       }
     },
@@ -1795,7 +1607,7 @@
         "inflation": "?",
         "rates": "↓",
         "earnings": "↓",
-        "liquidity": "?",
+        "liquidity": "→",
         "geopolitics": "?"
       },
       "catalysts": [
@@ -1848,11 +1660,11 @@
           "VIXCLS",
           "DGS2",
           "DGS10",
+          "DTWEXBGS",
           "BAMLH0A0HYM2"
         ],
         "missing_series": [
-          "DCOILBRENTEU",
-          "DTWEXBGS"
+          "DCOILBRENTEU"
         ],
         "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
       }
@@ -1862,38 +1674,124 @@
       "source_mode": "objective_market_reconstruction",
       "regime_code": "unavailable",
       "regime_label": "Insufficient data",
-      "dominant_theme_id": "equity_risk_appetite",
+      "dominant_theme_id": "growth_duration_rotation",
       "signals": {
-        "growth": "?",
+        "growth": "↑",
+        "inflation": "?",
+        "rates": "↑",
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "theme_id": "growth_duration_rotation",
+          "theme_label": "Growth / Duration Rotation",
+          "category": "earnings_ai_semis",
+          "title": "Nasdaq relative to S&P 500 +0.71pp",
+          "evidence": "NASDAQCOM +2.31% vs SP500 +1.60%",
+          "market_bias": "risk_on",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "Growth leadership strengthens",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 1
+        },
+        {
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "US 10Y moves +9.0bp",
+          "evidence": "DGS10 +9.0bp",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 2
+        },
+        {
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
+          "title": "US 2Y moves +8.0bp",
+          "evidence": "DGS2 +8.0bp",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "2Y ↑ → policy path reprices tighter",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 3
+        }
+      ],
+      "data_quality": {
+        "status": "partial",
+        "available_driver_count": 3,
+        "available_series": [
+          "NASDAQCOM",
+          "SP500",
+          "VIXCLS",
+          "DGS2",
+          "DGS10",
+          "DTWEXBGS",
+          "BAMLH0A0HYM2"
+        ],
+        "missing_series": [
+          "DCOILBRENTEU"
+        ],
+        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "source_mode": "objective_market_reconstruction",
+      "regime_code": "unavailable",
+      "regime_label": "Insufficient data",
+      "dominant_theme_id": "growth_duration_rotation",
+      "signals": {
+        "growth": "↑",
         "inflation": "?",
         "rates": "?",
-        "earnings": "?",
+        "earnings": "↑",
         "liquidity": "?",
         "geopolitics": "?"
       },
       "catalysts": [
         {
+          "theme_id": "growth_duration_rotation",
+          "theme_label": "Growth / Duration Rotation",
+          "category": "earnings_ai_semis",
+          "title": "Nasdaq relative to S&P 500 +0.80pp",
+          "evidence": "NASDAQCOM +1.45% vs SP500 +0.65%",
+          "market_bias": "risk_on",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "Growth leadership strengthens",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 1
+        },
+        {
           "theme_id": "equity_risk_appetite",
           "theme_label": "Equity Risk Appetite",
           "category": "growth_macro",
-          "title": "Nasdaq daily move +2.31%",
-          "evidence": "NASDAQCOM +2.31% vs prior close",
+          "title": "Nasdaq daily move +1.45%",
+          "evidence": "NASDAQCOM +1.45% vs prior close",
           "market_bias": "risk_on",
           "importance_level": 3,
           "importance": "★★★",
           "transmission": "Equity move → risk appetite / duration repricing",
           "source_mode": "objective_market_reconstruction",
-          "rank": 1
+          "rank": 2
         }
       ],
       "data_quality": {
         "status": "partial",
-        "available_driver_count": 1,
+        "available_driver_count": 2,
         "available_series": [
-          "NASDAQCOM"
+          "NASDAQCOM",
+          "SP500"
         ],
         "missing_series": [
-          "SP500",
           "VIXCLS",
           "DGS2",
           "DGS10",
@@ -1921,6 +1819,18 @@
     {
       "date": "2026-11-23",
       "from": "Weekend Event Risk / 市场休市后等待流动性重定价",
+      "to": "Risk-On",
+      "dominant_theme_id": "growth_duration_rotation"
+    },
+    {
+      "date": "2026-11-24",
+      "from": "Risk-On",
+      "to": "Neutral",
+      "dominant_theme_id": "growth_duration_rotation"
+    },
+    {
+      "date": "2026-11-25",
+      "from": "Neutral",
       "to": "Insufficient data",
       "dominant_theme_id": "growth_duration_rotation"
     }
@@ -1930,9 +1840,9 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 20,
+      "days_in_top3": 18,
       "best_rank": 1,
-      "first_seen": "2026-10-29",
+      "first_seen": "2026-11-01",
       "last_seen": "2026-11-21",
       "latest_rank": null,
       "state": "Resolved",
@@ -1946,9 +1856,9 @@
       "theme_id": "market_structure",
       "theme_label": "Market Structure",
       "category": "market_structure",
-      "days_in_top3": 13,
+      "days_in_top3": 12,
       "best_rank": 1,
-      "first_seen": "2026-10-31",
+      "first_seen": "2026-11-02",
       "last_seen": "2026-11-19",
       "latest_rank": null,
       "state": "Resolved",
@@ -1962,30 +1872,13 @@
       "theme_id": "fed_policy_path",
       "theme_label": "Fed Policy Path",
       "category": "central_banks_fiscal",
-      "days_in_top3": 10,
+      "days_in_top3": 8,
       "best_rank": 1,
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-25",
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-11-27",
       "latest_rank": null,
       "state": "Persistent",
-      "latest_transmission": "2Y ↓ → policy path reprices easier",
-      "source_modes": [
-        "native_daily",
-        "objective_market_reconstruction",
-        "reconstructed_daily"
-      ]
-    },
-    {
-      "theme_id": "energy_inflation",
-      "theme_label": "Energy Inflation",
-      "category": "geopolitics_energy",
-      "days_in_top3": 9,
-      "best_rank": 1,
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-11-24",
-      "latest_rank": null,
-      "state": "Escalating",
-      "latest_transmission": "Oil ↑ → inflation expectations ↑ → rates pressure ↑",
+      "latest_transmission": "2Y ↑ → policy path reprices tighter",
       "source_modes": [
         "native_daily",
         "objective_market_reconstruction",
@@ -1998,14 +1891,30 @@
       "category": "inflation_rates",
       "days_in_top3": 8,
       "best_rank": 1,
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-11-25",
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-11-27",
       "latest_rank": null,
-      "state": "Persistent",
-      "latest_transmission": "10Y ↓ → discount rate eases",
+      "state": "Escalating",
+      "latest_transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
       "source_modes": [
         "native_daily",
         "objective_market_reconstruction",
+        "reconstructed_daily"
+      ]
+    },
+    {
+      "theme_id": "energy_inflation",
+      "theme_label": "Energy Inflation",
+      "category": "geopolitics_energy",
+      "days_in_top3": 7,
+      "best_rank": 1,
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-11-22",
+      "latest_rank": null,
+      "state": "Resolved",
+      "latest_transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
+      "source_modes": [
+        "native_daily",
         "reconstructed_daily"
       ]
     },
@@ -2029,13 +1938,13 @@
       "theme_id": "growth_duration_rotation",
       "theme_label": "Growth / Duration Rotation",
       "category": "earnings_ai_semis",
-      "days_in_top3": 3,
+      "days_in_top3": 5,
       "best_rank": 1,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-25",
-      "latest_rank": null,
-      "state": "New",
-      "latest_transmission": "Long-duration growth underperforms",
+      "last_seen": "2026-11-30",
+      "latest_rank": 1,
+      "state": "Escalating",
+      "latest_transmission": "Growth leadership strengthens",
       "source_modes": [
         "objective_market_reconstruction"
       ]
@@ -2049,7 +1958,7 @@
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-24",
       "latest_rank": null,
-      "state": "Persistent",
+      "state": "Resolved",
       "latest_transmission": "Credit spreads wider → funding conditions tighten",
       "source_modes": [
         "native_daily",
@@ -2062,11 +1971,11 @@
       "theme_label": "Equity Risk Appetite",
       "category": "growth_macro",
       "days_in_top3": 2,
-      "best_rank": 1,
+      "best_rank": 2,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-27",
-      "latest_rank": 1,
-      "state": "New",
+      "last_seen": "2026-11-30",
+      "latest_rank": 2,
+      "state": "Persistent",
       "latest_transmission": "Equity move → risk appetite / duration repricing",
       "source_modes": [
         "objective_market_reconstruction"
@@ -2081,7 +1990,7 @@
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-22",
       "latest_rank": null,
-      "state": "Persistent",
+      "state": "Resolved",
       "latest_transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
       "source_modes": [
         "reconstructed_daily"
@@ -2096,39 +2005,57 @@
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
       "latest_rank": null,
-      "state": "New",
+      "state": "Resolved",
       "latest_transmission": "Volatility ↓ → event premium eases",
+      "source_modes": [
+        "objective_market_reconstruction"
+      ]
+    },
+    {
+      "theme_id": "usd_financial_conditions",
+      "theme_label": "USD Financial Conditions",
+      "category": "liquidity_credit",
+      "days_in_top3": 1,
+      "best_rank": 3,
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "latest_rank": null,
+      "state": "Resolved",
+      "latest_transmission": "USD ↓ → global conditions ease",
       "source_modes": [
         "objective_market_reconstruction"
       ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "equity_risk_appetite",
-    "theme_label": "Equity Risk Appetite",
-    "as_of": "2026-11-27",
+    "theme_id": "growth_duration_rotation",
+    "theme_label": "Growth / Duration Rotation",
+    "as_of": "2026-11-30",
     "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-11-27",
+        "as_of": "2026-11-30",
         "source_mode": "objective_market_reconstruction",
-        "change": "+2.31%"
+        "change": "+1.45%"
+      },
+      {
+        "series_id": "SP500",
+        "label": "S&P 500",
+        "as_of": "2026-11-30",
+        "source_mode": "objective_market_reconstruction",
+        "change": "+0.65%"
       }
     ],
     "diverging": [],
     "unavailable": [
-      {
-        "series_id": "SP500",
-        "label": "S&P 500"
-      },
       {
         "series_id": "VIXCLS",
         "label": "VIX"
       }
     ],
     "expectation_basis": "Thematic conditional comparison; not a verified causal attribution.",
-    "interpretation_note": "1 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
+    "interpretation_note": "2 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
     "what_would_flip_it": "A material reversal in the key confirming assets."
   },
   "series": {
@@ -2138,14 +2065,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 26184.72
-        },
-        {
-          "date": "2026-10-30",
-          "value": 25437.0
-        },
         {
           "date": "2026-11-02",
           "value": 25164.36
@@ -2221,6 +2140,10 @@
         {
           "date": "2026-11-27",
           "value": 24129.5
+        },
+        {
+          "date": "2026-11-30",
+          "value": 24479.21
         }
       ]
     },
@@ -2230,14 +2153,6 @@
       "source": "S&P Dow Jones Indices via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 7720.39
-        },
-        {
-          "date": "2026-10-30",
-          "value": 7580.07
-        },
         {
           "date": "2026-11-02",
           "value": 7541.4
@@ -2309,6 +2224,14 @@
         {
           "date": "2026-11-25",
           "value": 7182.78
+        },
+        {
+          "date": "2026-11-27",
+          "value": 7297.49
+        },
+        {
+          "date": "2026-11-30",
+          "value": 7344.73
         }
       ]
     },
@@ -2318,14 +2241,6 @@
       "source": "CBOE via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 17.2
-        },
-        {
-          "date": "2026-10-30",
-          "value": 19.42
-        },
         {
           "date": "2026-11-02",
           "value": 21.15
@@ -2401,6 +2316,10 @@
         {
           "date": "2026-11-26",
           "value": 26.8
+        },
+        {
+          "date": "2026-11-27",
+          "value": 23.81
         }
       ]
     },
@@ -2410,14 +2329,6 @@
       "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 4.61
-        },
-        {
-          "date": "2026-10-30",
-          "value": 4.56
-        },
         {
           "date": "2026-11-02",
           "value": 4.59
@@ -2485,6 +2396,10 @@
         {
           "date": "2026-11-25",
           "value": 4.61
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.69
         }
       ]
     },
@@ -2494,14 +2409,6 @@
       "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 4.98
-        },
-        {
-          "date": "2026-10-30",
-          "value": 4.94
-        },
         {
           "date": "2026-11-02",
           "value": 4.91
@@ -2569,6 +2476,10 @@
         {
           "date": "2026-11-25",
           "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
         }
       ]
     },
@@ -2578,14 +2489,6 @@
       "source": "U.S. EIA via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 115.28
-        },
-        {
-          "date": "2026-10-30",
-          "value": 120.15
-        },
         {
           "date": "2026-11-02",
           "value": 107.39
@@ -2663,14 +2566,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-10-29",
-          "value": 121.7361
-        },
-        {
-          "date": "2026-10-30",
-          "value": 121.6656
-        },
-        {
           "date": "2026-11-02",
           "value": 121.3702
         },
@@ -2725,6 +2620,22 @@
         {
           "date": "2026-11-20",
           "value": 123.5978
+        },
+        {
+          "date": "2026-11-23",
+          "value": 124.0404
+        },
+        {
+          "date": "2026-11-24",
+          "value": 123.9998
+        },
+        {
+          "date": "2026-11-25",
+          "value": 124.1034
+        },
+        {
+          "date": "2026-11-27",
+          "value": 123.9881
         }
       ]
     },
@@ -2734,14 +2645,6 @@
       "source": "ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-10-29",
-          "value": 3.26
-        },
-        {
-          "date": "2026-10-30",
-          "value": 3.44
-        },
         {
           "date": "2026-11-02",
           "value": 3.43
@@ -2817,17 +2720,23 @@
         {
           "date": "2026-11-26",
           "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
         }
       ]
     }
   },
   "monthly_coverage": {
     "month": "2026-11",
-    "through": "2026-11-27",
-    "expected_days": 27,
-    "present_days": 26,
+    "through": "2026-11-30",
+    "expected_days": 30,
+    "present_days": 27,
     "missing_dates": [
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-28",
+      "2026-11-29"
     ],
     "unclassified_dates": [
       "2026-11-01",
@@ -2849,38 +2758,37 @@
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
-      "2026-11-23",
-      "2026-11-24",
       "2026-11-25",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
-    "unknown_signal_cells": 12,
+    "unknown_signal_cells": 9,
     "price_proxy_dates": [],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-11-27",
+      "last_observation": "2026-11-30",
       "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-30",
       "source": "S&P Dow Jones Indices via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-11-26",
+      "last_observation": "2026-11-27",
       "source": "CBOE via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-27",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-11-25",
+      "last_observation": "2026-11-27",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -2890,12 +2798,12 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DTWEXBGS": {
-      "last_observation": "2026-11-20",
+      "last_observation": "2026-11-27",
       "source": "Federal Reserve via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "BAMLH0A0HYM2": {
-      "last_observation": "2026-11-26",
+      "last_observation": "2026-11-27",
       "source": "ICE BofA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     }
