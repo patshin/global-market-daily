@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-11-25",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "data_cutoff_sgt": "2026-11-25 10:39 SGT",
+  "data_cutoff_et": "2026-11-24 21:39 EST",
+  "last_updated": "2026-12-02T12:19:46+08:00",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-11-25T09:00:00+08:00",
+    "started_at_sgt": "2026-12-02T12:19:46+08:00",
+    "research_cutoff_sgt": "2026-12-02T12:19:46+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "历史补档信息截止为原回执分钟级截点（不代表恢复原稿），实际独立研究时间见research_cutoff_sgt。"
+  },
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "sources_path": "data/sources/2026-11-25.json",
+  "comparison_basis": "前一已完成实际交易日同口径数值；历史原始信号卡未恢复，不能将周末视为新增市场收盘。",
+  "thesis": "科技股回吐与Dell、HP实际业绩分化。消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+  "dominant_narrative": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。 11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+  "market_regime": {
+    "growth": {
+      "state": "↓ 需求与市场表现需交叉验证",
+      "evidence": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation": {
+      "state": "↑ 能源成本变化",
+      "evidence": "2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "rates": {
+      "state": "↓ 官方曲线重定价",
+      "evidence": "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+      "sources": [
+        "S08"
+      ]
+    },
+    "earnings": {
+      "state": "↓ 盈利与估值分化",
+      "evidence": "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "liquidity": {
+      "state": "↑ 风险定价变化",
+      "evidence": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "geopolitics": {
+      "state": "→ 供需与政策事件风险",
+      "evidence": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "overall": {
+      "state": "Mixed / 科技分化与国内需求韧性",
+      "evidence": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。 11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7,201.09",
+      "change_1d": "-0.50%",
+      "change_5d": "-1.90%",
+      "signal": "↓ 下行",
+      "driver": "同一现金指数收盘，上一实际交易日2026-11-23及五交易日前2026-11-17比较；消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "status": "现金收盘；1D=2026-11-23，5D=2026-11-17；无节假日或周末虚构收盘",
+      "as_of": "2026-11-24 16:00 EST",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "23,733.54",
+      "change_1d": "-1.48%",
+      "change_5d": "-2.45%",
+      "signal": "↓ 下行",
+      "driver": "同一现金指数收盘，上一实际交易日2026-11-23及五交易日前2026-11-17比较；消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "status": "现金收盘；1D=2026-11-23，5D=2026-11-17；无节假日或周末虚构收盘",
+      "as_of": "2026-11-24 16:00 EST",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "50,018.70",
+      "change_1d": "+0.85%",
+      "change_5d": "-1.46%",
+      "signal": "↑ 上行",
+      "driver": "同一现金指数收盘，上一实际交易日2026-11-23及五交易日前2026-11-17比较；消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "status": "现金收盘；1D=2026-11-23，5D=2026-11-17；无节假日或周末虚构收盘",
+      "as_of": "2026-11-24 16:00 EST",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2,684.94",
+      "change_1d": "+0.57%",
+      "change_5d": "-0.63%",
+      "signal": "↑ 上行",
+      "driver": "同一现金指数收盘，上一实际交易日2026-11-23及五交易日前2026-11-17比较；消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "status": "现金收盘；1D=2026-11-23，5D=2026-11-17；无节假日或周末虚构收盘",
+      "as_of": "2026-11-24 16:00 EST",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "US Treasury 3M par yield",
+      "level": "4.36%",
+      "change_1d": "-1bp",
+      "change_5d": "+3bp",
+      "signal": "↓ 利率下行",
+      "driver": "财政部固定期限par yield；日变与五个实际债券交易日变化以bp计，不与盘中成交收益率混算。期限3M反映相应融资成本或久期风险。",
+      "status": "官方历史日终观察；1D=2026-11-23，5D=2026-11-17；非盘中实时价",
+      "as_of": "2026-11-24 US Treasury official daily par yield curve",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "US Treasury 2Y par yield",
+      "level": "4.63%",
+      "change_1d": "+0bp",
+      "change_5d": "-17bp",
+      "signal": "→ 持平",
+      "driver": "财政部固定期限par yield；日变与五个实际债券交易日变化以bp计，不与盘中成交收益率混算。期限2Y反映相应融资成本或久期风险。",
+      "status": "官方历史日终观察；1D=2026-11-23，5D=2026-11-17；非盘中实时价",
+      "as_of": "2026-11-24 US Treasury official daily par yield curve",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "US Treasury 5Y par yield",
+      "level": "4.69%",
+      "change_1d": "-5bp",
+      "change_5d": "-21bp",
+      "signal": "↓ 利率下行",
+      "driver": "财政部固定期限par yield；日变与五个实际债券交易日变化以bp计，不与盘中成交收益率混算。期限5Y反映相应融资成本或久期风险。",
+      "status": "官方历史日终观察；1D=2026-11-23，5D=2026-11-17；非盘中实时价",
+      "as_of": "2026-11-24 US Treasury official daily par yield curve",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "US Treasury 10Y par yield",
+      "level": "4.91%",
+      "change_1d": "-1bp",
+      "change_5d": "-19bp",
+      "signal": "↓ 利率下行",
+      "driver": "财政部固定期限par yield；日变与五个实际债券交易日变化以bp计，不与盘中成交收益率混算。期限10Y反映相应融资成本或久期风险。",
+      "status": "官方历史日终观察；1D=2026-11-23，5D=2026-11-17；非盘中实时价",
+      "as_of": "2026-11-24 US Treasury official daily par yield curve",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "US Treasury 30Y par yield",
+      "level": "5.30%",
+      "change_1d": "+1bp",
+      "change_5d": "-16bp",
+      "signal": "↑ 利率上行",
+      "driver": "财政部固定期限par yield；日变与五个实际债券交易日变化以bp计，不与盘中成交收益率混算。期限30Y反映相应融资成本或久期风险。",
+      "status": "官方历史日终观察；1D=2026-11-23，5D=2026-11-17；非盘中实时价",
+      "as_of": "2026-11-24 US Treasury official daily par yield curve",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "26.36",
+      "change_1d": "-0.26pts",
+      "change_5d": "+0.90pts",
+      "signal": "↓ 波动回落",
+      "driver": "CBOE VIX同指数历史观察；以指数点而非百分比度量变化，不能据指数直接推断做市商Gamma或特定仓位。",
+      "status": "历史同指数现金交易日观察；1D=2026-11-23，5D=2026-11-17；排除非正常假日观察",
+      "as_of": "2026-11-24 CBOE VIX reported session close",
+      "sources": [
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "asset": "ICE Brent futures",
+      "level": "91.40 USD/bbl",
+      "change_1d": "+2.27%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "↑ 能源风险",
+      "driver": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。 五交易日同合约历史链缺口明确披露。",
+      "status": "Brent及WTI近月结算",
+      "as_of": "2026-11-24 reported futures settlement",
+      "sources": [
+        "S09"
+      ]
+    },
+    {
+      "asset": "NYMEX WTI futures",
+      "level": "82.05 USD/bbl",
+      "change_1d": "+2.35%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "↑ 能源风险",
+      "driver": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。 五交易日同合约历史链缺口明确披露。",
+      "status": "Brent及WTI近月结算",
+      "as_of": "2026-11-24 reported futures settlement",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_5d_coverage": {
+      "available": 10,
+      "total": 12,
+      "ratio": 0.8333333333333334
+    },
+    "explicit_gaps": [
+      "两油同一交割月的五交易日完整结算链未核实；不进行连续主力合约跨月拼接。",
+      "历史价格采用可追溯已完成交易日观察；不能证明原始时点页面和后续修订完全一致。"
+    ]
+  },
+  "what_changed": [
+    {
+      "yesterday": "前一可比较的正常现金盘为2026-11-23：标普500 7,237.17，纳指 24,089.56；周末及假日无新正常结算。",
+      "today": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+      "why": "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "yesterday": "2026-11-23 10Y 4.92%，VIX 26.62",
+      "today": "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "why": "用同口径收益率和真实已公布宏观事件判断折现及增长约束；不是对未来利率决定的断言。",
+      "sources": [
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "2026-11-25 科技股回吐与Dell、HP实际业绩分化",
+      "status": "Confirmed / observation before cutoff",
+      "event_time_et": "2026-11-24 16:00 EST",
+      "event_time_sgt": "2026-11-25 05:00 SGT",
+      "importance": "★★★★★",
+      "direction": "双向风险与条件验证",
+      "what_happened": "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+      "what_changed": "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。 需将观测到的成交与因果推断分开，不能把条件性预期当作已经发生的事实。",
+      "why_it_matters": "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。 该因素通过盈利预期、风险溢价与融资折现共同影响不同久期资产。",
+      "transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "S&P 500",
+        "Russell 2000",
+        "CBOE VIX"
+      ],
+      "confirmation": "下一完整现金盘中观察科技与小盘是否同向、波动率是否确认；以实际成交和公司公告验证，而非只看盘前。",
+      "invalidation": "若后续真实现金流、融资条款及市场广度与当前判断背离，则取消单一事件解释并重新审视驱动。",
+      "theme_id": "ai_financing_rates",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "2026-11-25 宏观增长与政策利率的可核约束",
+      "status": "Confirmed / observation before cutoff",
+      "event_time_et": "2026-11-24 16:00 EST",
+      "event_time_sgt": "2026-11-25 05:00 SGT",
+      "importance": "★★★★",
+      "direction": "双向风险与条件验证",
+      "what_happened": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+      "what_changed": "本期从已完成交易日曲线及当时可用宏观数据出发，不把尚未发布的实际值提前计入。美国消费情绪和硬件财报相对强弱不同；未确认中国、日本、欧元区和加拿大当天新政，不从指数轮动推定政策落地。",
+      "why_it_matters": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 利率与需求方向共同决定远期现金流折现，需区分数据意外与已被计价的变化。",
+      "transmission": "宏观实际数据与预期差→短端政策路径→长端期限溢价→美元融资与风险资产",
+      "affected_assets": [
+        "US Treasury 2Y par yield",
+        "US Treasury 10Y par yield",
+        "S&P 500"
+      ],
+      "confirmation": "核对下一官方经济数据与同日2Y、10Y变化，若增长和收益率同向则进一步区分实际利率与通胀预期。",
+      "invalidation": "如果官方数据转弱但长端收益率继续上升，需重新评估期限溢价、供给压力和通胀因素，避免单线归因。",
+      "theme_id": "fed_policy_path",
+      "sources": [
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "2026-11-25 原油供给风险与需求约束的交叉验证",
+      "status": "Confirmed / observation before cutoff",
+      "event_time_et": "2026-11-24 16:00 EST",
+      "event_time_sgt": "2026-11-25 05:00 SGT",
+      "importance": "★★★★",
+      "direction": "双向风险与条件验证",
+      "what_happened": "2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+      "what_changed": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。 当前保留报道结算的日期和合约基准，不用换月价差虚构五日回报。",
+      "why_it_matters": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。 能源价格通过输入性成本与通胀预期影响利润率和真实利率，需以实物供给验证。",
+      "transmission": "运输与供给预期→同合约油价→通胀和企业成本→利率与风险资产估值",
+      "affected_assets": [
+        "ICE Brent futures",
+        "NYMEX WTI futures",
+        "US Treasury 10Y par yield"
+      ],
+      "confirmation": "检查实际原油装运、库存和下一同交割月结算，确认涨跌是否与真实供给变化而非仅新闻情绪相符。",
+      "invalidation": "若运输与库存证据未显示实质短缺且同合约油价回落，应削弱供给溢价持续扩大的解释。",
+      "theme_id": "geopolitics_oil_fx",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "已核事实及条件性研判",
+      "summary": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。 11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "paragraphs": [
+        "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+        "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。",
+        "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "已核事实及条件性研判",
+      "summary": "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。",
+      "paragraphs": [
+        "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。 Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "reported": [
+        {
+          "id": "DELL-Q3 FY27",
+          "company": "Dell Technologies",
+          "ticker": "DELL",
+          "period": "Q3 FY27",
+          "status": "Released",
+          "release_date": "2026-11-24",
+          "release_time_et": "2026-11-24 16:30 EST（公告或电话会窗口）",
+          "release_time_sgt": "2026-11-25 05:30 SGT（公告或电话会窗口）",
+          "market_session": "US after market / issuer results",
+          "key_takeaway": "服务器相关收入高增长与经营现金流改善为硬件需求提供证据，需看后续交付及毛利率。",
+          "metrics": [
+            {
+              "metric": "Revenue",
+              "actual": "$54.9bn",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "+103% YoY",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "公司公布"
+            },
+            {
+              "metric": "GAAP EPS",
+              "actual": "$8.82",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "+287% YoY",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "稀释"
+            },
+            {
+              "metric": "Non-GAAP EPS",
+              "actual": "$9.45",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "+265% YoY",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "调整后"
+            },
+            {
+              "metric": "Operating cash flow",
+              "actual": "$4.5bn",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "未确认上期同比",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "经营活动现金流"
+            }
+          ],
+          "guidance": [
+            {
+              "metric": "FY27 revenue guidance",
+              "current": "$202.0bn",
+              "previous_or_consensus": "未核实上一版同口径指引",
+              "change": "+78% YoY",
+              "interpretation": "全年预期，非已实现营收"
+            }
+          ],
+          "market_reaction": {
+            "session": "截止日前最后可确认的交易时段",
+            "move": "尚无法可靠确认同一财报发布后单股回报；不将行业指数作为单股反应",
+            "as_of": "2026-11-25"
+          },
+          "one_offs": "公司GAAP与调整后EPS须分开理解。",
+          "read_through": [
+            {
+              "asset": "AI infrastructure / suppliers",
+              "implication": "服务器相关收入高增长与经营现金流改善为硬件需求提供证据，需看后续交付及毛利率。"
+            },
+            {
+              "asset": "Nasdaq Composite",
+              "implication": "需核对盈利兑现与折现率的共同变化，不用行业指数替代个股盈利。"
+            }
+          ],
+          "sources": [
+            "S11"
+          ]
+        },
+        {
+          "id": "HPQ-Q4 FY26",
+          "company": "HP Inc.",
+          "ticker": "HPQ",
+          "period": "Q4 FY26",
+          "status": "Released",
+          "release_date": "2026-11-24",
+          "release_time_et": "2026-11-24 16:30 EST（公告或电话会窗口）",
+          "release_time_sgt": "2026-11-25 05:30 SGT（公告或电话会窗口）",
+          "market_session": "US after market / issuer results",
+          "key_takeaway": "PC及外设现金流与AI服务器业务盈利不可直接等同。",
+          "metrics": [
+            {
+              "metric": "Revenue",
+              "actual": "$16.0bn",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "+9.3% YoY",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "公司季度营收"
+            },
+            {
+              "metric": "GAAP EPS",
+              "actual": "$0.84",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "同比持平",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "GAAP"
+            },
+            {
+              "metric": "Non-GAAP EPS",
+              "actual": "$0.83",
+              "consensus": "尚无法可靠确认历史一致预期",
+              "previous_or_yoy": "-10.8% YoY",
+              "surprise": "未确认一致预期，不计算超预期",
+              "notes": "调整后"
+            }
+          ],
+          "guidance": [],
+          "market_reaction": {
+            "session": "截止日前最后可确认的交易时段",
+            "move": "尚无法可靠确认同一财报发布后单股回报；不将行业指数作为单股反应",
+            "as_of": "2026-11-25"
+          },
+          "one_offs": "报告包含关税退款相关影响，未核实每项金额，不作精确剔除。",
+          "read_through": [
+            {
+              "asset": "AI infrastructure / suppliers",
+              "implication": "PC及外设现金流与AI服务器业务盈利不可直接等同。"
+            },
+            {
+              "asset": "Nasdaq Composite",
+              "implication": "需核对盈利兑现与折现率的共同变化，不用行业指数替代个股盈利。"
+            }
+          ],
+          "sources": [
+            "S12"
+          ]
+        }
+      ],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "已核事实及条件性研判",
+      "summary": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "paragraphs": [
+        "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+        "增长与通胀须结合实际公布日和政策期望差分析，未核实的一致预期不作数值替代。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "已核事实及条件性研判",
+      "summary": "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "paragraphs": [
+        "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+        "财政部固定期限收益率不是央行利率决定；Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。"
+      ],
+      "tables": [],
+      "sources": [
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "已核事实及条件性研判",
+      "summary": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+      "paragraphs": [
+        "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+        "仅依据有时间戳的市场报道，未确认实际供应损失时保留条件性情景，避免用未证实新闻推断产量。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "已核事实及条件性研判",
+      "summary": "美国消费情绪和硬件财报相对强弱不同；未确认中国、日本、欧元区和加拿大当天新政，不从指数轮动推定政策落地。",
+      "paragraphs": [
+        "美国消费情绪和硬件财报相对强弱不同；未确认中国、日本、欧元区和加拿大当天新政，不从指数轮动推定政策落地。",
+        "未取得截至本期截点的其他地区独立政策公告，不把后续公布内容提前写入。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "已核事实及条件性研判",
+      "summary": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+      "paragraphs": [
+        "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+        "未取得新的官方指数成分调整或权重生效公告；现有指数涨跌并不证明调整发生。比较纳指与Russell的相对变化反映成长与广度差异。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "证据缺口／未取得独立完整历史明细",
+      "summary": "跨资产资金行为以可核价格和波动率为辅助，净流量证据缺口明确保留。",
+      "paragraphs": [
+        "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。",
+        "截至本期截点未取得可靠的机构实际资金净流量及账户持仓原始明细，不将价格上行等同于资金净流入。Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "证据缺口／未取得独立完整历史明细",
+      "summary": "缺少可比的当期ETF一级市场实际净申赎明细，保留缺口。",
+      "paragraphs": [
+        "ETF成交价格与一级市场净申赎不同；在没有可核申赎量、基金份额和原始来源的情况下，不写具体资金金额。消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "证据缺口／未取得独立完整历史明细",
+      "summary": "VIX 26.36，反映波动率指数观察，而非具体期权仓位。",
+      "paragraphs": [
+        "2026-11-24 VIX 26.36，同指数较前一实际交易日变化-0.26点。没有可靠的Gamma、到期集中度及盘中期权明细，不能把波动指数直接转成仓位。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S07"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "已核事实及条件性研判",
+      "summary": "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+      "paragraphs": [
+        "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+        "1D和5D以同期限财政部曲线及实际债券交易日为基准；政策决定、市场收益率和公司融资成本须分开。"
+      ],
+      "tables": [
+        {
+          "title": "美国财政部固定期限日终曲线（bp变化）",
+          "headers": [
+            "期限",
+            "水平",
+            "1D",
+            "5D",
+            "观察日"
+          ],
+          "rows": [
+            [
+              "US Treasury 3M par yield",
+              "4.36%",
+              "-1bp",
+              "+3bp",
+              "2026-11-24"
+            ],
+            [
+              "US Treasury 2Y par yield",
+              "4.63%",
+              "+0bp",
+              "-17bp",
+              "2026-11-24"
+            ],
+            [
+              "US Treasury 5Y par yield",
+              "4.69%",
+              "-5bp",
+              "-21bp",
+              "2026-11-24"
+            ],
+            [
+              "US Treasury 10Y par yield",
+              "4.91%",
+              "-1bp",
+              "-19bp",
+              "2026-11-24"
+            ],
+            [
+              "US Treasury 30Y par yield",
+              "5.30%",
+              "+1bp",
+              "-16bp",
+              "2026-11-24"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        "S08"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "已核事实及条件性研判",
+      "summary": "2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+      "paragraphs": [
+        "2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。",
+        "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+        "五日同合约完整链缺失，明确标记尚无法可靠确认，不使用跨合约差价。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "已核事实及条件性研判",
+      "summary": "Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。",
+      "paragraphs": [
+        "Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。",
+        "除有原始发行、承诺或完成文件佐证外，不将计划融资金额解释为已到账资金。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "已核事实及条件性研判",
+      "summary": "科技股回吐与Dell、HP实际业绩分化；11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。",
+      "paragraphs": [
+        "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。",
+        "美国消费情绪和硬件财报相对强弱不同；未确认中国、日本、欧元区和加拿大当天新政，不从指数轮动推定政策落地。",
+        "本节仅纳入截至所列信息截止之前的事实；事件发生时间与来源后续回读时间分别标识。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "已核事实及条件性研判",
+      "summary": "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+      "paragraphs": [
+        "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。",
+        "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+        "下一可核观察：美国10月个人收入及PCE物价数据（2026-11-25 21:30 SGT）。对结果不做提前填值，以后续官方实际数据和完整市场观察验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "↓ 需求与市场表现需交叉验证",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "以真实需求/就业信息为主，价格为补充证据，不能将股指变化等同实际GDP。",
+      "evidence": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↑ 能源成本变化",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "能源供需和核心价格应分别观察；本期原油波动会改变短期输入成本预期。",
+      "evidence": "2026-11-24原油期货报道结算：Brent 91.40美元/桶（+2.27%），WTI 82.05美元/桶（+2.35%）。Brent及WTI近月结算。 Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。",
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↓ 官方曲线重定价",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "按财政部固定期限数据比较前一交易日，识别利率与盈利估值是否相互抵消。",
+      "evidence": "财政部2026-11-24固定期限收益率：2Y 4.63%（+0bp），10Y 4.91%（-1bp），30Y 5.30%；2s10s +28bp，曲线同口径比较。",
+      "sources": [
+        "S08"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↓ 盈利与估值分化",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "盈利修正以已公布公司公告、指导及现金流为条件，股价仅反映市场定价。",
+      "evidence": "11月24日纳指回落、道指与小盘相对走强。Dell Q3 FY27收入549亿美元、同比增长103%，GAAP EPS 8.82美元；HP Q4收入160亿美元、同比增长9.3%，非GAAP EPS同比下降约10.8%。",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↑ 风险定价变化",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "VIX变化用于评估保护需求和不确定性；不据此假设ETF净申赎或账户仓位。",
+      "evidence": "2026-11-24美国现金盘：标普500 7,201.09（-0.50%），纳指 23,733.54（-1.48%），道指 50,018.70（+0.85%），Russell 2000 2,684.94（+0.57%），VIX 26.36。 Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "→ 供需与政策事件风险",
+      "yesterday": "前一日同口径状态未恢复原始信号卡；参考上一交易时段",
+      "change_reason": "地缘事件的价格反应与实物损失并非同义，只有来源可靠的装运、库存和政策文件可确认。",
+      "evidence": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。",
+      "sources": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    }
+  },
+  "scenario_matrix": {
+    "base_case": {
+      "label": "Base｜当前分化延续",
+      "probability": "50%（条件情景主观权重，不是统计预测）",
+      "trigger": "后续官方数据未出现足以改变需求或政策路径的意外",
+      "expected_market_reaction": "当前股债相对定价可能整固，油价对供给消息保持敏感。",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "US Treasury 10Y par yield",
+        "ICE Brent futures"
+      ],
+      "what_confirms_it": "收益率与信用条件保持可解释，下一现金盘没有出现广谱异常。",
+      "what_invalidates_it": "宏观意外或融资条款明显收紧且价格广泛重新定价。"
+    },
+    "bull_case": {
+      "label": "Bull｜增长与融资条件共同改善",
+      "probability": "25%（条件情景主观权重，不是统计预测）",
+      "trigger": "真实订单、盈利或就业韧性得到确认，通胀和融资利率不过度上升",
+      "expected_market_reaction": "权益市场风险溢价可能缓和，小盘和科技同步改善。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "CBOE VIX"
+      ],
+      "what_confirms_it": "广度扩大、VIX和实际融资条款共同改善。",
+      "what_invalidates_it": "反弹仍集中于个别权重或实际融资成本继续上行。"
+    },
+    "bear_case": {
+      "label": "Bear｜融资或能源冲击重新加剧",
+      "probability": "25%（条件情景主观权重，不是统计预测）",
+      "trigger": "官方通胀或油运供应证据令实际利率、信用风险进一步上升",
+      "expected_market_reaction": "长久期成长股与弱现金流企业估值受压，波动率可能增加。",
+      "assets_most_sensitive": [
+        "CBOE VIX",
+        "US Treasury 2Y par yield",
+        "ICE Brent futures"
+      ],
+      "what_confirms_it": "实际利差扩大、油价同合约上涨和股权广度恶化交叉出现。",
+      "what_invalidates_it": "实物供应改善、利率回落并伴随实际经营现金流上修。"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美国10月个人收入及PCE物价数据",
+      "date": "2026-11-25",
+      "sgt": "2026-11-25 21:30 SGT",
+      "et": "2026-11-25 08:30 EST",
+      "consensus": "尚无法可靠确认当时一致预期（开市类事件不适用）",
+      "previous": "以上文已公布实际数据或上次正常现金盘作为比较基准",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S13"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "2026-11-25 AI盈利兑现与融资条件错配风险",
+      "why_not_fully_priced": "Dell营业现金流45亿美元，为AI服务器收入质量提供可观测证据；HP盈利增速与收入增速不一致，产业链不宜使用统一估值假设。 单次股票价格反应不能揭示客户付款及全部债务期限结构。",
+      "trigger": "后续真实披露的订单取消、现金回收延迟或融资条款恶化",
+      "transmission": "算力投资与现金流→债务及权益融资→贴现率与科技估值",
+      "first_asset": "Nasdaq Composite / AI supply chain",
+      "theme_id": "ai_financing_rates",
+      "lifecycle_state": "active",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "risk": "2026-11-25 增长韧性与通胀导致利率路径错配风险",
+      "why_not_fully_priced": "Conference Board美国11月消费者信心指数103.3，前值91.9；现况分项132.8，预期83.6。今晚PCE和GDP数据仍待发布，不能预填实际值。 尚无法确定下一次数据的意外和实际政策反应。",
+      "trigger": "官方数据发布后短端与长端重新定价且美元融资压力增强",
+      "transmission": "需求与价格→政策利率预期→长端收益率→资产融资成本",
+      "first_asset": "US Treasury 2Y / 10Y",
+      "theme_id": "fed_policy_path",
+      "lifecycle_state": "active",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "sources": [
+        "S08",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "risk": "2026-11-25 原油运输及库存扰动带来的输入性成本风险",
+      "why_not_fully_priced": "Brent与WTI反弹，运输供给风险仍可扰动核心通胀以外的价格预期；暂无独立证据表明所有供给受影响。 没有完整同合约远期曲线和实际装运损失证据，不能定量断言供给缺口。",
+      "trigger": "可核实的实物供给、运输量或库存意外改变当前供需判断",
+      "transmission": "原油实物供需→通胀预期和投入成本→利润率与国债利率",
+      "first_asset": "Brent / WTI",
+      "theme_id": "geopolitics_oil_fx",
+      "lifecycle_state": "active",
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美国10月个人收入及PCE物价数据",
+    "date": "2026-11-25",
+    "sgt": "2026-11-25 21:30 SGT",
+    "et": "2026-11-25 08:30 EST",
+    "consensus": "尚无法可靠确认当时一致预期（开市类事件不适用）",
+    "previous": "以上文已公布实际数据或上次正常现金盘作为比较基准",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "sources": [
+      "S13"
+    ],
+    "status": "Confirmed upcoming / no actual at cutoff",
+    "why_it_matters": "消费信心反弹、算力硬件财报与股价分化提示从总量AI交易转向收入、利润率、融资现金流逐项核验。 该事件将提供后续可观测的需求、盈利或流动性确认。",
+    "first_market": "ES/NQ、美国2Y/10Y、VIX；如为财报同时观察发行人现金流和相关产业链",
+    "bull_interpretation": "新数据支持真实需求、价格压力不进一步增加且广度改善，风险偏好修复的解释增强。",
+    "bear_interpretation": "若实际需求走弱或价格压力推升收益率，科技及小盘面临融资和折现双重压力。",
+    "watch_first": [
+      "核对官方事件实际发布值及时间，再与当时可获得的前值和真实一致预期比较。",
+      "检查下一完整现金盘标普、纳指与Russell相对表现及VIX，并以财政部同期限曲线验证风险定价。",
+      "核查Brent/WTI同交割月结算、能源装运和公司融资实际完成情况；若未获可靠数据保留缺口。"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-02T12:19:46+08:00",
+    "historical_cutoff_sgt": "2026-11-25 10:39 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "原始当日正式发布缺失，本次由2026-12-02回读原始发布和历史交易数据重新生成，非原生日报。",
+      "原恢复回执存在或记录了历史截止时间，但并未取得完整可验证候选；将原回执时间向下取整至分钟，避免使用后续事实。",
+      "历史原始网页、实时交易快照、净申赎、期权及全部地区原始扫描无法复原；不对缺失项虚构数字。",
+      "两油5D同交割月数据缺口明确保留；原始行情页面版本和后续修订差异不可确认。"
+    ]
+  }
+}

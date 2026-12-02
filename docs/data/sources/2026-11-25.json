@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-11-25",
+  "retrieved_at": "2026-12-02T12:19:46+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "US stock indexes finished on 2026-11-24",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211948828.html",
+      "published_at": "2026-11-24",
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "Four major US cash indices on actual trading day",
+      "confidence": "Medium-High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S02",
+      "source_name": "FRED / S&P Dow Jones Indices",
+      "source_title": "S&P 500 daily observations",
+      "source_url": "https://fred.stlouisfed.org/data/SP500",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official historical series",
+      "used_for": "SPX same series historical 1D/5D",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S03",
+      "source_name": "FRED / Nasdaq",
+      "source_title": "NASDAQ Composite daily observations",
+      "source_url": "https://fred.stlouisfed.org/data/NASDAQCOM",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official historical series",
+      "used_for": "Nasdaq same series history",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S04",
+      "source_name": "Yahoo Finance / DJI",
+      "source_title": "Dow Jones Industrial Average daily closes",
+      "source_url": "https://finance.yahoo.com/quote/%5EDJI/history/?frequency=1d",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "Dow same index historical closes",
+      "confidence": "Medium-High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S05",
+      "source_name": "Yahoo Finance / Russell",
+      "source_title": "Russell 2000 daily closes",
+      "source_url": "https://finance.yahoo.com/quote/%5ERUT/history/?p=%5ERUT",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "Russell same index historical closes",
+      "confidence": "Medium-High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S06",
+      "source_name": "Yahoo Finance / CBOE",
+      "source_title": "VIX daily observations",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "CBOE VIX completed cash-session observation; holiday not treated as normal close",
+      "confidence": "Medium-High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S07",
+      "source_name": "FRED / CBOE",
+      "source_title": "CBOE Volatility Index daily data",
+      "source_url": "https://fred.stlouisfed.org/data/VIXCLS",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official historical series",
+      "used_for": "Historical VIX observation",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S08",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&field_tdr_date_value_month=202611&type=daily_treasury_yield_curve",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official government",
+      "used_for": "Fixed-maturity historical Treasury curve; 1D and 5D in basis points",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S09",
+      "source_name": "Reuters",
+      "source_title": "Oil settles up $2 amid shipping risk",
+      "source_url": "https://www.investing.com/news/commodities-news/oil-holds-near-threemonth-low-as-rising-supply-offsets-hormuz-threat-5046916",
+      "published_at": "2026-11-24",
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "Reported futures settlements and source basis",
+      "confidence": "Medium-High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S10",
+      "source_name": "Conference Board",
+      "source_title": "November Consumer Confidence",
+      "source_url": "https://www.conference-board.org/topics/consumer-confidence/?os=dioCDbCxO1a",
+      "published_at": "2026-11-24",
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official release",
+      "used_for": "November headline and component values",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S11",
+      "source_name": "Dell IR SEC filing",
+      "source_title": "Dell Technologies Delivers Third Quarter Fiscal 2027 Financial Results",
+      "source_url": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm",
+      "published_at": "2026-11-24",
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official issuer",
+      "used_for": "Revenue, EPS, operating cash flow, FY27 guidance",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S12",
+      "source_name": "HP IR",
+      "source_title": "HP Reports Fiscal 2026 Full-Year and Fourth-Quarter Results",
+      "source_url": "https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--Reports-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-Announces-Dividend-Increase/default.aspx",
+      "published_at": "2026-11-24",
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official issuer",
+      "used_for": "HP quarterly revenue and earnings",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    },
+    {
+      "id": "S13",
+      "source_name": "BEA",
+      "source_title": "Personal Income and Outlays September 2026 / next release schedule",
+      "source_url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "published_at": null,
+      "retrieved_at": "2026-12-02T12:19:46+08:00",
+      "tier": "Official government",
+      "used_for": "November 25 8:30 ET personal income and outlays release",
+      "confidence": "High",
+      "historical_availability_note": "补档时回读该原始日期的公开资料；只采用历史截点以前发生的事件及已完成交易日的观察值。没有恢复原始网页快照，不声称恢复了当日行情页面或无修订数据版本。"
+    }
+  ]
+}
