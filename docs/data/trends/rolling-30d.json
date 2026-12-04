@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-02",
-  "window_start": "2026-11-03",
-  "window_end": "2026-12-02",
+  "as_of": "2026-12-03",
+  "window_start": "2026-11-04",
+  "window_end": "2026-12-03",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 12,
+    "native_daily_days": 11,
     "reconstructed_daily_days": 18,
-    "reconstructed_days": 0,
-    "partial_days": 0,
+    "reconstructed_days": 1,
+    "partial_days": 1,
     "verified_event_days": 0,
     "historical_series_start": "2025-08-01"
   },
@@ -88,68 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-03",
-      "source_mode": "native_daily",
-      "regime_code": "unclassified",
-      "regime_label": "Oil Relief / AI ROI Repricing / US Macro Resilience",
-      "dominant_theme_id": "ai_earnings",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↓",
-        "rates": "↓",
-        "earnings": "→",
-        "liquidity": "↓",
-        "geopolitics": "↓"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "11月2日Brent结算暴跌7.6%但美股纳指仍跌1.07%：地缘缓和预期与AI折价分离",
-          "evidence": "Reuters和Financial Times确认11月2日Brent期货跌7.6%收104.77美元，WTI跌7.4%收96.46美元；美股当日标普收跌0.51%，纳指跌1.07%，道指则升0.41%。卡塔尔调停仍停留在外交草案阶段，未证实霍尔木兹海运恢复。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "谈判预期→原油风险溢价回落→通胀/久期压力下降；AI自由现金流疑虑→纳指估值与信用受压。",
-          "confirmation": "核对11月3日实物流量、航运保费与同期限Brent继续回落，同时观察纳指广度及高收益融资价差是否稳定。",
-          "invalidation": "若草案谈判受挫、航道持续受阻导致油价迅速反弹，或AI企业资本回报在公司级现金流证据下显著改善。",
-          "source_mode": "native_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "11月2日Apple与Palantir强劲财报仍未消除AI资金回报和成本风险",
-          "evidence": "Apple披露当季总营收约1144.8亿美元、EPS 2.10美元，下一财季毛利率预计降至45%–46%；Palantir披露Q3营收23.1亿美元同比增长约96%，并将Q4收入展望指向26.49亿–26.53亿美元。两家公司需求强，但持续资本效率、利润率与客户合同期限仍有可验证不确定性。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "收入确认→营收预期改善，但成本/折旧/资本投入上升→现金转换率变化→估值和信用融资差异扩大。",
-          "confirmation": "复核正式财报收入、毛利率、经营现金流、指引与盘后交易量，比较供应链及融资密集型标的的次日开盘表现。",
-          "invalidation": "如果公司正式现金流和完整指引证明此前成本担忧过度，且广泛AI板块信用利差收敛，盈利分化观点应降权。",
-          "source_mode": "native_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "11月2日ISM制造业55.5确认扩张，11月3日JOLTS与AMD财报仍待公布",
-          "evidence": "美国ISM官方于11月2日公布10月制造业PMI55.5（上月54.5）、新订单55.5、价格75.2（上月77.9）。11月3日即将发布的JOLTS为美国劳动力需求的下一项可验证读数，AMD则计划美股盘后公布Q3结果；上述未来事件在本次截止时间均无结果。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "订单及成本数据→联储政策预期→美元/2Y与10Y收益率；AMD财报→AI供应链盈利质量和科技指数。",
-          "confirmation": "按官方时刻核验JOLTS职位空缺及裁员分项，AMD报告后再核对营收指引、订单及资本成本，不能用事前共识补成实际值。",
-          "invalidation": "若JOLTS数据与市场路径无显著对应，或AMD指引与跨供应商现货需求冲突，必须降低事件驱动解释权重。",
-          "source_mode": "native_daily"
-        }
-      ]
-    },
     {
       "date": "2026-11-04",
       "source_mode": "native_daily",
@@ -1947,6 +1885,53 @@
           "source_mode": "native_daily"
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "source_mode": "objective_market_reconstruction",
+      "regime_code": "unavailable",
+      "regime_label": "Insufficient data",
+      "dominant_theme_id": "equity_risk_appetite",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "theme_id": "equity_risk_appetite",
+          "theme_label": "Equity Risk Appetite",
+          "category": "growth_macro",
+          "title": "Nasdaq daily move +0.34%",
+          "evidence": "NASDAQCOM +0.34% vs prior close",
+          "market_bias": "risk_on",
+          "importance_level": 3,
+          "importance": "★★★",
+          "transmission": "Equity move → risk appetite / duration repricing",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 1
+        }
+      ],
+      "data_quality": {
+        "status": "partial",
+        "available_driver_count": 1,
+        "available_series": [
+          "NASDAQCOM"
+        ],
+        "missing_series": [
+          "SP500",
+          "VIXCLS",
+          "DGS2",
+          "DGS10",
+          "DCOILBRENTEU",
+          "DTWEXBGS",
+          "BAMLH0A0HYM2"
+        ],
+        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
+      }
     }
   ],
   "regime_transitions": [
@@ -2009,6 +1994,12 @@
       "from": "Mixed / 中国PMI边际改善与能源不确定性",
       "to": "Selective risk-on / 科技修复与利率约束",
       "dominant_theme_id": "market_structure"
+    },
+    {
+      "date": "2026-12-03",
+      "from": "Selective risk-on / 科技反弹与能源利率逆风",
+      "to": "Insufficient data",
+      "dominant_theme_id": "equity_risk_appetite"
     }
   ],
   "persistent_themes": [
@@ -2016,11 +2007,11 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 19,
+      "days_in_top3": 18,
       "best_rank": 1,
-      "first_seen": "2026-11-03",
+      "first_seen": "2026-11-04",
       "last_seen": "2026-12-02",
-      "latest_rank": 1,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
       "source_modes": [
@@ -2036,8 +2027,8 @@
       "best_rank": 1,
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-02",
-      "latest_rank": 3,
-      "state": "Escalating",
+      "latest_rank": null,
+      "state": "Persistent",
       "latest_transmission": "运输与供给预期→同合约油价→通胀和企业成本→利率与风险资产估值",
       "source_modes": [
         "native_daily",
@@ -2068,8 +2059,8 @@
       "best_rank": 1,
       "first_seen": "2026-11-08",
       "last_seen": "2026-12-02",
-      "latest_rank": 2,
-      "state": "Escalating",
+      "latest_rank": null,
+      "state": "Persistent",
       "latest_transmission": "宏观实际数据与预期差→短端政策路径→长端期限溢价→美元融资与风险资产",
       "source_modes": [
         "native_daily",
@@ -2153,40 +2144,50 @@
       "source_modes": [
         "reconstructed_daily"
       ]
+    },
+    {
+      "theme_id": "equity_risk_appetite",
+      "theme_label": "Equity Risk Appetite",
+      "category": "growth_macro",
+      "days_in_top3": 1,
+      "best_rank": 1,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "latest_rank": 1,
+      "state": "New",
+      "latest_transmission": "Equity move → risk appetite / duration repricing",
+      "source_modes": [
+        "objective_market_reconstruction"
+      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "ai_earnings",
-    "theme_label": "AI / Earnings",
-    "as_of": "2026-12-02",
+    "theme_id": "equity_risk_appetite",
+    "theme_label": "Equity Risk Appetite",
+    "as_of": "2026-12-03",
     "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-01 16:00 EST",
-        "source_mode": "native_daily",
-        "change": "+1.31%"
-      },
-      {
-        "series_id": "SP500",
-        "label": "S&P 500",
-        "as_of": "2026-12-01 16:00 EST",
-        "source_mode": "native_daily",
-        "change": "+0.81%"
-      },
-      {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-01 CBOE VIX reported session close",
-        "source_mode": "native_daily",
-        "change": "-2.70pts"
+        "as_of": "2026-12-03",
+        "source_mode": "objective_market_reconstruction",
+        "change": "+0.34%"
       }
     ],
     "diverging": [],
-    "unavailable": [],
-    "expectation_basis": "Explicit leading catalyst: 双向风险与条件验证",
-    "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
-    "what_would_flip_it": "若后续真实现金流、融资条款及市场广度与当前判断背离，则取消单一事件解释并重新审视驱动。"
+    "unavailable": [
+      {
+        "series_id": "SP500",
+        "label": "S&P 500"
+      },
+      {
+        "series_id": "VIXCLS",
+        "label": "VIX"
+      }
+    ],
+    "expectation_basis": "Thematic conditional comparison; not a verified causal attribution.",
+    "interpretation_note": "1 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
+    "what_would_flip_it": "A material reversal in the key confirming assets."
   },
   "series": {
     "NASDAQCOM": {
@@ -2195,10 +2196,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 25372.01
-        },
         {
           "date": "2026-11-04",
           "value": 25736.51
@@ -2278,6 +2275,10 @@
         {
           "date": "2026-12-02",
           "value": 24689.01
+        },
+        {
+          "date": "2026-12-03",
+          "value": 24773.02
         }
       ]
     },
@@ -2287,10 +2288,6 @@
       "source": "S&P Dow Jones Indices via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 7568.92
-        },
         {
           "date": "2026-11-04",
           "value": 7688.62
@@ -2379,10 +2376,6 @@
       "source": "CBOE via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 20.83
-        },
         {
           "date": "2026-11-04",
           "value": 16.61
@@ -2476,10 +2469,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-11-03",
-          "value": 4.61
-        },
-        {
           "date": "2026-11-04",
           "value": 4.58
         },
@@ -2564,10 +2553,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-11-03",
-          "value": 4.95
-        },
-        {
           "date": "2026-11-04",
           "value": 4.9
         },
@@ -2651,10 +2636,6 @@
       "source": "U.S. EIA via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 107.03
-        },
         {
           "date": "2026-11-04",
           "value": 91.84
@@ -2744,10 +2725,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-03",
-          "value": 121.8084
-        },
-        {
           "date": "2026-11-04",
           "value": 121.3983
         },
@@ -2819,10 +2796,6 @@
       "source": "ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-03",
-          "value": 3.4
-        },
         {
           "date": "2026-11-04",
           "value": 3.32
@@ -2912,18 +2885,20 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-02",
-    "expected_days": 2,
-    "present_days": 2,
+    "through": "2026-12-03",
+    "expected_days": 3,
+    "present_days": 3,
     "missing_dates": [],
-    "unclassified_dates": [],
-    "unknown_signal_cells": 0,
+    "unclassified_dates": [
+      "2026-12-03"
+    ],
+    "unknown_signal_cells": 6,
     "price_proxy_dates": [],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-02",
+      "last_observation": "2026-12-03",
       "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
