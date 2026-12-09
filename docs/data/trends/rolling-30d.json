@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-07",
-  "window_start": "2026-11-08",
-  "window_end": "2026-12-07",
+  "as_of": "2026-12-08",
+  "window_start": "2026-11-09",
+  "window_end": "2026-12-08",
   "coverage": {
     "market_sessions": 28,
-    "native_daily_days": 7,
+    "native_daily_days": 6,
     "reconstructed_daily_days": 18,
-    "reconstructed_days": 3,
-    "partial_days": 3,
+    "reconstructed_days": 4,
+    "partial_days": 4,
     "verified_event_days": 0,
     "historical_series_start": "2025-08-01"
   },
@@ -88,68 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-08",
-      "source_mode": "native_daily",
-      "regime_code": "unclassified",
-      "regime_label": "Gulf Blockade / AI Cash-Return / Strong Jobs & Treasury Supply",
-      "dominant_theme_id": "geopolitics_energy",
-      "signals": {
-        "growth": "→",
-        "inflation": "↑",
-        "rates": "↑",
-        "earnings": "→",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "geopolitics_energy",
-          "theme_label": "Geopolitics / Energy",
-          "category": "geopolitics_energy",
-          "title": "11月7日美军阿曼湾货船封锁执法提升海湾油流与保险风险溢价",
-          "evidence": "美国中央司令部称11月7日对一艘试图突破对伊朗封锁的圣基茨籍商业货船实施打击并使其失能；Reuters和AP分别报道官方声明。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "阿曼湾封锁执法→海运及保险风险溢价→原油实际可运能力→通胀预期/美债收益率→科技与信用估值。",
-          "confirmation": "以船舶AIS、港口装船、保险费用和下一次同合约油价结算交叉验证；不以未经核实的油轮说法计算停运规模。",
-          "invalidation": "若独立海事通报显示航运未受新增阻断，或正常通航证据确立，则事件溢价可能减弱。",
-          "source_mode": "native_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "11月7日伯克希尔三季度经营利润同比降6%，同时回购96亿美元股份",
-          "evidence": "伯克希尔第三季经营利润127.1亿美元、同比-6%；季度股票回购96亿美元。Geico及保险承保弱，而BNSF/能源贡献提升。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "保险承保下降+回购扩大→BRK估值锚和资本配置→防御/现金流资产相对表现，观察周一正式股价反应。",
-          "confirmation": "观察下周一BRK.B相对SPX、分部保险指标与信用/现金配置变化；不伪造周末股价。",
-          "invalidation": "如果宏观及承保业务后续改善仍不如预期，回购不能单独支撑永久溢价。",
-          "source_mode": "native_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "强劲10月美国非农后，11月9日580亿美元3年期国债拍卖与10日CPI形成下一轮资金成本测试",
-          "evidence": "BLS于11月6日公布10月非农新增165,000、失业率4.1%；Treasury于11月4日公告三年、十年、三十年再融资规模分别为580/420/250亿美元，尚未拍卖。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "非农强→政策与收益率路径重估→拍卖尾差/期限溢价→AI项目贷款定价、SOXX和纳指。",
-          "confirmation": "2026-11-10 02:00 SGT后核对财政部3Y中标利率、bid-to-cover、间接投标与尾差，再结合同口径收益率与科技相对表现。",
-          "invalidation": "若真实拍卖需求稳健、CPI确认通胀降温且AI建设项目现金流改善，收益率压力不一定继续。",
-          "source_mode": "native_daily"
-        }
-      ]
-    },
     {
       "date": "2026-11-09",
       "source_mode": "native_daily",
@@ -1793,7 +1731,7 @@
       "signals": {
         "growth": "↓",
         "inflation": "?",
-        "rates": "?",
+        "rates": "→",
         "earnings": "↓",
         "liquidity": "?",
         "geopolitics": "?"
@@ -1813,6 +1751,19 @@
           "rank": 1
         },
         {
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "HY OAS moves +8.0bp",
+          "evidence": "BAMLH0A0HYM2 +8.0bp",
+          "market_bias": "risk_off",
+          "importance_level": 3,
+          "importance": "★★★",
+          "transmission": "Credit spreads wider → funding conditions tighten",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 2
+        },
+        {
           "theme_id": "equity_risk_appetite",
           "theme_label": "Equity Risk Appetite",
           "category": "growth_macro",
@@ -1823,17 +1774,64 @@
           "importance": "★★★",
           "transmission": "Equity move → risk appetite / duration repricing",
           "source_mode": "objective_market_reconstruction",
-          "rank": 2
+          "rank": 3
         }
       ],
       "data_quality": {
         "status": "partial",
-        "available_driver_count": 2,
+        "available_driver_count": 3,
         "available_series": [
           "NASDAQCOM",
-          "SP500"
+          "SP500",
+          "VIXCLS",
+          "DGS2",
+          "DGS10",
+          "BAMLH0A0HYM2"
         ],
         "missing_series": [
+          "DCOILBRENTEU",
+          "DTWEXBGS"
+        ],
+        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "source_mode": "objective_market_reconstruction",
+      "regime_code": "unavailable",
+      "regime_label": "Insufficient data",
+      "dominant_theme_id": "equity_risk_appetite",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "theme_id": "equity_risk_appetite",
+          "theme_label": "Equity Risk Appetite",
+          "category": "growth_macro",
+          "title": "Nasdaq daily move +0.84%",
+          "evidence": "NASDAQCOM +0.84% vs prior close",
+          "market_bias": "risk_on",
+          "importance_level": 3,
+          "importance": "★★★",
+          "transmission": "Equity move → risk appetite / duration repricing",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 1
+        }
+      ],
+      "data_quality": {
+        "status": "partial",
+        "available_driver_count": 1,
+        "available_series": [
+          "NASDAQCOM"
+        ],
+        "missing_series": [
+          "SP500",
           "VIXCLS",
           "DGS2",
           "DGS10",
@@ -1918,12 +1916,12 @@
       "theme_id": "energy_inflation",
       "theme_label": "Energy Inflation",
       "category": "geopolitics_energy",
-      "days_in_top3": 15,
+      "days_in_top3": 14,
       "best_rank": 1,
-      "first_seen": "2026-11-08",
+      "first_seen": "2026-11-09",
       "last_seen": "2026-12-02",
       "latest_rank": null,
-      "state": "Persistent",
+      "state": "Resolved",
       "latest_transmission": "运输与供给预期→同合约油价→通胀和企业成本→利率与风险资产估值",
       "source_modes": [
         "native_daily",
@@ -1934,9 +1932,9 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 15,
+      "days_in_top3": 14,
       "best_rank": 1,
-      "first_seen": "2026-11-08",
+      "first_seen": "2026-11-09",
       "last_seen": "2026-12-04",
       "latest_rank": null,
       "state": "Persistent",
@@ -1956,7 +1954,7 @@
       "first_seen": "2026-11-10",
       "last_seen": "2026-12-02",
       "latest_rank": null,
-      "state": "Persistent",
+      "state": "Resolved",
       "latest_transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
       "source_modes": [
         "native_daily",
@@ -1997,22 +1995,6 @@
       ]
     },
     {
-      "theme_id": "geopolitics_energy",
-      "theme_label": "Geopolitics / Energy",
-      "category": "geopolitics_energy",
-      "days_in_top3": 3,
-      "best_rank": 1,
-      "first_seen": "2026-11-08",
-      "last_seen": "2026-11-20",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-      "source_modes": [
-        "native_daily",
-        "reconstructed_daily"
-      ]
-    },
-    {
       "theme_id": "growth_duration_rotation",
       "theme_label": "Growth / Duration Rotation",
       "category": "earnings_ai_semis",
@@ -2020,11 +2002,28 @@
       "best_rank": 1,
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-07",
-      "latest_rank": 1,
-      "state": "New",
+      "latest_rank": null,
+      "state": "Escalating",
       "latest_transmission": "Long-duration growth underperforms",
       "source_modes": [
         "objective_market_reconstruction"
+      ]
+    },
+    {
+      "theme_id": "credit_conditions",
+      "theme_label": "Credit Conditions",
+      "category": "liquidity_credit",
+      "days_in_top3": 3,
+      "best_rank": 2,
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-07",
+      "latest_rank": null,
+      "state": "Persistent",
+      "latest_transmission": "Credit spreads wider → funding conditions tighten",
+      "source_modes": [
+        "native_daily",
+        "objective_market_reconstruction",
+        "reconstructed_daily"
       ]
     },
     {
@@ -2043,19 +2042,18 @@
       ]
     },
     {
-      "theme_id": "credit_conditions",
-      "theme_label": "Credit Conditions",
-      "category": "liquidity_credit",
+      "theme_id": "equity_risk_appetite",
+      "theme_label": "Equity Risk Appetite",
+      "category": "growth_macro",
       "days_in_top3": 2,
-      "best_rank": 2,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-16",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "日本GDP与能源进口→日债政策预期→USDJPY及日股→亚太风险资产",
+      "best_rank": 1,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "latest_rank": 1,
+      "state": "New",
+      "latest_transmission": "Equity move → risk appetite / duration repricing",
       "source_modes": [
-        "native_daily",
-        "reconstructed_daily"
+        "objective_market_reconstruction"
       ]
     },
     {
@@ -2074,6 +2072,21 @@
       ]
     },
     {
+      "theme_id": "geopolitics_energy",
+      "theme_label": "Geopolitics / Energy",
+      "category": "geopolitics_energy",
+      "days_in_top3": 2,
+      "best_rank": 3,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-20",
+      "latest_rank": null,
+      "state": "Resolved",
+      "latest_transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
+      "source_modes": [
+        "reconstructed_daily"
+      ]
+    },
+    {
       "theme_id": "volatility_event_risk",
       "theme_label": "Volatility / Event Risk",
       "category": "market_structure",
@@ -2087,52 +2100,34 @@
       "source_modes": [
         "objective_market_reconstruction"
       ]
-    },
-    {
-      "theme_id": "equity_risk_appetite",
-      "theme_label": "Equity Risk Appetite",
-      "category": "growth_macro",
-      "days_in_top3": 1,
-      "best_rank": 2,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "latest_rank": 2,
-      "state": "New",
-      "latest_transmission": "Equity move → risk appetite / duration repricing",
-      "source_modes": [
-        "objective_market_reconstruction"
-      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "growth_duration_rotation",
-    "theme_label": "Growth / Duration Rotation",
-    "as_of": "2026-12-07",
-    "confirming": [],
-    "diverging": [
+    "theme_id": "equity_risk_appetite",
+    "theme_label": "Equity Risk Appetite",
+    "as_of": "2026-12-08",
+    "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-07",
+        "as_of": "2026-12-08",
         "source_mode": "objective_market_reconstruction",
-        "change": "-1.49%"
-      },
-      {
-        "series_id": "SP500",
-        "label": "S&P 500",
-        "as_of": "2026-12-07",
-        "source_mode": "objective_market_reconstruction",
-        "change": "-1.02%"
+        "change": "+0.84%"
       }
     ],
+    "diverging": [],
     "unavailable": [
+      {
+        "series_id": "SP500",
+        "label": "S&P 500"
+      },
       {
         "series_id": "VIXCLS",
         "label": "VIX"
       }
     ],
     "expectation_basis": "Thematic conditional comparison; not a verified causal attribution.",
-    "interpretation_note": "0 项资产方向与当前主线一致，2 项出现背离；不是因果证明。",
+    "interpretation_note": "1 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
     "what_would_flip_it": "A material reversal in the key confirming assets."
   },
   "series": {
@@ -2221,6 +2216,10 @@
         {
           "date": "2026-12-07",
           "value": 23826.04
+        },
+        {
+          "date": "2026-12-08",
+          "value": 24026.1
         }
       ]
     },
@@ -2376,19 +2375,19 @@
         },
         {
           "date": "2026-11-27",
-          "value": 23.81
+          "value": 23.76
         },
         {
           "date": "2026-11-30",
-          "value": 21.96
+          "value": 21.85
         },
         {
           "date": "2026-12-01",
-          "value": 19.26
+          "value": 19.08
         },
         {
           "date": "2026-12-02",
-          "value": 18.38
+          "value": 18.21
         },
         {
           "date": "2026-12-03",
@@ -2397,6 +2396,10 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
         }
       ]
     },
@@ -2477,6 +2480,10 @@
         {
           "date": "2026-12-04",
           "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
         }
       ]
     },
@@ -2556,6 +2563,10 @@
         },
         {
           "date": "2026-12-04",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
           "value": 5.01
         }
       ]
@@ -2801,15 +2812,19 @@
         {
           "date": "2026-12-04",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
         }
       ]
     }
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-07",
-    "expected_days": 7,
-    "present_days": 5,
+    "through": "2026-12-08",
+    "expected_days": 8,
+    "present_days": 6,
     "missing_dates": [
       "2026-12-05",
       "2026-12-06"
@@ -2817,15 +2832,16 @@
     "unclassified_dates": [
       "2026-12-03",
       "2026-12-04",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
-    "unknown_signal_cells": 8,
+    "unknown_signal_cells": 13,
     "price_proxy_dates": [],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-07",
+      "last_observation": "2026-12-08",
       "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -2835,17 +2851,17 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-04",
+      "last_observation": "2026-12-07",
       "source": "CBOE via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-04",
+      "last_observation": "2026-12-07",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-04",
+      "last_observation": "2026-12-07",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -2860,7 +2876,7 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "BAMLH0A0HYM2": {
-      "last_observation": "2026-12-04",
+      "last_observation": "2026-12-07",
       "source": "ICE BofA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     }
