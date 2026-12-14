@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "retrieved_for": "Global Market Daily 30D Lens",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
@@ -201,7 +201,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 22679.97
+          "value": 22679.97,
+          "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM"
         },
         {
           "date": "2025-10-20",
@@ -1354,6 +1355,10 @@
         {
           "date": "2026-12-10",
           "value": 23334.34
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23587.96
         }
       ]
     },
@@ -1555,7 +1560,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 6664.01
+          "value": 6664.01,
+          "source_url": "https://fred.stlouisfed.org/series/SP500"
         },
         {
           "date": "2025-10-20",
@@ -2704,6 +2710,14 @@
         {
           "date": "2026-12-09",
           "value": 7258.07
+        },
+        {
+          "date": "2026-12-10",
+          "value": 7046.57
+        },
+        {
+          "date": "2026-12-11",
+          "value": 7066.17
         }
       ]
     },
@@ -2990,7 +3004,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 20.78
+          "value": 20.78,
+          "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
         },
         {
           "date": "2025-10-20",
@@ -4171,6 +4186,10 @@
         {
           "date": "2026-12-09",
           "value": 20.73
+        },
+        {
+          "date": "2026-12-10",
+          "value": 26.23
         }
       ]
     },
@@ -4367,7 +4386,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 3.46
+          "value": 3.46,
+          "source_url": "https://fred.stlouisfed.org/series/DGS2"
         },
         {
           "date": "2025-10-20",
@@ -5508,6 +5528,10 @@
         {
           "date": "2026-12-09",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.78
         }
       ]
     },
@@ -5704,7 +5728,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 4.02
+          "value": 4.02,
+          "source_url": "https://fred.stlouisfed.org/series/DGS10"
         },
         {
           "date": "2025-10-20",
@@ -6845,6 +6870,10 @@
         {
           "date": "2026-12-09",
           "value": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.93
         }
       ]
     },
@@ -7046,7 +7075,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 61.23
+          "value": 61.23,
+          "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
           "date": "2025-10-20",
@@ -8399,7 +8429,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 120.7028
+          "value": 120.7028,
+          "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
         },
         {
           "date": "2025-10-20",
@@ -9739,7 +9770,8 @@
         },
         {
           "date": "2025-10-17",
-          "value": 3.04
+          "value": 3.04,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "date": "2025-10-20",
@@ -10940,6 +10972,10 @@
         {
           "date": "2026-12-09",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
         }
       ]
     }
