@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "retrieved_for": "Global Market Daily 30D Lens",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
@@ -206,7 +206,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 22990.54
+          "value": 22990.54,
+          "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM"
         },
         {
           "date": "2025-10-21",
@@ -1359,6 +1360,10 @@
         {
           "date": "2026-12-11",
           "value": 23587.96
+        },
+        {
+          "date": "2026-12-14",
+          "value": 23308.75
         }
       ]
     },
@@ -1565,7 +1570,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 6735.13
+          "value": 6735.13,
+          "source_url": "https://fred.stlouisfed.org/series/SP500"
         },
         {
           "date": "2025-10-21",
@@ -2718,6 +2724,10 @@
         {
           "date": "2026-12-11",
           "value": 7066.17
+        },
+        {
+          "date": "2026-12-14",
+          "value": 6984.58
         }
       ]
     },
@@ -3009,7 +3019,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 18.23
+          "value": 18.23,
+          "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
         },
         {
           "date": "2025-10-21",
@@ -4190,6 +4201,14 @@
         {
           "date": "2026-12-10",
           "value": 26.23
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23.25
+        },
+        {
+          "date": "2026-12-14",
+          "value": 24.61
         }
       ]
     },
@@ -4391,7 +4410,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 3.46
+          "value": 3.46,
+          "source_url": "https://fred.stlouisfed.org/series/DGS2"
         },
         {
           "date": "2025-10-21",
@@ -5532,6 +5552,10 @@
         {
           "date": "2026-12-10",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.74
         }
       ]
     },
@@ -5733,7 +5757,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 4.0
+          "value": 4.0,
+          "source_url": "https://fred.stlouisfed.org/series/DGS10"
         },
         {
           "date": "2025-10-21",
@@ -6874,6 +6899,10 @@
         {
           "date": "2026-12-10",
           "value": 4.93
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.88
         }
       ]
     },
@@ -7080,7 +7109,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 60.71
+          "value": 60.71,
+          "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
           "date": "2025-10-21",
@@ -8434,7 +8464,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 120.6209
+          "value": 120.6209,
+          "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
         },
         {
           "date": "2025-10-21",
@@ -9559,6 +9590,26 @@
         {
           "date": "2026-12-04",
           "value": 124.5892
+        },
+        {
+          "date": "2026-12-07",
+          "value": 124.5827
+        },
+        {
+          "date": "2026-12-08",
+          "value": 124.7366
+        },
+        {
+          "date": "2026-12-09",
+          "value": 124.5577
+        },
+        {
+          "date": "2026-12-10",
+          "value": 125.2032
+        },
+        {
+          "date": "2026-12-11",
+          "value": 125.1602
         }
       ]
     },
@@ -9775,7 +9826,8 @@
         },
         {
           "date": "2025-10-20",
-          "value": 2.99
+          "value": 2.99,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "date": "2025-10-21",
@@ -10976,6 +11028,14 @@
         {
           "date": "2026-12-10",
           "value": 3.76
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.8
+        },
+        {
+          "date": "2026-12-14",
+          "value": 3.85
         }
       ]
     }
