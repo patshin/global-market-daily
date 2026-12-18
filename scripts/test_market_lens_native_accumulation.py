@@ -108,3 +108,12 @@ with tempfile.TemporaryDirectory() as tmp:
     r['reconstruction']['is_reconstructed']=False
     assert historical_proxy(base,r) is None
 print('HISTORICAL PROXY REGRESSION PASSED — explicit sources, native exclusion, no future close, no overwrite or unknown-as-neutral')
+
+# Chinese descriptions must remain distinct from missing information.
+assert builder.PHRASES['rates']['折现率压力增加']=='↑'
+assert builder.PHRASES['growth']['消费需求分化']=='↕'
+assert builder.PHRASES['earnings'].get('盈利预测未核','?')=='?'
+fixture={'date':'2026-12-18','market_tape':[{'asset':'S&P 500','as_of':'2026-12-17 16:00 EST','sources':['S01']}]}
+assert builder.close_session(fixture)=='2026-12-17'
+fixture['market_tape'][0]['as_of']='2026-12-18'
+assert builder.close_session(fixture) is None

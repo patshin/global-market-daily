@@ -17,7 +17,7 @@ function renderHero(data){
   const current=data.days.at(-1),top=data.persistent_themes?.[0],transition=data.regime_transitions?.at(-1),strip=q("#lens-summary-strip");
   [["Current Regime",current?.regime_label],["Dominant Theme",themeLabel(data,current?.dominant_theme_id)],["Most Persistent",top?.theme_label],["Last Regime Shift",transition?`${transition.date} · ${transition.from} → ${transition.to}`:"No change in window"],["Historical Series",data.coverage.historical_series_start]].forEach(([l,v])=>{const x=e("div");x.append(e("span","",l),e("strong","",v||"—"));strip.append(x)});
   q("#lens-footer").textContent=`As of ${data.as_of}`;
-  if(data.monthly_coverage){const c=data.monthly_coverage,note=e("p","lens-proxy-note",`${c.month} 截至 ${c.through}：${c.present_days}/${c.expected_days} 个覆盖日；${c.price_proxy_dates.length} 日采用有来源的价格代理；${c.missing_dates.length} 日缺失。下划线仅代表原生来源，不代表风险大小。`);q("#lens-hero-meta").after(note);}
+  if(data.monthly_coverage){const c=data.monthly_coverage,note=e("p","lens-proxy-note",`${c.month} 截至 ${c.through}：${c.present_days}/${c.expected_days} 个覆盖日；${c.price_proxy_dates.length} 日含代理指标；${c.missing_dates.length} 日缺失，${c.unknown_signal_cells} 个信号方向未判定。下划线仅代表原生来源，不代表风险大小。`);q("#lens-hero-meta").after(note);}
 
 }
 function appendSource(target,c){
@@ -31,6 +31,7 @@ function renderDayDetail(data,day,target){
   target.replaceChildren();
   target.append(e("div","lens-detail__title",`${day.date} · ${day.regime_label} · ${themeLabel(data,day.dominant_theme_id)}`));
   if(day.data_quality?.status==="partial")target.append(e("p","",`数据待齐：仅有 ${day.catalysts.length} 项可验证驱动；${day.data_quality.missing_series.join(", ")} 尚无当日观测。`));
+  if(day.regime_evidence)target.append(e("p","lens-proxy-note",day.regime_evidence));
   if(day.price_proxy){
     target.append(e("p","lens-proxy-note",day.price_proxy.note));
     const detail=e("ul","lens-proxy-details");
@@ -48,9 +49,10 @@ function renderRibbon(data){
   data.days.forEach(day=>{
     const provenance=day.source_mode==="native_daily"?"原生日报":day.source_mode==="reconstructed_daily"?"历史补档":"市场重建";
     const code=day.regime_code||"unclassified";
-    const b=e("button",`${code} ${day.source_mode==="native_daily"?"native":""} ${day.price_proxy?"proxy":""}`.trim(),day.date.slice(5).replace("-","/"));
+    const b=e("button",`${code} ${day.source_mode==="native_daily"?"native":""} ${day.price_proxy||day.regime_evidence?"proxy":""}`.trim(),day.date.slice(5).replace("-","/"));
     b.type="button";
     b.title=`${day.date} · ${day.regime_label} · ${provenance}${code==="unclassified"?" · 未归类，不代表中性或无风险":""}`;
+    if(day.regime_evidence)b.title+=" · "+day.regime_evidence;
     b.setAttribute("aria-label",b.title);
     b.onclick=()=>renderDayDetail(data,day,q("#regime-detail"));root.append(b);
   });
@@ -61,6 +63,15 @@ function renderSignals(data){
   root.append(e("div","signal-matrix__rowlabel","Signal / Date"));
   data.days.forEach(d=>root.append(e("div","",d.date.slice(5))));
   const rows=[["growth","Growth Proxy"],["inflation","Inflation"],["rates","Rates"],["earnings","Earnings / Growth"],["liquidity","Liquidity"],["geopolitics","Geopolitics"]];
+  const panel=e("div","signal-detail");
+  panel.setAttribute("aria-live","polite");
+  root.after(panel);
+  function show(day,key,label,dir){
+    const info=day.signal_context?.[key];
+    panel.replaceChildren(e("strong","",day.date+" · "+label+" "+dir+"  "+(info?.text||"")),
+      e("div","",info?.basis||day.price_proxy?.details?.[key]?.formula||""),
+      e("div","",info?.evidence||""));
+  }
   rows.forEach(([key,label])=>{
     root.append(e("div","signal-matrix__rowlabel",label));
     data.days.forEach(d=>{
@@ -69,10 +80,21 @@ function renderSignals(data){
       const cell=e("div",cls,direction);
       cell.title=`${d.date} · ${label}：${direction==="?"?"方向未判定；不是中性":direction}${d.price_proxy?" · 市场价格代理，非原编辑判断 · "+(d.price_proxy.details[key]?.formula||""):""}`;
       if(d.price_proxy)cell.classList.add("signal-cell--proxy");
+      const info=d.signal_context?.[key];
+      if(info){
+        cell.title+=" · "+info.text+" · "+info.basis;
+        if(info.basis.includes("代理"))cell.classList.add("signal-cell--proxy");
+      }
+      cell.setAttribute("role","button");cell.tabIndex=0;
+      cell.onclick=()=>show(d,key,label,direction);
+      cell.onkeydown=ev=>{if(["Enter"," "].includes(ev.key)){ev.preventDefault();cell.click()}};
       cell.setAttribute("aria-label",cell.title);
       root.append(cell);
     });
   });
+  root.scrollLeft=root.scrollWidth;
+  const last=data.days.at(-1);
+  show(last,"liquidity","Liquidity",last.signals.liquidity);
 }
 function biasColor(bias){return bias==='risk_off'?'#8b1e2d':bias==='risk_on'?'#245f43':'#817c73'}
 function renderCatalystDetail(data,c,day){
