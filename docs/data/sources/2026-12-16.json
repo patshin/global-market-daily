@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-16",
+  "retrieved_at": "2026-12-18T11:23:09+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/37b550b57015b933455a6c8c7a94d4cc",
+      "source_title": "2026-12-15 美股收盘及行业表现",
+      "published_at": "2026-12-15T21:16:21Z",
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-15 美股收盘及行业表现",
+      "historical_availability_note": "仅使用截至2026-12-15已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S02",
+      "source_name": "Associated Press",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214925198.html",
+      "source_title": "2026-12-08 四指数五日基准",
+      "published_at": "2026-12-08",
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-08 四指数五日基准",
+      "historical_availability_note": "仅使用截至2026-12-15已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "source_title": "Daily Treasury Par Yield Curve Rates 截至2026-12-15",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "Official",
+      "confidence": "Medium-High",
+      "used_for": "Daily Treasury Par Yield Curve Rates 截至2026-12-15",
+      "historical_availability_note": "仅使用截至2026-12-15已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S04",
+      "source_name": "Cboe / FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1444286",
+      "source_title": "VIXCLS 收盘值截至2026-12-15",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "VIXCLS 收盘值截至2026-12-15",
+      "historical_availability_note": "按Cboe原交易日收盘归属，FRED次日更新仅供回查，不主张该页面当时已更新。"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output-2026-12-15/",
+      "source_title": "2026-12-15 原油市场与航运风险",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-15 原油市场与航运风险",
+      "historical_availability_note": "仅使用截至2026-12-15已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S06",
+      "source_name": "Dow Jones",
+      "source_url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a9d8ad09",
+      "source_title": "Energy & Utilities Roundup: Market Talk",
+      "published_at": "2026-12-15T22:06:00Z",
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "Energy & Utilities Roundup: Market Talk",
+      "historical_availability_note": "仅使用截至2026-12-15已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    }
+  ]
+}

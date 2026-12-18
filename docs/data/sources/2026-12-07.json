@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-07",
+  "retrieved_at": "2026-12-18T11:23:20+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared Friday 12/4/2026",
+      "source_url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "published_at": "2026-12-04",
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "美股收盘及事件",
+      "confidence": "Medium-High",
+      "historical_availability_note": "按原报道日期及已完成交易时段取值，未恢复网页快照。"
+    },
+    {
+      "id": "S02",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared Friday 11/27/2026",
+      "source_url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2",
+      "published_at": "2026-11-27",
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "五交易日基准",
+      "confidence": "Medium-High",
+      "historical_availability_note": "按原报道日期及已完成交易时段取值，未恢复网页快照。"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "美债固定期限收益率",
+      "confidence": "Medium-High",
+      "historical_availability_note": "仅取截至2026-12-04的美国下午曲线，网页更新分钟未核。"
+    },
+    {
+      "id": "S04",
+      "source_name": "Cboe / FRED",
+      "source_title": "VIXCLS",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "VIX收盘",
+      "confidence": "Medium-High",
+      "historical_availability_note": "回查2026-12-04及此前美盘公开指数，FRED转载时间可能滞后。"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters",
+      "source_title": "Oil falls after US employment declines, crude inventories build - AOL",
+      "source_url": "https://www.aol.com/articles/oil-inches-more-2-drop-013945000.html",
+      "published_at": "2026-12-04T20:15:00Z",
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "原油结算及供需",
+      "confidence": "Medium-High",
+      "historical_availability_note": "按原报道日期及已完成交易时段取值，未恢复网页快照。"
+    },
+    {
+      "id": "S06",
+      "source_name": "BLS",
+      "source_title": "Employment Situation November 2026",
+      "source_url": "https://www.bls.gov/news.release/empsit.htm?mod=article_inline",
+      "published_at": "2026-12-04T13:30:00Z",
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "11月就业初值，滚动页面",
+      "confidence": "Medium-High",
+      "historical_availability_note": "按原报道日期及已完成交易时段取值，未恢复网页快照。"
+    },
+    {
+      "id": "S07",
+      "source_name": "Federal Reserve",
+      "source_title": "December calendar",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:20+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "会议日程",
+      "confidence": "Medium-High",
+      "historical_availability_note": "仅使用预定日程，未恢复首次刊登时间。"
+    }
+  ]
+}

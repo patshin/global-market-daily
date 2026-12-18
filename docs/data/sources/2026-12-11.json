@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-11",
+  "retrieved_at": "2026-12-18T11:23:55+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared 2026-12-10",
+      "source_url": "https://apnews.com/article/e236400c210bfe20ab0fd642a35c89a8",
+      "published_at": "2026-12-10T21:46:33Z",
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "指数收盘、点数及市场广度，周五五日基准由周变动倒算",
+      "confidence": "High",
+      "historical_availability_note": "仅取截点前发布的内容，未恢复原网页版本。"
+    },
+    {
+      "id": "S02",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared 2026-12-03",
+      "source_url": "https://apnews.com/article/0db2db40f8cd6c091c4a099bd5dea407",
+      "published_at": "2026-12-03",
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "指数收盘、点数及市场广度，周五五日基准由周变动倒算",
+      "confidence": "High",
+      "historical_availability_note": "仅取截点前发布的内容，未恢复原网页版本。"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=12&type=daily_treasury_yield_curve",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "Primary",
+      "used_for": "美债期限结构",
+      "confidence": "Medium",
+      "historical_availability_note": "动态分页，按日期核对至2026-12-10美东下午曲线，无法确认当日首次上线分钟。"
+    },
+    {
+      "id": "S04",
+      "source_name": "Cboe / FRED",
+      "source_title": "VIXCLS",
+      "source_url": "https://fred.stlouisfed.org/data/VIXCLS",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "VIX收盘",
+      "confidence": "Medium",
+      "historical_availability_note": "截至2026-12-10的交易所收盘值，FRED转载可能滞后，未假设转载当晚可见。"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters via MarketScreener",
+      "source_title": "Oil settles higher as tanker attacks outweigh oversupply concerns",
+      "source_url": "https://www.marketscreener.com/news/oil-drifts-down-on-supply-outlook-stronger-dollar-ce7850dbdc8efe2c",
+      "published_at": "2026-12-10T15:20:00-05:00",
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "High-quality data/press",
+      "used_for": "周四油价和油轮风险",
+      "confidence": "High",
+      "historical_availability_note": "仅取截点前发布的内容，未恢复原网页版本。"
+    },
+    {
+      "id": "S06",
+      "source_name": "BLS",
+      "source_title": "Consumer Price Index – November 2026",
+      "source_url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
+      "published_at": "2026-12-10T08:30:00-05:00",
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "Primary",
+      "used_for": "通胀构成",
+      "confidence": "High",
+      "historical_availability_note": "仅取截点前发布的内容，未恢复原网页版本。"
+    },
+    {
+      "id": "S07",
+      "source_name": "NYSE",
+      "source_title": "Holidays & Trading Hours",
+      "source_url": "https://www.nyse.com/trade/hours-calendars",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "Primary",
+      "used_for": "下一常规开盘",
+      "confidence": "Medium",
+      "historical_availability_note": "按2026交易日历及常规时段推算，未恢复临时停市公告快照。"
+    },
+    {
+      "id": "S08",
+      "source_name": "BLS",
+      "source_title": "Schedule of Selected Releases for December 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:55+08:00",
+      "tier": "Primary",
+      "used_for": "PPI预定时间",
+      "confidence": "Medium",
+      "historical_availability_note": "仅作预告，无法核实日历在截点的完整修订记录。"
+    }
+  ]
+}
