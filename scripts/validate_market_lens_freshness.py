@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import sys
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -75,6 +76,34 @@ def main() -> int:
             dates=[p["date"] for p in points]
             if not dates or dates!=sorted(set(dates)) or dates[-1]>rolling["as_of"]:
                 errors.append(f"{sid} missing, unordered or future observations")
+    days=rolling.get('days',[])
+    end=date.fromisoformat(rolling['as_of'])
+    required_dates=[(end-timedelta(days=n)).isoformat() for n in reversed(range(30))]
+    if [d['date'] for d in days]!=required_dates:
+        errors.append('Expected 30 consecutive dates in ascending order')
+    keys={'growth','inflation','rates','earnings','liquidity','geopolitics'}
+    missing=[]
+    for day in days:
+        signals=day.get('signals',{})
+        if set(signals)!=keys or any(v not in ('↑','↓','→','↕','↔','?') for v in signals.values()):
+            errors.append(f"Invalid signal keys/values on {day['date']}")
+        for key,val in signals.items():
+            if val=='?':
+                missing.append({'date':day['date'],'metric':key})
+            info=day.get('signal_context',{}).get(key,{})
+            if info.get('supplemented') and not (info.get('url','').startswith('https://') and info.get('evidence')):
+                errors.append(f"Missing supplemental source: {day['date']} {key}")
+    audit=rolling.get('signal_audit',{})
+    if audit.get('unresolved')!=missing or audit.get('cells')!=180:
+        errors.append('Signal audit does not match the full matrix')
+    if missing:
+        print(f'::warning::Unresolved signal evidence: {missing}')
+    if days and days[-1].get('source_mode')=='native_daily':
+        if len(days[-1].get('catalysts',[]))!=3:
+            errors.append('Latest native edition needs three catalysts')
+        if rolling.get('cross_asset_confirmation',{}).get('unavailable'):
+            print('::warning::Missing cross-asset evidence; review the matching equity session')
+    print(f"30D signals: {180-len(missing)}/180, supplemental={audit.get('supplemented')}")
     if errors:
         print("MARKET LENS FRESHNESS FAILED")
         for error in errors:

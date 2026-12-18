@@ -66,11 +66,26 @@ function renderSignals(data){
   const panel=e("div","signal-detail");
   panel.setAttribute("aria-live","polite");
   root.after(panel);
+  if(data.signal_audit){
+    const a=data.signal_audit;
+    const note=e("p","lens-proxy-note","近30日共 "+a.cells+" 格，历史补证 "+a.supplemented+" 格，待核 "+a.unresolved.length+" 格。周报、月报显示最近一期的变化，地缘信号表示当期事件影响。");
+    panel.after(note);
+  }
   function show(day,key,label,dir){
     const info=day.signal_context?.[key];
     panel.replaceChildren(e("strong","",day.date+" · "+label+" "+dir+"  "+(info?.text||"")),
       e("div","",info?.basis||day.price_proxy?.details?.[key]?.formula||""),
       e("div","",info?.evidence||""));
+    if(info?.supplemented){
+      const links=e("div","lens-sources");
+      [info.url,...(info.related||[])].forEach((url,i)=>{
+        if(!/^https:\/\//.test(url))return;
+        const link=e("a","",i?"相关来源 "+i:info.title);
+        link.href=url;link.rel="noopener noreferrer";link.target="_blank";
+        links.append(link,document.createTextNode("  "));
+      });
+      panel.append(links);
+    }
   }
   rows.forEach(([key,label])=>{
     root.append(e("div","signal-matrix__rowlabel",label));
@@ -83,7 +98,7 @@ function renderSignals(data){
       const info=d.signal_context?.[key];
       if(info){
         cell.title+=" · "+info.text+" · "+info.basis;
-        if(info.basis.includes("代理"))cell.classList.add("signal-cell--proxy");
+        if(info.supplemented||info.basis.includes("代理"))cell.classList.add("signal-cell--proxy");
       }
       cell.setAttribute("role","button");cell.tabIndex=0;
       cell.onclick=()=>show(d,key,label,direction);
