@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-18",
+  "retrieved_at": "2026-12-18T11:34:38+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared Thursday 12/17/2026",
+      "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
+      "used_for": "美股收盘与领涨股",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "used_for": "12月16至17日固定期限收益率",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "Reuters",
+      "source_title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/",
+      "used_for": "油价结算与油轮事件",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "Micron / SEC",
+      "source_title": "Fiscal Q1 2027 results",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+      "used_for": "收入、利润和指引",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "NIKE",
+      "source_title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results",
+      "source_url": "https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results",
+      "used_for": "销售与毛利率",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "BLS",
+      "source_title": "Schedule of Selected Releases for December 2026",
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "used_for": "州就业发布安排",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:22:02+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S07",
+      "source_name": "ECB",
+      "source_title": "Monetary policy decisions",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "used_for": "央行利率决定",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:34:38+08:00",
+      "tier": "Official",
+      "confidence": "High"
+    },
+    {
+      "id": "S08",
+      "source_name": "Bank of England",
+      "source_title": "Bank Rate maintained at 4%",
+      "source_url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "used_for": "央行利率决定",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-18T11:34:38+08:00",
+      "tier": "Official",
+      "confidence": "High"
+    }
+  ]
+}
