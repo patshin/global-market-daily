@@ -1,0 +1,856 @@
+{
+  "schema_version": "1.1.0",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "date": "2026-12-11",
+  "data_cutoff_sgt": "2026-12-11 09:00 SGT",
+  "data_cutoff_et": "2026-12-10 20:00 EST",
+  "last_updated": "2026-12-18T11:23:55+08:00",
+  "sources_path": "data/sources/2026-12-11.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-11T09:00:00+08:00",
+    "started_at_sgt": "2026-12-18T11:20:21+08:00",
+    "research_cutoff_sgt": "2026-12-18T11:23:55+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "按北京时间九点重建，实际工作时间另列。"
+  },
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-18T11:23:55+08:00",
+    "historical_cutoff_sgt": "2026-12-11 09:00 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "按历史截点筛选公开记录，未恢复当时网页、盘中报价或原稿。财政部与VIX仅取已结束交易日，历史序列可能修订。",
+      "两油未核实五日同月合约链。财报、地区政策、基金流向和期权明细覆盖不全。"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08"
+  ],
+  "comparison_basis": "2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7,046.57",
+      "change_1d": "-2.91%",
+      "change_5d": "-4.85%",
+      "signal": "↓ 下行",
+      "driver": "现金指数收盘；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "现金指数收盘",
+      "as_of": "2026-12-10 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "23,334.34",
+      "change_1d": "-3.03%",
+      "change_5d": "-5.81%",
+      "signal": "↓ 下行",
+      "driver": "现金指数收盘；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "现金指数收盘",
+      "as_of": "2026-12-10 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "49,148.59",
+      "change_1d": "-3.13%",
+      "change_5d": "-3.93%",
+      "signal": "↓ 下行",
+      "driver": "现金指数收盘；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "现金指数收盘",
+      "as_of": "2026-12-10 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2,653.03",
+      "change_1d": "-2.99%",
+      "change_5d": "-4.52%",
+      "signal": "↓ 下行",
+      "driver": "现金指数收盘；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "现金指数收盘",
+      "as_of": "2026-12-10 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "US Treasury 3M par yield",
+      "level": "4.36%",
+      "change_1d": "-2bp",
+      "change_5d": "+2bp",
+      "signal": "↓ 下行",
+      "driver": "财政部平价收益率；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "财政部平价收益率",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 2Y par yield",
+      "level": "4.78%",
+      "change_1d": "+0bp",
+      "change_5d": "-8bp",
+      "signal": "→ 持平",
+      "driver": "财政部平价收益率；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "财政部平价收益率",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 5Y par yield",
+      "level": "4.78%",
+      "change_1d": "+0bp",
+      "change_5d": "-14bp",
+      "signal": "→ 持平",
+      "driver": "财政部平价收益率；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "财政部平价收益率",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 10Y par yield",
+      "level": "4.93%",
+      "change_1d": "+1bp",
+      "change_5d": "-15bp",
+      "signal": "↑ 上行",
+      "driver": "财政部平价收益率；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "财政部平价收益率",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 30Y par yield",
+      "level": "5.30%",
+      "change_1d": "-1bp",
+      "change_5d": "-12bp",
+      "signal": "↓ 下行",
+      "driver": "财政部平价收益率；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "财政部平价收益率",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "26.23",
+      "change_1d": "+26.53%",
+      "change_5d": "+42.09%",
+      "signal": "↑ 上行",
+      "driver": "隐含波动率收盘；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "隐含波动率收盘",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "ICE Brent futures",
+      "level": "90.18",
+      "change_1d": "+0.54%",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "路透报道期货结算；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "路透报道期货结算",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "asset": "NYMEX WTI futures",
+      "level": "81.91",
+      "change_1d": "-0.12%",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "路透报道期货结算；2026-12-10 对比 2026-12-09（1D）和 2026-12-03（5D）。美债变化用基点，其余按水平算百分比，油价为美元/桶。",
+      "status": "路透报道期货结算",
+      "as_of": "2026-12-10 美东交易日",
+      "sources": [
+        "S05"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_5d_coverage": {
+      "available": 10,
+      "total": 12,
+      "ratio": 0.8333333333333334
+    },
+    "explicit_gaps": [
+      "按历史截点筛选公开记录，未恢复当时网页、盘中报价或原稿。财政部与VIX仅取已结束交易日，历史序列可能修订。",
+      "两油未核实五日同月合约链。财报、地区政策、基金流向和期权明细覆盖不全。"
+    ]
+  },
+  "thesis": "通胀结构分化与美股普跌。汽油降价拉低美国总体通胀，住房成本仍涨。标普成分股近九成五下跌，修复需要利率与股票广度共同支持。",
+  "dominant_narrative": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。 两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。 美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。 VIX由20.73跳至26.23，波动率与股票跌幅互相印证。 若VIX回落但小盘再创新低，先检查融资压力。",
+  "market_regime": {
+    "growth": {
+      "state": "小盘承压",
+      "evidence": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "inflation": {
+      "state": "能源拖低总指数",
+      "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "rates": {
+      "state": "长端微升",
+      "evidence": "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings": {
+      "state": "修正方向待核",
+      "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "liquidity": {
+      "state": "避险升温",
+      "evidence": "VIX由20.73跳至26.23，波动率与股票跌幅互相印证。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitics": {
+      "state": "供应风险待核",
+      "evidence": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "overall": {
+      "state": "通胀结构分化与美股普跌",
+      "evidence": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。 两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。 美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。 VIX由20.73跳至26.23，波动率与股票跌幅互相印证。 若VIX回落但小盘再创新低，先检查融资压力。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "小盘承压",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "小盘表现仅为增长敏感资产线索。",
+      "evidence": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "能源拖低总指数",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "住房与汽油方向相反。",
+      "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "长端微升",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "关注债券对估值的影响。",
+      "evidence": "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "修正方向待核",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "缺少可比预测样本。",
+      "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "避险升温",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "VIX仅作风险偏好代理。",
+      "evidence": "VIX由20.73跳至26.23，波动率与股票跌幅互相印证。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "供应风险待核",
+      "yesterday": "未恢复前一日原始信号",
+      "change_reason": "关注实际运量。",
+      "evidence": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。",
+      "sources": [
+        "S05"
+      ]
+    }
+  },
+  "what_changed": [
+    {
+      "yesterday": "前一交易日标普7,258.07，VIX 20.73。",
+      "today": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "why": "若VIX回落但小盘再创新低，先检查融资压力。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股收盘与市场广度｜通胀结构分化与美股普跌",
+      "status": "截点前已报道，传导为条件判断",
+      "event_time_et": "2026-12-10 美东交易日",
+      "event_time_sgt": "截至2026-12-11 09:00 SGT已知",
+      "importance": "★★★★★",
+      "direction": "双向观察",
+      "what_happened": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "what_changed": "若VIX回落但小盘再创新低，先检查融资压力。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "why_it_matters": "若VIX回落但小盘再创新低，先检查融资压力。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "transmission": "风险偏好→权益风险溢价→小盘估值。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "affected_assets": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Russell 2000"
+      ],
+      "confirmation": "小盘跌破最近收盘且VIX上升。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "小盘与科技同步上涨，VIX走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "theme_id": "equity_breadth",
+      "sources": [
+        "S05",
+        "S01",
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "原油市场与成本传导｜能源价格与运输成本",
+      "status": "截点前已报道，传导为条件判断",
+      "event_time_et": "2026-12-10 美东交易日",
+      "event_time_sgt": "截至2026-12-11 09:00 SGT已知",
+      "importance": "★★★★★",
+      "direction": "双向观察",
+      "what_happened": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。同期市场观察，ICE Brent futures 90.18（日变动 +0.54%）；NYMEX WTI futures 81.91（日变动 -0.12%）。",
+      "what_changed": "油价变化会改变航空燃料成本与消费者可支配收入。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "why_it_matters": "油价变化会改变航空燃料成本与消费者可支配收入。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "transmission": "供应预期→燃油支出→利润率。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "affected_assets": [
+        "ICE Brent futures",
+        "NYMEX WTI futures",
+        "Brent",
+        "WTI",
+        "航空股"
+      ],
+      "confirmation": "布油回升且航空板块走弱。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "invalidation": "运费稳定且布油继续回落。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "theme_id": "energy_supply",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "美国利率与融资条件｜通胀构成与美债曲线",
+      "status": "截点前已报道，传导为条件判断",
+      "event_time_et": "2026-12-10 美东交易日",
+      "event_time_sgt": "截至2026-12-11 09:00 SGT已知",
+      "importance": "★★★★★",
+      "direction": "双向观察",
+      "what_happened": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。",
+      "what_changed": "住房黏性可能限制降息空间。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "why_it_matters": "住房黏性可能限制降息空间。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "transmission": "价格黏性→政策预期→折现率。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "affected_assets": [
+        "US Treasury 2Y par yield",
+        "US Treasury 5Y par yield",
+        "US Treasury 10Y par yield",
+        "美国短债",
+        "美国长债",
+        "成长股"
+      ],
+      "confirmation": "两年期和十年期同时上行。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "核心压力缓和且收益率下行。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "theme_id": "rates_pressure",
+      "sources": [
+        "S03",
+        "S06"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "抛压扩散",
+      "why_not_fully_priced": "若VIX回落但小盘再创新低，先检查融资压力。缺少仓位数据，定价程度未知。",
+      "trigger": "小盘跌破最近收盘且VIX上升",
+      "transmission": "风险偏好→权益风险溢价→小盘估值",
+      "first_asset": "S&P 500",
+      "theme_id": "equity_breadth",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "sources": [
+        "S05",
+        "S01",
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "risk": "油价反转挤压利润",
+      "why_not_fully_priced": "油价变化会改变航空燃料成本与消费者可支配收入。缺少仓位数据，定价程度未知。",
+      "trigger": "布油回升且航空板块走弱",
+      "transmission": "供应预期→燃油支出→利润率",
+      "first_asset": "ICE Brent futures",
+      "theme_id": "energy_supply",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "risk": "长端利率再升",
+      "why_not_fully_priced": "住房黏性可能限制降息空间。缺少仓位数据，定价程度未知。",
+      "trigger": "两年期和十年期同时上行",
+      "transmission": "价格黏性→政策预期→折现率",
+      "first_asset": "US Treasury 2Y par yield",
+      "theme_id": "rates_pressure",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "sources": [
+        "S03",
+        "S06"
+      ]
+    }
+  ],
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "公开记录与研判",
+      "summary": "通胀结构分化与美股普跌。汽油降价拉低美国总体通胀，住房成本仍涨。标普成分股近九成五下跌，修复需要利率与股票广度共同支持。",
+      "paragraphs": [
+        "通胀结构分化与美股普跌。汽油降价拉低美国总体通胀，住房成本仍涨。标普成分股近九成五下跌，修复需要利率与股票广度共同支持。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "证据缺口",
+      "summary": "未恢复本时段公司财报原文与当时一致预期的完整配对，也无法核准未来72小时披露清单。空表不代表没有财报。",
+      "paragraphs": [
+        "未恢复本时段公司财报原文与当时一致预期的完整配对，也无法核准未来72小时披露清单。空表不代表没有财报。"
+      ],
+      "tables": [],
+      "sources": [],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "公开记录与研判",
+      "summary": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。",
+      "paragraphs": [
+        "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "公开记录与研判",
+      "summary": "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。本期未核到新的央行决议原文，不推算政策概率。",
+      "paragraphs": [
+        "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。本期未核到新的央行决议原文，不推算政策概率。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "公开记录与研判",
+      "summary": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。",
+      "paragraphs": [
+        "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "证据缺口",
+      "summary": "中国、日本、欧洲和加拿大的政策公告未全面复原。进口能源成本还取决于当地汇率。",
+      "paragraphs": [
+        "中国、日本、欧洲和加拿大的政策公告未全面复原。进口能源成本还取决于当地汇率。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "证据缺口",
+      "summary": "未核实指数调整生效清单，不能将成分股涨跌归因于被动调仓。",
+      "paragraphs": [
+        "未核实指数调整生效清单，不能将成分股涨跌归因于被动调仓。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "证据缺口",
+      "summary": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。缺少净申赎，价格变化无法量化资金流。",
+      "paragraphs": [
+        "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。缺少净申赎，价格变化无法量化资金流。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "证据缺口",
+      "summary": "未核实ETF份额变化，暂以现金指数比较大小盘。",
+      "paragraphs": [
+        "未核实ETF份额变化，暂以现金指数比较大小盘。",
+        "需分别比较基金份额与资产净值，价格上涨本身也会推高管理规模。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "公开记录与研判",
+      "summary": "VIX由20.73跳至26.23，波动率与股票跌幅互相印证。未取得逐行权价持仓。",
+      "paragraphs": [
+        "VIX由20.73跳至26.23，波动率与股票跌幅互相印证。未取得逐行权价持仓。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "公开记录与研判",
+      "summary": "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。",
+      "paragraphs": [
+        "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "公开记录与研判",
+      "summary": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。",
+      "paragraphs": [
+        "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "证据缺口",
+      "summary": "两年期美债仅代表政府融资基准，未核到同期企业新债利差。",
+      "paragraphs": [
+        "两年期美债仅代表政府融资基准，未核到同期企业新债利差。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "公开记录与研判",
+      "summary": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "paragraphs": [
+        "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "公开记录与研判",
+      "summary": "若VIX回落但小盘再创新低，先检查融资压力。",
+      "paragraphs": [
+        "若VIX回落但小盘再创新低，先检查融资压力。",
+        "通胀结构分化与美股普跌。汽油降价拉低美国总体通胀，住房成本仍涨。标普成分股近九成五下跌，修复需要利率与股票广度共同支持。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ]
+    }
+  },
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "未量化",
+      "trigger": "收益率窄幅波动",
+      "expected_market_reaction": "若VIX回落但小盘再创新低，先检查融资压力。",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Russell 2000"
+      ],
+      "what_confirms_it": "小盘继续落后",
+      "what_invalidates_it": "大小盘同步反弹"
+    },
+    "bull_case": {
+      "label": "上行",
+      "probability": "未量化",
+      "trigger": "油价回落且利率稳定",
+      "expected_market_reaction": "航空与科技反弹扩散",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Russell 2000"
+      ],
+      "what_confirms_it": "小盘上涨，VIX下降",
+      "what_invalidates_it": "能源价格急升"
+    },
+    "bear_case": {
+      "label": "下行",
+      "probability": "未量化",
+      "trigger": "运输供应受阻",
+      "expected_market_reaction": "成本与估值同时受压",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Russell 2000"
+      ],
+      "what_confirms_it": "布油和VIX齐升",
+      "what_invalidates_it": "运费回落且广度改善"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "date": "2026-12-11",
+      "event": "美国现金股市开盘",
+      "et": "2026-12-11 09:30 EST",
+      "sgt": "2026-12-11 22:30 SGT",
+      "consensus": "不适用",
+      "previous": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S07"
+      ],
+      "status": "预定",
+      "why_it_matters": "若VIX回落但小盘再创新低，先检查融资压力。",
+      "first_market": "纳指、罗素2000、VIX",
+      "bull_interpretation": "利率平稳且上涨扩散",
+      "bear_interpretation": "收益率跳升且小盘落后",
+      "watch_first": [
+        "核对事件时间和实际数据",
+        "对照十年期收益率与VIX",
+        "观察小盘能否跟随科技"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "event": "美国11月PPI",
+      "et": "2026-12-15 08:30 EST",
+      "sgt": "2026-12-15 21:30 SGT",
+      "consensus": "未核实",
+      "previous": "前值未核实",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S08"
+      ],
+      "status": "预定",
+      "why_it_matters": "检验上游成本变化",
+      "first_market": "美债与股指期货",
+      "bull_interpretation": "利率平稳且上涨扩散",
+      "bear_interpretation": "收益率跳升且小盘落后",
+      "watch_first": [
+        "核对事件时间和实际数据",
+        "对照十年期收益率与VIX",
+        "观察小盘能否跟随科技"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "date": "2026-12-11",
+    "event": "美国现金股市开盘",
+    "et": "2026-12-11 09:30 EST",
+    "sgt": "2026-12-11 22:30 SGT",
+    "consensus": "不适用",
+    "previous": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "sources": [
+      "S07"
+    ],
+    "status": "预定",
+    "why_it_matters": "若VIX回落但小盘再创新低，先检查融资压力。",
+    "first_market": "纳指、罗素2000、VIX",
+    "bull_interpretation": "利率平稳且上涨扩散",
+    "bear_interpretation": "收益率跳升且小盘落后",
+    "watch_first": [
+      "核对事件时间和实际数据",
+      "对照十年期收益率与VIX",
+      "观察小盘能否跟随科技"
+    ]
+  }
+}

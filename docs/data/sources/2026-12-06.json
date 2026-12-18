@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-06",
+  "retrieved_at": "2026-12-18T11:23:53+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared 2026-12-04",
+      "source_url": "https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "published_at": "2026-12-04T21:18:29Z",
+      "retrieved_at": "2026-12-18T11:23:53+08:00",
+      "tier": "Market data / press",
+      "used_for": "美股收盘及市场表现",
+      "confidence": "Medium-High",
+      "historical_availability_note": "当日收盘稿，日期精度时按次日零时UTC核验。"
+    },
+    {
+      "id": "S02",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Bill Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field=&type=daily_treasury_bill_rates",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:53+08:00",
+      "tier": "Primary",
+      "used_for": "4至52周票息等价收益率",
+      "confidence": "Medium-High",
+      "historical_availability_note": "回读历史日表，仅取截至2026-12-04已收盘数据。以交易日为观察依据，未恢复首次上网分钟或原网页版本。"
+    },
+    {
+      "id": "S03",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "^VIX Historical Data",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/?period1=631267200&period2=1796927698",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:53+08:00",
+      "tier": "Market data / press",
+      "used_for": "VIX收盘",
+      "confidence": "Medium-High",
+      "historical_availability_note": "回读历史日表，仅取截至2026-12-04已收盘数据。以交易日为观察依据，未恢复首次上网分钟或原网页版本。"
+    },
+    {
+      "id": "S04",
+      "source_name": "BLS",
+      "source_title": "December 2026 release calendar",
+      "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:53+08:00",
+      "tier": "Primary",
+      "used_for": "预告时间",
+      "confidence": "Medium-High",
+      "historical_availability_note": "依据预排日历，未复原历次变更，仅引用日程。"
+    },
+    {
+      "id": "S05",
+      "source_name": "BLS",
+      "source_title": "The Employment Situation — November 2026, USDL-26-1747",
+      "source_url": "https://www.bls.gov/news.release/pdf/empsit.pdf",
+      "published_at": "2026-12-04T08:30:00-05:00",
+      "retrieved_at": "2026-12-18T11:23:53+08:00",
+      "tier": "Primary",
+      "used_for": "非农及失业率",
+      "confidence": "Medium-High",
+      "historical_availability_note": "以新闻稿解禁时刻为准，滚动链接以稿号核对。"
+    }
+  ]
+}

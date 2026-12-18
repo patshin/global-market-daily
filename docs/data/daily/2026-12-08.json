@@ -1,0 +1,885 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-08",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "data_cutoff_sgt": "2026-12-08 09:00 SGT",
+  "data_cutoff_et": "2026-12-07 20:00 EST",
+  "last_updated": "2026-12-18T11:23:20+08:00",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-08T09:00:00+08:00",
+    "started_at_sgt": "2026-12-18T11:20:19+08:00",
+    "research_cutoff_sgt": "2026-12-18T11:23:20+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "独立历史重建，北京时间09:00封卷。"
+  },
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "sources_path": "data/sources/2026-12-08.json",
+  "comparison_basis": "前一已完成实际交易日同口径数值；历史原始信号卡未恢复，不能将周末视为新增市场收盘。",
+  "thesis": "风险收缩扩散至小盘。两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+  "dominant_narrative": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。 2026-12-07 S&P 500 7222.54（-1.02%），Nasdaq Composite 23826.04（-1.49%），Dow Jones Industrial Average 50420.61（-0.67%），Russell 2000 2725.26（-1.72%）。 美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。 VIX收于23.26，日变动+1.59点。 Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。 12月8日至9日FOMC会议，预计北京时间10日03:00发布声明。截止时决议未知。 两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+  "market_regime": {
+    "growth": {
+      "state": "就业停滞",
+      "evidence": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "inflation": {
+      "state": "油价回落",
+      "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "rates": {
+      "state": "2s10s +22bp",
+      "evidence": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings": {
+      "state": "盈利修正未核",
+      "evidence": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "state": "资金流未核",
+      "evidence": "VIX收于23.26，日变动+1.59点。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitics": {
+      "state": "供应风险待核",
+      "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "overall": {
+      "state": "风险收缩扩散至小盘",
+      "evidence": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。 2026-12-07 S&P 500 7222.54（-1.02%），Nasdaq Composite 23826.04（-1.49%），Dow Jones Industrial Average 50420.61（-0.67%），Russell 2000 2725.26（-1.72%）。 美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。 VIX收于23.26，日变动+1.59点。 Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。 12月8日至9日FOMC会议，预计北京时间10日03:00发布声明。截止时决议未知。 两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7222.54",
+      "change_1d": "-1.02%",
+      "change_5d": "-1.66%",
+      "signal": "↓ 下行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-07 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "23826.04",
+      "change_1d": "-1.49%",
+      "change_5d": "-2.67%",
+      "signal": "↓ 下行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-07 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "50420.61",
+      "change_1d": "-0.67%",
+      "change_5d": "-0.79%",
+      "signal": "↓ 下行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-07 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2725.26",
+      "change_1d": "-1.72%",
+      "change_5d": "-0.95%",
+      "signal": "↓ 下行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-07 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "US Treasury 3M par yield",
+      "level": "4.37%",
+      "change_1d": "+3bp",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 2Y par yield",
+      "level": "4.79%",
+      "change_1d": "0bp",
+      "change_5d": "未核实",
+      "signal": "→ 持平",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 5Y par yield",
+      "level": "4.84%",
+      "change_1d": "-1bp",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 10Y par yield",
+      "level": "5.01%",
+      "change_1d": "0bp",
+      "change_5d": "未核实",
+      "signal": "→ 持平",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 30Y par yield",
+      "level": "5.37%",
+      "change_1d": "0bp",
+      "change_5d": "未核实",
+      "signal": "→ 持平",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "23.26",
+      "change_1d": "+1.59点",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "收盘，变动为指数点，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "收盘，变动为指数点",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "ICE Brent futures",
+      "level": "89.89",
+      "change_1d": "-1.90%",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "报道结算，美元/桶，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "报道结算，美元/桶",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "asset": "NYMEX WTI futures",
+      "level": "81.59",
+      "change_1d": "-1.88%",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "报道结算，美元/桶，1D参考2026-12-04，5D参考2026-11-30",
+      "status": "报道结算，美元/桶",
+      "as_of": "2026-12-07 美盘",
+      "sources": [
+        "S05"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_5d_coverage": {
+      "available": 4,
+      "total": 12,
+      "ratio": 0.3333333333333333
+    },
+    "explicit_gaps": [
+      "历史收盘及官方日表回读，未恢复当时网页或分钟快照，存在版本差异。",
+      "VIX及原油未核五日同口径序列。美债五日前基准未核。",
+      "未恢复全市场财报、地区公告、资金流与期权持仓扫描。"
+    ]
+  },
+  "what_changed": [
+    {
+      "yesterday": "2026-12-04 S&P 500 7297.07",
+      "today": "2026-12-07 7222.54（-1.02%）",
+      "why": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "yesterday": "2026-12-04 Russell 2000 2772.91",
+      "today": "2026-12-07 2725.26（-1.72%）",
+      "why": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "yesterday": "2026-12-04 US Treasury 10Y par yield 5.01%",
+      "today": "2026-12-07 5.01%（0bp）",
+      "why": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "yesterday": "2026-12-04 CBOE VIX 21.67",
+      "today": "2026-12-07 23.26（+1.59点）",
+      "why": "VIX收于23.26，日变动+1.59点。",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股收盘与市场广度｜风险收缩扩散至小盘",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-07 16:00 EST",
+      "event_time_sgt": "2026-12-08 05:00 SGT",
+      "importance": "★★★★★",
+      "direction": "风险收缩扩散至小盘",
+      "what_happened": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。同期市场观察，S&P 500 7222.54（日变动 -1.02%）；Nasdaq Composite 23826.04（日变动 -1.49%）；Russell 2000 2725.26（日变动 -1.72%）。",
+      "what_changed": "2026-12-07 S&P 500 7222.54（-1.02%），Nasdaq Composite 23826.04（-1.49%），Dow Jones Industrial Average 50420.61（-0.67%），Russell 2000 2725.26（-1.72%）。",
+      "why_it_matters": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "S&P 500"
+      ],
+      "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国利率与融资条件｜美债曲线",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-07 美盘，分钟未核",
+      "event_time_sgt": "2026-12-08 凌晨，分钟未核",
+      "importance": "★★★★★",
+      "direction": "2s10s +22bp",
+      "what_happened": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。同期市场观察，US Treasury 3M par yield 4.37%（日变动 +3bp）；US Treasury 2Y par yield 4.79%（日变动 0bp）；US Treasury 5Y par yield 4.84%（日变动 -1bp）。",
+      "what_changed": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "why_it_matters": "短端影响再融资，长端影响估值。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "美国短债",
+        "美国长债",
+        "成长股"
+      ],
+      "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "原油市场与成本传导｜原油结算",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-07 美盘，分钟未核",
+      "event_time_sgt": "2026-12-08 凌晨，分钟未核",
+      "importance": "★★★★★",
+      "direction": "油价回落",
+      "what_happened": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。同期市场观察，ICE Brent futures 89.89（日变动 -1.90%）；NYMEX WTI futures 81.59（日变动 -1.88%）。",
+      "what_changed": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "why_it_matters": "原油影响运输成本与通胀预期。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "Brent",
+        "WTI",
+        "航空股"
+      ],
+      "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "paragraphs": [
+        "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "证据缺口｜未核齐财报及披露日程",
+      "summary": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。 未核齐发行人财报与未来72小时业绩日历，不能据价格推算盈利修正。",
+      "paragraphs": [
+        "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。 未核齐发行人财报与未来72小时业绩日历，不能据价格推算盈利修正。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "paragraphs": [
+        "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "12月8日至9日FOMC会议，预计北京时间10日03:00发布声明。截止时决议未知。",
+      "paragraphs": [
+        "12月8日至9日FOMC会议，预计北京时间10日03:00发布声明。截止时决议未知。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "能源供应风险需与实际装运交叉核对。Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "paragraphs": [
+        "能源供应风险需与实际装运交叉核对。Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "资料缺口",
+      "summary": "中日欧加政策公告未逐项恢复，无法归因地区政策。",
+      "paragraphs": [
+        "中日欧加政策公告未逐项恢复，无法归因地区政策。",
+        "判断跨地区政策影响须分别确认公告时间、实施日期和适用范围。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "资料缺口",
+      "summary": "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
+      "paragraphs": [
+        "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
+        "指数调整须以编制机构公告及生效日期为准，个股涨跌不能证明被动调仓。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "缺少资金净流量。风险收缩扩散至小盘只描述价格关系。",
+      "paragraphs": [
+        "缺少资金净流量。风险收缩扩散至小盘只描述价格关系。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "资料缺口",
+      "summary": "缺少基金份额变化与申赎篮子，不能推断ETF净买入。",
+      "paragraphs": [
+        "缺少基金份额变化与申赎篮子，不能推断ETF净买入。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "VIX收于23.26，日变动+1.59点。 未核行权价分布与交易商净敞口。",
+      "paragraphs": [
+        "VIX收于23.26，日变动+1.59点。 未核行权价分布与交易商净敞口。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "paragraphs": [
+        "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "paragraphs": [
+        "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。 国债仅为定价基准，企业信用利差与新债条款未核。",
+      "paragraphs": [
+        "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。 国债仅为定价基准，企业信用利差与新债条款未核。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。",
+      "paragraphs": [
+        "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。 下一盘若披露继续推迟且波动率再升，应调低风险判断。",
+      "paragraphs": [
+        "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。 下一盘若披露继续推迟且波动率再升，应调低风险判断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S04"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "就业停滞",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "油价回落",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "2s10s +22bp",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "evidence": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "盈利修正未核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "资金流未核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "VIX收于23.26，日变动+1.59点。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "供应风险待核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。",
+      "sources": [
+        "S05"
+      ]
+    }
+  },
+  "scenario_matrix": {
+    "base_case": {
+      "label": "Base",
+      "probability": "未赋权",
+      "trigger": "股债延续当前分化",
+      "expected_market_reaction": "风险收缩扩散至小盘",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "what_invalidates_it": "英伟达披露进度明确且罗素收复周一跌幅"
+    },
+    "bull_case": {
+      "label": "Bull",
+      "probability": "未赋权",
+      "trigger": "英伟达披露进度明确且罗素收复周一跌幅",
+      "expected_market_reaction": "风险偏好回升，波动率下降",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "英伟达披露进度明确且罗素收复周一跌幅",
+      "what_invalidates_it": "披露继续推迟且波动率再升"
+    },
+    "bear_case": {
+      "label": "Bear",
+      "probability": "未赋权",
+      "trigger": "披露继续推迟且波动率再升",
+      "expected_market_reaction": "小盘与高估值股票承压",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "披露继续推迟且波动率再升",
+      "what_invalidates_it": "英伟达披露进度明确且罗素收复周一跌幅"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美国股票常规开盘",
+      "date": "2026-12-08",
+      "sgt": "2026-12-08 22:30 SGT",
+      "et": "2026-12-08 09:30 EST",
+      "consensus": "不适用",
+      "previous": "2026-12-07 S&P 500 7222.54（-1.02%），Nasdaq Composite 23826.04（-1.49%），Dow Jones Industrial Average 50420.61（-0.67%），Russell 2000 2725.26（-1.72%）。",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S01"
+      ],
+      "status": "预定，开盘按常规时段推算",
+      "why_it_matters": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "first_market": "美股与美债",
+      "bull_interpretation": "英伟达披露进度明确且罗素收复周一跌幅",
+      "bear_interpretation": "披露继续推迟且波动率再升",
+      "watch_first": [
+        "核对两年期收益率",
+        "比较纳指与小盘",
+        "跟踪VIX"
+      ]
+    },
+    {
+      "event": "FOMC利率声明",
+      "date": "2026-12-10",
+      "sgt": "2026-12-10 03:00 SGT",
+      "et": "2026-12-09 14:00 EST",
+      "consensus": "未核",
+      "previous": "前次声明未另核",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S07"
+      ],
+      "status": "预定，开盘按常规时段推算",
+      "why_it_matters": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+      "first_market": "美股与美债",
+      "bull_interpretation": "英伟达披露进度明确且罗素收复周一跌幅",
+      "bear_interpretation": "披露继续推迟且波动率再升",
+      "watch_first": [
+        "核对两年期收益率",
+        "比较纳指与小盘",
+        "跟踪VIX"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "披露继续推迟且波动率再升",
+      "why_not_fully_priced": "指数可能掩盖内部差异。",
+      "trigger": "披露继续推迟且波动率再升",
+      "transmission": "权重股→指数→风险偏好",
+      "first_asset": "Nasdaq Composite",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "risk": "能源供应意外收紧",
+      "why_not_fully_priced": "单日结算无法衡量尾部供应冲击。",
+      "trigger": "装运下降且油价跳升",
+      "transmission": "能源成本→利润率→消费",
+      "first_asset": "Brent",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "risk": "企业再融资成本上升",
+      "why_not_fully_priced": "国债曲线未包含企业信用利差。",
+      "trigger": "信用利差明显扩大",
+      "transmission": "收益率→折现率→成长股",
+      "first_asset": "Russell 2000",
+      "theme_id": "us_cross_asset_2026-12-07",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美国股票常规开盘",
+    "date": "2026-12-08",
+    "sgt": "2026-12-08 22:30 SGT",
+    "et": "2026-12-08 09:30 EST",
+    "consensus": "不适用",
+    "previous": "2026-12-07 S&P 500 7222.54（-1.02%），Nasdaq Composite 23826.04（-1.49%），Dow Jones Industrial Average 50420.61（-0.67%），Russell 2000 2725.26（-1.72%）。",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "sources": [
+      "S01"
+    ],
+    "status": "预定，开盘按常规时段推算",
+    "why_it_matters": "两年和十年美债收益率均持平，小盘却比纳指跌得更深。个股消息之外，还要防范风险预算普遍收缩。",
+    "first_market": "美股与美债",
+    "bull_interpretation": "英伟达披露进度明确且罗素收复周一跌幅",
+    "bear_interpretation": "披露继续推迟且波动率再升",
+    "watch_first": [
+      "核对两年期收益率",
+      "比较纳指与小盘",
+      "跟踪VIX"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-18T11:23:20+08:00",
+    "historical_cutoff_sgt": "2026-12-08 09:00 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "历史收盘及官方日表回读，未恢复当时网页或分钟快照，存在版本差异。",
+      "VIX及原油未核五日同口径序列。美债五日前基准未核。",
+      "未恢复全市场财报、地区公告、资金流与期权持仓扫描。"
+    ]
+  }
+}

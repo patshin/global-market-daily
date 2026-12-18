@@ -1,0 +1,971 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-15",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "data_cutoff_sgt": "2026-12-15 09:00 SGT",
+  "data_cutoff_et": "2026-12-14 20:00 EST",
+  "last_updated": "2026-12-18T11:23:09+08:00",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-15T09:00:00+08:00",
+    "started_at_sgt": "2026-12-18T11:20:22+08:00",
+    "research_cutoff_sgt": "2026-12-18T11:23:09+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "北京时间09:00历史截点，实际补档时间另列。"
+  },
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "sources_path": "data/sources/2026-12-15.json",
+  "comparison_basis": "前一已完成实际交易日同口径数值；历史原始信号卡未恢复，不能将周末视为新增市场收盘。",
+  "thesis": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。下一步观察银行企稳且标普收复7000点能否实现。",
+  "dominant_narrative": "2026-12-14 标普500收于6984.58（-1.15%）。摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+  "market_regime": {
+    "growth": {
+      "state": "需求待验证",
+      "evidence": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation": {
+      "state": "油价近稳",
+      "evidence": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "rates": {
+      "state": "长端回落",
+      "evidence": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings": {
+      "state": "盈利分化",
+      "evidence": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "liquidity": {
+      "state": "波动升高",
+      "evidence": "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "geopolitics": {
+      "state": "航运风险",
+      "evidence": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "overall": {
+      "state": "避险升温，银行承压",
+      "evidence": "2026-12-14 标普500收于6984.58（-1.15%）。摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "6984.58",
+      "change_1d": "-1.15%",
+      "change_5d": "-3.29%",
+      "signal": "↓ 下行",
+      "driver": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "23308.75",
+      "change_1d": "-1.18%",
+      "change_5d": "-2.17%",
+      "signal": "↓ 下行",
+      "driver": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "48499.55",
+      "change_1d": "-1.01%",
+      "change_5d": "-3.81%",
+      "signal": "↓ 下行",
+      "driver": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2620.58",
+      "change_1d": "-0.97%",
+      "change_5d": "-3.84%",
+      "signal": "↓ 下行",
+      "driver": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "US Treasury 3M par yield",
+      "level": "4.39%",
+      "change_1d": "+2bp",
+      "change_5d": "+2bp",
+      "signal": "↑ 上行",
+      "driver": "财政部固定期限曲线，按基点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Treasury daily",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 2Y par yield",
+      "level": "4.72%",
+      "change_1d": "-2bp",
+      "change_5d": "-7bp",
+      "signal": "↓ 下行",
+      "driver": "财政部固定期限曲线，按基点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Treasury daily",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 5Y par yield",
+      "level": "4.70%",
+      "change_1d": "-3bp",
+      "change_5d": "-14bp",
+      "signal": "↓ 下行",
+      "driver": "财政部固定期限曲线，按基点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Treasury daily",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 10Y par yield",
+      "level": "4.86%",
+      "change_1d": "-2bp",
+      "change_5d": "-15bp",
+      "signal": "↓ 下行",
+      "driver": "财政部固定期限曲线，按基点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Treasury daily",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 30Y par yield",
+      "level": "5.24%",
+      "change_1d": "-2bp",
+      "change_5d": "-13bp",
+      "signal": "↓ 下行",
+      "driver": "财政部固定期限曲线，按基点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Treasury daily",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "24.61",
+      "change_1d": "+1.36pts",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "隐含波动率，按指数点比较",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 Cboe close",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "ICE Brent futures",
+      "level": "84.78 USD/bbl",
+      "change_1d": "+0.01%",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 settlement",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "asset": "NYMEX WTI futures",
+      "level": "77.52 USD/bbl",
+      "change_1d": "+0.41%",
+      "change_5d": "未核实",
+      "signal": "↑ 上行",
+      "driver": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "status": "1D 2026-12-11，5D 2026-12-07；前收按报道点差或价差反推",
+      "as_of": "2026-12-14 settlement",
+      "sources": [
+        "S05"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_5d_coverage": {
+      "available": 9,
+      "total": 12,
+      "ratio": 0.75
+    },
+    "explicit_gaps": [
+      "历史回读无法复原当时网页版本、逐笔行情及原始信号卡。",
+      "未核实VIX五日前收盘和原油同月合约五日链，保留缺口。",
+      "未完整恢复全球公告、期权仓位与基金申赎。"
+    ]
+  },
+  "what_changed": [
+    {
+      "yesterday": "2026-12-11 S&P 500 7066.17",
+      "today": "2026-12-14 6984.58 -1.15%",
+      "why": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "yesterday": "2026-12-11 US Treasury 10Y par yield 4.88",
+      "today": "2026-12-14 4.86% -2bp",
+      "why": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "yesterday": "2026-12-11 ICE Brent futures 84.77",
+      "today": "2026-12-14 84.78 USD/bbl +0.01%",
+      "why": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股收盘与市场广度｜避险升温，银行承压",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-14 16:00 EST",
+      "event_time_sgt": "2026-12-15 05:00 SGT",
+      "importance": "★★★★★",
+      "direction": "↓ 下行",
+      "what_happened": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。同期市场观察，S&P 500 6984.58（日变动 -1.15%）；Nasdaq Composite 23308.75（日变动 -1.18%）；Russell 2000 2620.58（日变动 -0.97%）。",
+      "what_changed": "2026-12-14 6984.58 -1.15%。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "why_it_matters": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。",
+      "transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "affected_assets": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Russell 2000"
+      ],
+      "confirmation": "银行企稳且标普收复7000点。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "标普和小盘同步走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "theme_id": "equity_breadth",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国利率与融资条件｜美债曲线变化",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-14 日终",
+      "event_time_sgt": "2026-12-15 截点前",
+      "importance": "★★★★★",
+      "direction": "↓ 下行",
+      "what_happened": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。同期市场观察，US Treasury 3M par yield 4.39%（日变动 +2bp）；US Treasury 2Y par yield 4.72%（日变动 -2bp）；US Treasury 5Y par yield 4.70%（日变动 -3bp）。",
+      "what_changed": "2026-12-14 4.86% -2bp。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "why_it_matters": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "transmission": "国债收益率改变远期盈利折现值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "affected_assets": [
+        "US Treasury 10Y par yield",
+        "Nasdaq Composite",
+        "美国短债",
+        "美国长债",
+        "成长股"
+      ],
+      "confirmation": "十年期收益率回落且小盘上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "长端收益率上升且纳指转弱。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "theme_id": "rates",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "原油市场与成本传导｜能源供需再定价",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-14 日终",
+      "event_time_sgt": "2026-12-15 截点前",
+      "importance": "★★★★★",
+      "direction": "↑ 上行",
+      "what_happened": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "what_changed": "2026-12-14 84.78 USD/bbl +0.01%。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "why_it_matters": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "affected_assets": [
+        "ICE Brent futures",
+        "Nasdaq Composite",
+        "Brent",
+        "WTI",
+        "航空股"
+      ],
+      "confirmation": "油价回稳且运输股改善。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "invalidation": "油价急升且航空股下跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "theme_id": "energy",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  ],
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "sections": {
+    "top_catalysts": {
+      "title": "Top Market Catalysts",
+      "number": 1,
+      "status": "历史观察与分析",
+      "summary": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。下一步观察银行企稳且标普收复7000点能否实现。",
+      "paragraphs": [
+        "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。下一步观察银行企稳且标普收复7000点能否实现。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings": {
+      "title": "Important Earnings",
+      "number": 2,
+      "status": "证据缺口｜未核齐财报及披露日程",
+      "summary": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。 未取得完整财报及未来72小时发布清单。",
+      "paragraphs": [
+        "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。 未取得完整财报及未来72小时发布清单。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "title": "US Macro",
+      "number": 3,
+      "status": "历史观察与分析",
+      "summary": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "paragraphs": [
+        "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "central_banks": {
+      "title": "Central Banks",
+      "number": 4,
+      "status": "历史观察与分析",
+      "summary": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。 市场利率变化不能确认央行政策路径，未核实新增决议。",
+      "paragraphs": [
+        "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。 市场利率变化不能确认央行政策路径，未核实新增决议。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "geopolitics": {
+      "title": "Geopolitics",
+      "number": 5,
+      "status": "历史观察与分析",
+      "summary": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "paragraphs": [
+        "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "regional_policy": {
+      "title": "China / Japan / Europe / Canada Policy",
+      "number": 6,
+      "status": "历史观察与分析",
+      "summary": "日韩上涨、欧洲涨跌互现，美国早盘强势未能持续。 未核实四地新增政策文件。",
+      "paragraphs": [
+        "日韩上涨、欧洲涨跌互现，美国早盘强势未能持续。 未核实四地新增政策文件。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "index_changes": {
+      "title": "Index Changes",
+      "number": 7,
+      "status": "证据缺口",
+      "summary": "未核实成分股调整公告，无法估算被动交易量。",
+      "paragraphs": [
+        "未核实成分股调整公告，无法估算被动交易量。",
+        "指数调整须以编制机构公告及生效日期为准，个股涨跌不能证明被动调仓。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "flows": {
+      "title": "Capital Flows",
+      "number": 8,
+      "status": "历史观察与分析",
+      "summary": "纳指-1.18%，小盘-0.97%。相对收益不能确认资金流向。",
+      "paragraphs": [
+        "纳指-1.18%，小盘-0.97%。相对收益不能确认资金流向。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "etf": {
+      "title": "ETF",
+      "number": 9,
+      "status": "证据缺口",
+      "summary": "缺少基金份额变动及一级市场净申赎，保留空缺。",
+      "paragraphs": [
+        "缺少基金份额变动及一级市场净申赎，保留空缺。",
+        "需分别比较基金份额与资产净值，价格上涨本身也会推高管理规模。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "options": {
+      "title": "Options",
+      "number": 10,
+      "status": "历史观察与分析",
+      "summary": "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。",
+      "paragraphs": [
+        "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "treasury": {
+      "title": "Treasury",
+      "number": 11,
+      "status": "历史观察与分析",
+      "summary": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。",
+      "paragraphs": [
+        "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "commodities": {
+      "title": "Commodities",
+      "number": 12,
+      "status": "历史观察与分析",
+      "summary": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "paragraphs": [
+        "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "financing": {
+      "title": "Financing",
+      "number": 13,
+      "status": "历史观察与分析",
+      "summary": "五年期国债收益率为4.70%，日变动-3bp。缺少信用利差，企业融资成本方向未定。",
+      "paragraphs": [
+        "五年期国债收益率为4.70%，日变动-3bp。缺少信用利差，企业融资成本方向未定。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "breaking_news": {
+      "title": "Breaking News",
+      "number": 14,
+      "status": "历史观察与分析",
+      "summary": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。 收盘至截点未恢复完整快讯流。",
+      "paragraphs": [
+        "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。 收盘至截点未恢复完整快讯流。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "market_impact": {
+      "title": "Cross-Asset Market Impact",
+      "number": 15,
+      "status": "历史观察与分析",
+      "summary": "2026-12-14 标普500收于6984.58（-1.15%）。摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。银行企稳且标普收复7000点是风险改善的观察条件。",
+      "paragraphs": [
+        "2026-12-14 标普500收于6984.58（-1.15%）。摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。银行企稳且标普收复7000点是风险改善的观察条件。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "需求待验证",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "evidence": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "油价近稳",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "evidence": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "长端回落",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。",
+      "evidence": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "盈利分化",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。",
+      "evidence": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "波动升高",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。",
+      "evidence": "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "航运风险",
+      "yesterday": "原卡缺失，价格基准见2026-12-11",
+      "change_reason": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "evidence": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  },
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准｜避险升温，银行承压",
+      "probability": "未量化",
+      "trigger": "指数围绕6984.58整固",
+      "expected_market_reaction": "行业表现分化",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Russell 2000",
+        "CBOE VIX"
+      ],
+      "what_confirms_it": "纳指与道指继续分化",
+      "what_invalidates_it": "银行企稳且标普收复7000点"
+    },
+    "bull_case": {
+      "label": "上行｜修复扩散",
+      "probability": "未量化",
+      "trigger": "银行企稳且标普收复7000点",
+      "expected_market_reaction": "小盘补涨，波动率下降",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Russell 2000",
+        "CBOE VIX"
+      ],
+      "what_confirms_it": "十年期收益率回落且小盘上涨",
+      "what_invalidates_it": "标普和小盘同步走低"
+    },
+    "bear_case": {
+      "label": "下行｜风险收缩",
+      "probability": "未量化",
+      "trigger": "长端收益率上升且纳指转弱",
+      "expected_market_reaction": "成长估值收缩，避险需求上升",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Russell 2000",
+        "CBOE VIX"
+      ],
+      "what_confirms_it": "标普和小盘同步走低",
+      "what_invalidates_it": "十年期收益率回落且小盘上涨"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "S&P 500 美股开盘观察：银行企稳且标普收复7000点",
+      "date": "2026-12-15",
+      "sgt": "2026-12-15 22:30 SGT",
+      "et": "2026-12-15 09:30 EST",
+      "consensus": "观察窗口，不适用",
+      "previous": "6984.58",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "event": "US Treasury 10Y par yield 美股开盘观察：十年期收益率回落且小盘上涨",
+      "date": "2026-12-15",
+      "sgt": "2026-12-15 22:30 SGT",
+      "et": "2026-12-15 09:30 EST",
+      "consensus": "观察窗口，不适用",
+      "previous": "4.86%",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "event": "ICE Brent futures 美股开盘观察：油价回稳且运输股改善",
+      "date": "2026-12-15",
+      "sgt": "2026-12-15 22:30 SGT",
+      "et": "2026-12-15 09:30 EST",
+      "consensus": "观察窗口，不适用",
+      "previous": "84.78 USD/bbl",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "sources": [
+        "S05"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "市场广度恶化",
+      "why_not_fully_priced": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。 尚无仓位数据量化定价程度。",
+      "trigger": "标普和小盘同步走低",
+      "transmission": "盈利预期变化影响股票风险溢价",
+      "first_asset": "S&P 500",
+      "theme_id": "equity_breadth",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "risk": "久期估值下修",
+      "why_not_fully_priced": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。 尚无仓位数据量化定价程度。",
+      "trigger": "长端收益率上升且纳指转弱",
+      "transmission": "国债收益率改变远期盈利折现值",
+      "first_asset": "US Treasury 10Y par yield",
+      "theme_id": "rates",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "risk": "燃料成本挤压利润",
+      "why_not_fully_priced": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。 尚无仓位数据量化定价程度。",
+      "trigger": "油价急升且航空股下跌",
+      "transmission": "供给风险改变燃料成本与运输利润",
+      "first_asset": "ICE Brent futures",
+      "theme_id": "energy",
+      "lifecycle_state": "active",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "S&P 500 美股开盘观察：银行企稳且标普收复7000点",
+    "date": "2026-12-15",
+    "sgt": "2026-12-15 22:30 SGT",
+    "et": "2026-12-15 09:30 EST",
+    "consensus": "观察窗口，不适用",
+    "previous": "6984.58",
+    "actual": "待公布",
+    "importance": "★★★★",
+    "sources": [
+      "S01",
+      "S02"
+    ],
+    "status": "开盘观察窗口",
+    "why_it_matters": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。下一步观察银行企稳且标普收复7000点能否实现。",
+    "first_market": "美国股票",
+    "bull_interpretation": "标普与小盘股同步走强，支持风险偏好改善判断。",
+    "bear_interpretation": "指数冲高回落且小盘股下跌，反弹持续性存疑。",
+    "watch_first": [
+      "标普500相对前收盘表现",
+      "罗素2000相对标普500表现"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05"
+  ],
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-18T11:23:09+08:00",
+    "historical_cutoff_sgt": "2026-12-15 09:00 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "历史回读无法复原当时网页版本、逐笔行情及原始信号卡。",
+      "未核实VIX五日前收盘和原油同月合约五日链，保留缺口。",
+      "未完整恢复全球公告、期权仓位与基金申赎。"
+    ]
+  }
+}

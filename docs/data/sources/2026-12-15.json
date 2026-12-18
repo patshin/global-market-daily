@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-15",
+  "retrieved_at": "2026-12-18T11:23:09+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/e3bcc15def76e6735c90f45b11f08d9e",
+      "source_title": "2026-12-14 美股收盘及行业表现",
+      "published_at": "2026-12-14T21:22:15Z",
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-14 美股收盘及行业表现",
+      "historical_availability_note": "仅使用截至2026-12-14已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S02",
+      "source_name": "Associated Press",
+      "source_url": "https://apnews.com/article/d6b55f296c12d0c2611bacf28426635b",
+      "source_title": "2026-12-07 四指数五日基准",
+      "published_at": "2026-12-07",
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-07 四指数五日基准",
+      "historical_availability_note": "仅使用截至2026-12-14已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "source_title": "Daily Treasury Par Yield Curve Rates 截至2026-12-14",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "Official",
+      "confidence": "Medium-High",
+      "used_for": "Daily Treasury Par Yield Curve Rates 截至2026-12-14",
+      "historical_availability_note": "仅使用截至2026-12-14已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    },
+    {
+      "id": "S04",
+      "source_name": "Cboe / FRED",
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1444286",
+      "source_title": "VIXCLS 收盘值截至2026-12-14",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "VIXCLS 收盘值截至2026-12-14",
+      "historical_availability_note": "按Cboe原交易日收盘归属，FRED次日更新仅供回查，不主张该页面当时已更新。"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters",
+      "source_url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+      "source_title": "2026-12-14 原油市场与航运风险",
+      "published_at": null,
+      "retrieved_at": "2026-12-18T11:23:09+08:00",
+      "tier": "High-quality data/press",
+      "confidence": "Medium-High",
+      "used_for": "2026-12-14 原油市场与航运风险",
+      "historical_availability_note": "仅使用截至2026-12-14已完成交易日的公开观察。日终数据及滚动报道未恢复原始版本或精确更新时间。"
+    }
+  ]
+}

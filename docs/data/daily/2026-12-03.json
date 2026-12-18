@@ -1,0 +1,765 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-03",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "data_cutoff_sgt": "2026-12-03 09:00 SGT",
+  "data_cutoff_et": "2026-12-02 20:00 EST",
+  "last_updated": "2026-12-18T11:23:53+08:00",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-03T09:00:00+08:00",
+    "started_at_sgt": "2026-12-18T11:20:22+08:00",
+    "research_cutoff_sgt": "2026-12-18T11:23:53+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "实际生成时间与历史信息截止分列。"
+  },
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "sources_path": "data/sources/2026-12-03.json",
+  "comparison_basis": "上一实际交易日。周五五日变化按美联社周点差反算。",
+  "thesis": "多数股票上涨，英伟达拖累纳指。若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。",
+  "dominant_narrative": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。 2026-12-02 美股收盘，S&P 500 7,401.26（-0.04%），Nasdaq Composite 24,689.01（-0.45%），Dow Jones Industrial Average 51,257.32（+0.63%），Russell 2000 2,781.24（+0.55%）。 52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。 CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。 美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。",
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7,401.26",
+      "change_1d": "-0.04%",
+      "change_5d": "未核实",
+      "signal": "↓",
+      "driver": "按美联社收盘及点差反算日幅度",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "24,689.01",
+      "change_1d": "-0.45%",
+      "change_5d": "未核实",
+      "signal": "↓",
+      "driver": "按美联社收盘及点差反算日幅度",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "51,257.32",
+      "change_1d": "+0.63%",
+      "change_5d": "未核实",
+      "signal": "↑",
+      "driver": "按美联社收盘及点差反算日幅度",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2,781.24",
+      "change_1d": "+0.55%",
+      "change_5d": "未核实",
+      "signal": "↑",
+      "driver": "按美联社收盘及点差反算日幅度",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "asset": "US T-Bill 4W (coupon equivalent)",
+      "level": "4.20%",
+      "change_1d": "+0bp",
+      "change_5d": "未核实",
+      "signal": "持平",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 6W (coupon equivalent)",
+      "level": "4.21%",
+      "change_1d": "-1bp",
+      "change_5d": "未核实",
+      "signal": "↓",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 8W (coupon equivalent)",
+      "level": "4.20%",
+      "change_1d": "+0bp",
+      "change_5d": "未核实",
+      "signal": "持平",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 13W (coupon equivalent)",
+      "level": "4.32%",
+      "change_1d": "+0bp",
+      "change_5d": "未核实",
+      "signal": "持平",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 17W (coupon equivalent)",
+      "level": "4.44%",
+      "change_1d": "+3bp",
+      "change_5d": "未核实",
+      "signal": "↑",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 26W (coupon equivalent)",
+      "level": "4.54%",
+      "change_1d": "+1bp",
+      "change_5d": "未核实",
+      "signal": "↑",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "US T-Bill 52W (coupon equivalent)",
+      "level": "4.72%",
+      "change_1d": "+3bp",
+      "change_5d": "未核实",
+      "signal": "↑",
+      "driver": "短券票息等价收益率，变化以基点计",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "18.38",
+      "change_1d": "-0.88点",
+      "change_5d": "未核实",
+      "signal": "↓",
+      "driver": "收盘隐含波动率点差",
+      "status": "历史收盘",
+      "as_of": "2026-12-02",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1.0
+    },
+    "change_5d_coverage": {
+      "available": 0,
+      "total": 12,
+      "ratio": 0.0
+    },
+    "explicit_gaps": [
+      "未恢复当时网页及原生信号卡。日期为美东交易日，周末没有新收盘，变化仍指该交易日。",
+      "未核实长债、汇率及两油同月结算。短券不能代表长债。五日基准不足处留缺。",
+      "未恢复完整财报、基金流量和区域政策扫描，无法证明没有其他事件。"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04"
+  ],
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-18T11:23:53+08:00",
+    "historical_cutoff_sgt": "2026-12-03 09:00 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "未恢复当时网页及原生信号卡。日期为美东交易日，周末没有新收盘，变化仍指该交易日。",
+      "未核实长债、汇率及两油同月结算。短券不能代表长债。五日基准不足处留缺。",
+      "未恢复完整财报、基金流量和区域政策扫描，无法证明没有其他事件。"
+    ]
+  },
+  "what_changed": [
+    {
+      "yesterday": "前收VIX 19.26",
+      "today": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。",
+      "why": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。",
+      "sources": [
+        "S01",
+        "S03"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股收盘与市场广度｜权重与小盘表现分化",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-02 16:00 EST",
+      "event_time_sgt": "2026-12-03 05:00 SGT",
+      "importance": "★★★★",
+      "direction": "分化",
+      "what_happened": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；Nasdaq Composite 24,689.01（日变动 -0.45%）；Russell 2000 2,781.24（日变动 +0.55%）。",
+      "what_changed": "2026-12-02 美股收盘，S&P 500 7,401.26（-0.04%），Nasdaq Composite 24,689.01（-0.45%），Dow Jones Industrial Average 51,257.32（+0.63%），Russell 2000 2,781.24（+0.55%）。",
+      "why_it_matters": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "affected_assets": [
+        "Nasdaq",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Russell 2000"
+      ],
+      "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "theme_id": "Nasdaq",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国利率与融资条件｜短端利差变化",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-02 约15:30 EST",
+      "event_time_sgt": "2026-12-03 约04:30 SGT",
+      "importance": "★★★★",
+      "direction": "↑",
+      "what_happened": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。同期市场观察，US T-Bill 4W (coupon equivalent) 4.20%（日变动 +0bp）；US T-Bill 6W (coupon equivalent) 4.21%（日变动 -1bp）；US T-Bill 8W (coupon equivalent) 4.20%（日变动 +0bp）。",
+      "what_changed": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。",
+      "why_it_matters": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "affected_assets": [
+        "52W Bill",
+        "美国短债",
+        "美国长债",
+        "成长股"
+      ],
+      "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "theme_id": "52W Bill",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "期权市场与风险偏好｜波动率重估",
+      "status": "已完成交易日观察",
+      "event_time_et": "2026-12-02 16:15 EST",
+      "event_time_sgt": "2026-12-03 05:15 SGT",
+      "importance": "★★★★",
+      "direction": "↓",
+      "what_happened": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；CBOE VIX 18.38（日变动 -0.88点）。",
+      "what_changed": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。",
+      "why_it_matters": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+      "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
+      "affected_assets": [
+        "VIX",
+        "标普500期权",
+        "S&P 500"
+      ],
+      "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
+      "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+      "theme_id": "VIX",
+      "sources": [
+        "S03",
+        "S01"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "科技集中度风险",
+      "why_not_fully_priced": "指数涨跌掩盖个股贡献差异。",
+      "trigger": "纳指继续跑输小盘",
+      "transmission": "权重股拖累市值加权指数",
+      "first_asset": "Nasdaq",
+      "theme_id": "Nasdaq",
+      "lifecycle_state": "观察",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "risk": "短期融资成本抬升",
+      "why_not_fully_priced": "国库券未包含企业信用利差。",
+      "trigger": "一年期相对13周走高",
+      "transmission": "再融资成本上升压低估值",
+      "first_asset": "52W Bill",
+      "theme_id": "52W Bill",
+      "lifecycle_state": "观察",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "S02"
+      ]
+    },
+    {
+      "risk": "保护性买盘加速",
+      "why_not_fully_priced": "波动率收盘不能反映尾部持仓。",
+      "trigger": "VIX突破22并维持",
+      "transmission": "保护成本上升加大减仓压力",
+      "first_asset": "VIX",
+      "theme_id": "VIX",
+      "lifecycle_state": "观察",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "sources": [
+        "S03"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "分化延续",
+      "probability": "未估计",
+      "trigger": "纳指继续跑输小盘",
+      "expected_market_reaction": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。",
+      "assets_most_sensitive": [
+        "Nasdaq",
+        "Russell 2000",
+        "VIX"
+      ],
+      "what_confirms_it": "小盘保持相对强势",
+      "what_invalidates_it": "纳指转为领涨"
+    },
+    "bull_case": {
+      "label": "上涨扩散",
+      "probability": "未估计",
+      "trigger": "科技与小盘同步上涨",
+      "expected_market_reaction": "指数广度改善，保护需求减弱",
+      "assets_most_sensitive": [
+        "Nasdaq",
+        "Russell 2000",
+        "VIX"
+      ],
+      "what_confirms_it": "VIX跌破18",
+      "what_invalidates_it": "上涨家数持续减少"
+    },
+    "bear_case": {
+      "label": "风险扩散",
+      "probability": "未估计",
+      "trigger": "VIX升破22且小盘下跌",
+      "expected_market_reaction": "波动率上升，股票承压",
+      "assets_most_sensitive": [
+        "Nasdaq",
+        "Russell 2000",
+        "VIX"
+      ],
+      "what_confirms_it": "标普与小盘同步下行",
+      "what_invalidates_it": "VIX跌回20以下"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美国11月就业报告",
+      "date": "2026-12-04",
+      "sgt": "2026-12-04 21:30 SGT",
+      "et": "2026-12-04 08:30 EST",
+      "consensus": "当时预期未核实",
+      "previous": "未核实原始前值",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美国11月就业报告",
+    "date": "2026-12-04",
+    "sgt": "2026-12-04 21:30 SGT",
+    "et": "2026-12-04 08:30 EST",
+    "consensus": "当时预期未核实",
+    "previous": "未核实原始前值",
+    "actual": "待公布",
+    "importance": "★★★★",
+    "sources": [
+      "S04"
+    ],
+    "status": "预定",
+    "why_it_matters": "检验就业需求及工资压力",
+    "first_market": "美债",
+    "bull_interpretation": "成本降温且产出稳定",
+    "bear_interpretation": "成本上升或需求急降",
+    "watch_first": [
+      "非农",
+      "时薪"
+    ]
+  },
+  "market_regime": {
+    "growth": {
+      "state": "待公布",
+      "evidence": "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "inflation": {
+      "state": "待核",
+      "evidence": "短券利率无法分离通胀补偿。",
+      "sources": [
+        "S02"
+      ]
+    },
+    "rates": {
+      "state": "期限分化",
+      "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。",
+      "sources": [
+        "S02"
+      ]
+    },
+    "earnings": {
+      "state": "盈利预测未核",
+      "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "state": "波动代理",
+      "evidence": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "geopolitics": {
+      "state": "待核",
+      "evidence": "未取得可归因的地缘冲击证据。",
+      "sources": []
+    },
+    "overall": {
+      "state": "多数股票上涨，英伟达拖累纳指",
+      "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。 2026-12-02 美股收盘，S&P 500 7,401.26（-0.04%），Nasdaq Composite 24,689.01（-0.45%），Dow Jones Industrial Average 51,257.32（+0.63%），Russell 2000 2,781.24（+0.55%）。 52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。 CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。 美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "待公布",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "待核",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "短券利率无法分离通胀补偿。",
+      "sources": [
+        "S02"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "期限分化",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。",
+      "sources": [
+        "S02"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "盈利预测未核",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "波动代理",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "待核",
+      "yesterday": "原始信号未恢复",
+      "change_reason": "未计算跨期信号变化",
+      "evidence": "未取得可归因的地缘冲击证据。",
+      "sources": []
+    }
+  },
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "观察与分析",
+      "summary": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。",
+      "paragraphs": [
+        "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "证据缺口",
+      "summary": "未能核实截止时已发布的重要公司财报、指引原文及未来72小时完整日程。英伟达股价波动不能用作盈利修正证据。",
+      "paragraphs": [
+        "未能核实截止时已发布的重要公司财报、指引原文及未来72小时完整日程。英伟达股价波动不能用作盈利修正证据。"
+      ],
+      "tables": [],
+      "sources": [],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "观察与分析",
+      "summary": "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。",
+      "paragraphs": [
+        "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "观察与分析",
+      "summary": "短券期限差同时包含政策预期和资金需求，不能据此推断央行承诺。",
+      "paragraphs": [
+        "短券期限差同时包含政策预期和资金需求，不能据此推断央行承诺。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "证据缺口",
+      "summary": "未恢复可独立验证的地缘事件时间线。后续核对运输时长和保险费率，区分消息引起的波动与实际供应减少。",
+      "paragraphs": [
+        "未恢复可独立验证的地缘事件时间线。",
+        "多数股票上涨，英伟达拖累纳指。若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "证据缺口",
+      "summary": "中国、日本、欧洲及加拿大政策原文未完整核验。",
+      "paragraphs": [
+        "中国、日本、欧洲及加拿大政策原文未完整核验。",
+        "判断跨地区政策影响须分别确认公告时间、实施日期和适用范围。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "观察与分析",
+      "summary": "2026-12-02 美股收盘，S&P 500 7,401.26（-0.04%），Nasdaq Composite 24,689.01（-0.45%），Dow Jones Industrial Average 51,257.32（+0.63%），Russell 2000 2,781.24（+0.55%）。",
+      "paragraphs": [
+        "2026-12-02 美股收盘，S&P 500 7,401.26（-0.04%），Nasdaq Composite 24,689.01（-0.45%），Dow Jones Industrial Average 51,257.32（+0.63%），Russell 2000 2,781.24（+0.55%）。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "证据缺口",
+      "summary": "股指相对收益不能证明资金净流向，未取得托管流量。",
+      "paragraphs": [
+        "股指相对收益不能证明资金净流向，未取得托管流量。",
+        "指数涨跌不能替代申赎数据，判断净流入还要核对份额变化与基金净值。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "证据缺口",
+      "summary": "一级市场净申赎未核实，不能从小盘表现反推ETF净买入。",
+      "paragraphs": [
+        "一级市场净申赎未核实，不能从小盘表现反推ETF净买入。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "观察与分析",
+      "summary": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。未核实期权持仓结构。",
+      "paragraphs": [
+        "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。未核实期权持仓结构。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "观察与分析",
+      "summary": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。",
+      "paragraphs": [
+        "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "证据缺口",
+      "summary": "未核实原油同月结算及贵金属收盘。比较能源成本应匹配相同交割月份，避免把换月价差计作实际涨幅。",
+      "paragraphs": [
+        "未核实原油同月结算及贵金属收盘。",
+        "多数股票上涨，英伟达拖累纳指。若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "观察与分析",
+      "summary": "短券仅给出无风险参考，企业新发利差和认购倍数未核。",
+      "paragraphs": [
+        "短券仅给出无风险参考，企业新发利差和认购倍数未核。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "观察与分析",
+      "summary": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。",
+      "paragraphs": [
+        "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "观察与分析",
+      "summary": "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。",
+      "paragraphs": [
+        "若小盘继续跑赢且VIX回落，指数停滞仍可伴随风险偏好扩散。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    }
+  },
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ]
+}

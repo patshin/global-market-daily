@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-10",
+  "edition": "Morning Official · 历史补档",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "data_cutoff_sgt": "2026-12-10 09:00 SGT",
+  "data_cutoff_et": "2026-12-09 20:00 EST",
+  "last_updated": "2026-12-18T11:23:20+08:00",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-10T09:00:00+08:00",
+    "started_at_sgt": "2026-12-18T11:20:19+08:00",
+    "research_cutoff_sgt": "2026-12-18T11:23:20+08:00",
+    "mode": "retrospective_reconstruction_not_contemporaneous",
+    "note": "独立历史重建，北京时间09:00封卷。"
+  },
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": false
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "reconstructed_daily",
+  "sources_path": "data/sources/2026-12-10.json",
+  "comparison_basis": "前一已完成实际交易日同口径数值；历史原始信号卡未恢复，不能将周末视为新增市场收盘。",
+  "thesis": "加息后股债波动收敛。政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+  "dominant_narrative": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。 2026-12-09 S&P 500 7258.07（+0.01%），Nasdaq Composite 24063.38（+0.16%），Dow Jones Industrial Average 50735.17（-0.01%），Russell 2000 2734.85（+0.68%）。 美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。 VIX收于20.73，日变动-1.10点。 Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。 12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。 政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+  "market_regime": {
+    "growth": {
+      "state": "就业停滞",
+      "evidence": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "inflation": {
+      "state": "油价回落",
+      "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "rates": {
+      "state": "2s10s +14bp",
+      "evidence": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings": {
+      "state": "盈利修正未核",
+      "evidence": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "state": "资金流未核",
+      "evidence": "VIX收于20.73，日变动-1.10点。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitics": {
+      "state": "供应风险待核",
+      "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "overall": {
+      "state": "加息后股债波动收敛",
+      "evidence": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。 2026-12-09 S&P 500 7258.07（+0.01%），Nasdaq Composite 24063.38（+0.16%），Dow Jones Industrial Average 50735.17（-0.01%），Russell 2000 2734.85（+0.68%）。 美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。 VIX收于20.73，日变动-1.10点。 Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。 12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。 政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7258.07",
+      "change_1d": "+0.01%",
+      "change_5d": "-1.93%",
+      "signal": "↑ 上行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-09 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "24063.38",
+      "change_1d": "+0.16%",
+      "change_5d": "-2.53%",
+      "signal": "↑ 上行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-09 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Dow Jones Industrial Average",
+      "level": "50735.17",
+      "change_1d": "-0.01%",
+      "change_5d": "-1.02%",
+      "signal": "↓ 下行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-09 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2734.85",
+      "change_1d": "+0.68%",
+      "change_5d": "-1.67%",
+      "signal": "↑ 上行",
+      "driver": "现金指数，按AP点差反推前收，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "现金指数，按AP点差反推前收",
+      "as_of": "2026-12-09 16:00 EST",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "US Treasury 3M par yield",
+      "level": "4.38%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "↑ 上行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 2Y par yield",
+      "level": "4.78%",
+      "change_1d": "-5bp",
+      "change_5d": "-8bp",
+      "signal": "↓ 下行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 5Y par yield",
+      "level": "4.78%",
+      "change_1d": "-7bp",
+      "change_5d": "-13bp",
+      "signal": "↓ 下行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 10Y par yield",
+      "level": "4.92%",
+      "change_1d": "-9bp",
+      "change_5d": "-15bp",
+      "signal": "↓ 下行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US Treasury 30Y par yield",
+      "level": "5.31%",
+      "change_1d": "-7bp",
+      "change_5d": "-11bp",
+      "signal": "↓ 下行",
+      "driver": "财政部日表，变动为基点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "财政部日表，变动为基点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "CBOE VIX",
+      "level": "20.73",
+      "change_1d": "-1.10点",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "收盘，变动为指数点，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "收盘，变动为指数点",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "ICE Brent futures",
+      "level": "89.70",
+      "change_1d": "-1.16%",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "报道结算，美元/桶，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "报道结算，美元/桶",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S05"
+      ]
+    },
+    {
+      "asset": "NYMEX WTI futures",
+      "level": "82.01",
+      "change_1d": "-0.34%",
+      "change_5d": "未核实",
+      "signal": "↓ 下行",
+      "driver": "报道结算，美元/桶，1D参考2026-12-08，5D参考2026-12-02",
+      "status": "报道结算，美元/桶",
+      "as_of": "2026-12-09 美盘",
+      "sources": [
+        "S05"
+      ]
+    }
+  ],
+  "market_tape_data_quality": {
+    "publish_status": "历史重建",
+    "asset_count": 12,
+    "level_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_1d_coverage": {
+      "available": 12,
+      "total": 12,
+      "ratio": 1
+    },
+    "change_5d_coverage": {
+      "available": 9,
+      "total": 12,
+      "ratio": 0.75
+    },
+    "explicit_gaps": [
+      "历史收盘及官方日表回读，未恢复当时网页或分钟快照，存在版本差异。",
+      "VIX及原油未核五日同口径序列。",
+      "未恢复全市场财报、地区公告、资金流与期权持仓扫描。"
+    ]
+  },
+  "what_changed": [
+    {
+      "yesterday": "2026-12-08 S&P 500 7257.08",
+      "today": "2026-12-09 7258.07（+0.01%）",
+      "why": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "yesterday": "2026-12-08 Russell 2000 2716.49",
+      "today": "2026-12-09 2734.85（+0.68%）",
+      "why": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "yesterday": "2026-12-08 US Treasury 10Y par yield 5.01%",
+      "today": "2026-12-09 4.92%（-9bp）",
+      "why": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "yesterday": "2026-12-08 CBOE VIX 21.83",
+      "today": "2026-12-09 20.73（-1.10点）",
+      "why": "VIX收于20.73，日变动-1.10点。",
+      "sources": [
+        "S04"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股收盘与市场广度｜加息后股债波动收敛",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-09 16:00 EST",
+      "event_time_sgt": "2026-12-10 05:00 SGT",
+      "importance": "★★★★★",
+      "direction": "加息后股债波动收敛",
+      "what_happened": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。同期市场观察，S&P 500 7258.07（日变动 +0.01%）；Nasdaq Composite 24063.38（日变动 +0.16%）；Russell 2000 2734.85（日变动 +0.68%）。",
+      "what_changed": "2026-12-09 S&P 500 7258.07（+0.01%），Nasdaq Composite 24063.38（+0.16%），Dow Jones Industrial Average 50735.17（-0.01%），Russell 2000 2734.85（+0.68%）。",
+      "why_it_matters": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "S&P 500"
+      ],
+      "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国利率与融资条件｜联储加息",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-09 14:00 EST",
+      "event_time_sgt": "2026-12-10 03:00 SGT",
+      "importance": "★★★★★",
+      "direction": "2s10s +14bp",
+      "what_happened": "12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。同期市场观察，US Treasury 3M par yield 4.38%（日变动 +1bp）；US Treasury 2Y par yield 4.78%（日变动 -5bp）；US Treasury 5Y par yield 4.78%（日变动 -7bp）。",
+      "what_changed": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "why_it_matters": "短端影响再融资，长端影响估值。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "美国短债",
+        "美国长债",
+        "成长股"
+      ],
+      "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "原油市场与成本传导｜原油结算",
+      "status": "Confirmed",
+      "event_time_et": "2026-12-09 美盘，分钟未核",
+      "event_time_sgt": "2026-12-10 凌晨，分钟未核",
+      "importance": "★★★★★",
+      "direction": "油价回落",
+      "what_happened": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。同期市场观察，ICE Brent futures 89.70（日变动 -1.16%）；NYMEX WTI futures 82.01（日变动 -0.34%）。",
+      "what_changed": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "why_it_matters": "原油影响运输成本与通胀预期。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield",
+        "Brent",
+        "WTI",
+        "航空股"
+      ],
+      "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "paragraphs": [
+        "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "证据缺口｜未核齐财报及披露日程",
+      "summary": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。 未核齐发行人财报与未来72小时业绩日历，不能据价格推算盈利修正。",
+      "paragraphs": [
+        "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。 未核齐发行人财报与未来72小时业绩日历，不能据价格推算盈利修正。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "paragraphs": [
+        "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。",
+      "paragraphs": [
+        "12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "能源供应风险需与实际装运交叉核对。Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "paragraphs": [
+        "能源供应风险需与实际装运交叉核对。Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "资料缺口",
+      "summary": "中日欧加政策公告未逐项恢复，无法归因地区政策。",
+      "paragraphs": [
+        "中日欧加政策公告未逐项恢复，无法归因地区政策。",
+        "判断跨地区政策影响须分别确认公告时间、实施日期和适用范围。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "资料缺口",
+      "summary": "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
+      "paragraphs": [
+        "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
+        "指数调整须以编制机构公告及生效日期为准，个股涨跌不能证明被动调仓。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "缺少资金净流量。加息后股债波动收敛只描述价格关系。",
+      "paragraphs": [
+        "缺少资金净流量。加息后股债波动收敛只描述价格关系。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "资料缺口",
+      "summary": "缺少基金份额变化与申赎篮子，不能推断ETF净买入。",
+      "paragraphs": [
+        "缺少基金份额变化与申赎篮子，不能推断ETF净买入。"
+      ],
+      "tables": [],
+      "sources": []
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "VIX收于20.73，日变动-1.10点。 未核行权价分布与交易商净敞口。",
+      "paragraphs": [
+        "VIX收于20.73，日变动-1.10点。 未核行权价分布与交易商净敞口。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "paragraphs": [
+        "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "paragraphs": [
+        "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。 国债仅为定价基准，企业信用利差与新债条款未核。",
+      "paragraphs": [
+        "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。 国债仅为定价基准，企业信用利差与新债条款未核。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。",
+      "paragraphs": [
+        "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "已核观察与分析，范围见正文",
+      "summary": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。 下一盘若长端重返5%以上且小盘转跌，应调低风险判断。",
+      "paragraphs": [
+        "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。 下一盘若长端重返5%以上且小盘转跌，应调低风险判断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S04"
+      ]
+    }
+  },
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "就业停滞",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "美国11月非农减少6千人，失业率4.0%（12月4日首发）。单月就业停滞使需求能否承受高利率成为观察重点。",
+      "sources": [
+        "S06"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "油价回落",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "sources": [
+        "S05"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "2s10s +14bp",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "evidence": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。",
+      "sources": [
+        "S03"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "盈利修正未核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。",
+      "sources": [
+        "S01"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "资金流未核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "VIX收于20.73，日变动-1.10点。",
+      "sources": [
+        "S04"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "供应风险待核",
+      "yesterday": "原信号卡未恢复",
+      "change_reason": "仅据当前可核观察判断，无法比较原评级。",
+      "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。",
+      "sources": [
+        "S05"
+      ]
+    }
+  },
+  "scenario_matrix": {
+    "base_case": {
+      "label": "Base",
+      "probability": "未赋权",
+      "trigger": "股债延续当前分化",
+      "expected_market_reaction": "加息后股债波动收敛",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "what_invalidates_it": "十年期维持5%下方且小盘延续上涨"
+    },
+    "bull_case": {
+      "label": "Bull",
+      "probability": "未赋权",
+      "trigger": "十年期维持5%下方且小盘延续上涨",
+      "expected_market_reaction": "风险偏好回升，波动率下降",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "十年期维持5%下方且小盘延续上涨",
+      "what_invalidates_it": "长端重返5%以上且小盘转跌"
+    },
+    "bear_case": {
+      "label": "Bear",
+      "probability": "未赋权",
+      "trigger": "长端重返5%以上且小盘转跌",
+      "expected_market_reaction": "小盘与高估值股票承压",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "US Treasury 10Y par yield"
+      ],
+      "what_confirms_it": "长端重返5%以上且小盘转跌",
+      "what_invalidates_it": "十年期维持5%下方且小盘延续上涨"
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美国股票常规开盘",
+      "date": "2026-12-10",
+      "sgt": "2026-12-10 22:30 SGT",
+      "et": "2026-12-10 09:30 EST",
+      "consensus": "不适用",
+      "previous": "2026-12-09 S&P 500 7258.07（+0.01%），Nasdaq Composite 24063.38（+0.16%），Dow Jones Industrial Average 50735.17（-0.01%），Russell 2000 2734.85（+0.68%）。",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "sources": [
+        "S01"
+      ],
+      "status": "预定，开盘按常规时段推算",
+      "why_it_matters": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+      "first_market": "美股与美债",
+      "bull_interpretation": "十年期维持5%下方且小盘延续上涨",
+      "bear_interpretation": "长端重返5%以上且小盘转跌",
+      "watch_first": [
+        "核对两年期收益率",
+        "比较纳指与小盘",
+        "跟踪VIX"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "长端重返5%以上且小盘转跌",
+      "why_not_fully_priced": "指数可能掩盖内部差异。",
+      "trigger": "长端重返5%以上且小盘转跌",
+      "transmission": "权重股→指数→风险偏好",
+      "first_asset": "Nasdaq Composite",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "risk": "能源供应意外收紧",
+      "why_not_fully_priced": "单日结算无法衡量尾部供应冲击。",
+      "trigger": "装运下降且油价跳升",
+      "transmission": "能源成本→利润率→消费",
+      "first_asset": "Brent",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "risk": "企业再融资成本上升",
+      "why_not_fully_priced": "国债曲线未包含企业信用利差。",
+      "trigger": "信用利差明显扩大",
+      "transmission": "收益率→折现率→成长股",
+      "first_asset": "Russell 2000",
+      "theme_id": "us_cross_asset_2026-12-09",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美国股票常规开盘",
+    "date": "2026-12-10",
+    "sgt": "2026-12-10 22:30 SGT",
+    "et": "2026-12-10 09:30 EST",
+    "consensus": "不适用",
+    "previous": "2026-12-09 S&P 500 7258.07（+0.01%），Nasdaq Composite 24063.38（+0.16%），Dow Jones Industrial Average 50735.17（-0.01%），Russell 2000 2734.85（+0.68%）。",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "sources": [
+      "S01"
+    ],
+    "status": "预定，开盘按常规时段推算",
+    "why_it_matters": "政策利率上调与长债收益率下行同时出现。小盘领涨显示短线承压后买盘回流，持续性取决于融资成本。",
+    "first_market": "美股与美债",
+    "bull_interpretation": "十年期维持5%下方且小盘延续上涨",
+    "bear_interpretation": "长端重返5%以上且小盘转跌",
+    "watch_first": [
+      "核对两年期收益率",
+      "比较纳指与小盘",
+      "跟踪VIX"
+    ]
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07"
+  ],
+  "reconstruction": {
+    "is_reconstructed": true,
+    "reconstructed_at": "2026-12-18T11:23:20+08:00",
+    "historical_cutoff_sgt": "2026-12-10 09:00 SGT",
+    "original_contemporaneous_snapshot_recovered": false,
+    "limitations": [
+      "历史收盘及官方日表回读，未恢复当时网页或分钟快照，存在版本差异。",
+      "VIX及原油未核五日同口径序列。",
+      "未恢复全市场财报、地区公告、资金流与期权持仓扫描。"
+    ]
+  }
+}
