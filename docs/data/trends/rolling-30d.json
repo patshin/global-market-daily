@@ -1415,12 +1415,12 @@
       "regime_label": "多数股票上涨，英伟达拖累纳指",
       "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "?",
-        "inflation": "?",
+        "growth": "↑",
+        "inflation": "↓",
         "rates": "↕",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1471,14 +1471,24 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "待公布",
-          "basis": "日报原文",
-          "evidence": "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。"
+          "text": "就业增长代理 · ADP月报",
+          "basis": "历史补证 · 发布 2026-12-02",
+          "evidence": "11月美国私营就业净增7.6万人，10月修订后为6.7万人。仅反映私营就业，官方非农尚未公布。",
+          "original": "待公布",
+          "supplemented": true,
+          "title": "ADP · November 2026 National Employment Report",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+          "related": []
         },
         "inflation": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "短券利率无法分离通胀补偿。"
+          "text": "价格压力代理 · ISM月报",
+          "basis": "历史补证 · 发布 2026-12-01",
+          "evidence": "11月制造业购进价格指数从75.2降至70.2。价格仍在上涨，涨价范围收窄。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "ISM · Manufacturing PMI, November 2026",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+          "related": []
         },
         "rates": {
           "text": "期限分化",
@@ -1486,19 +1496,42 @@
           "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。"
         },
         "earnings": {
-          "text": "盈利预测未核",
-          "basis": "日报原文",
-          "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。"
+          "text": "盈利预期修正 · FactSet周报 11-20",
+          "basis": "历史补证 · 发布 2026-11-20",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.3%调整至28.9%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利预测未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 11-20",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动代理",
-          "basis": "日报原文",
-          "evidence": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-02",
+          "evidence": "12月1日SOFR为4.02%，同期准备金利率为3.90%。两者之差由上个交易日+13bp变为+12bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动代理",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "未取得可归因的地缘冲击证据。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-02T19:09:00+03:00",
+          "evidence": "12月2日英国UKMTO通报，1艘液化天然气船驶出霍尔木兹海峡时遭不明弹体击中，船员安全。由出航转为遇袭，航运风险上升。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "LNG tanker struck in Hormuz strait: maritime agency",
+          "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
+          "related": [
+            "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/"
+          ]
         }
       }
     },
@@ -1509,12 +1542,12 @@
       "regime_label": "科技反弹有限，盘中波动高于收盘所示",
       "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "?",
-        "inflation": "?",
+        "growth": "↑",
+        "inflation": "↓",
         "rates": "↕",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1565,14 +1598,24 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "待公布",
-          "basis": "日报原文",
-          "evidence": "美国11月就业报告将在12月4日北京时间21:30公布。关注工资和就业是否同步降温，截止时实际值未知。"
+          "text": "就业增长代理 · 12月03日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-03T08:30:00-05:00",
+          "evidence": "截至11月28日当周，美国初请失业金人数由19.1万变为18.1万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "待公布",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/120326.pdf",
+          "related": []
         },
         "inflation": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "短券利率无法分离通胀补偿。"
+          "text": "价格压力代理 · 12月3日发布的ISM月报",
+          "basis": "历史补证 · 发布 2026-12-03",
+          "evidence": "11月服务业购进价格指数由73.0降至68.5，回落4.5点。反映价格压力缓和，不能解读为CPI下跌。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "ISM · Services PMI, November 2026",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/?asof=20261203",
+          "related": []
         },
         "rates": {
           "text": "期限分化",
@@ -1580,19 +1623,40 @@
           "evidence": "52周券收益率4.71%（-1bp），较13周券高39bp。13周持平，一年期微降，短端未呈一致下移。"
         },
         "earnings": {
-          "text": "盈利预测未核",
-          "basis": "日报原文",
-          "evidence": "英伟达在参议员质询后震荡。标普早盘一度跌0.8%，午间一度涨0.3%，小盘收跌。"
+          "text": "盈利预期修正 · FactSet周报 11-20",
+          "basis": "历史补证 · 发布 2026-11-20",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.3%调整至28.9%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利预测未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 11-20",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动代理",
-          "basis": "日报原文",
-          "evidence": "CBOE VIX 18.46（+0.08点）。盘中最高21.87，收盘接近前值，日终读数掩盖了盘中保护需求。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-03",
+          "evidence": "12月2日SOFR为3.99%，同期准备金利率为3.90%。两者之差由上个交易日+12bp变为+9bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动代理",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "未取得可归因的地缘冲击证据。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-03T06:51:00-05:00",
+          "evidence": "12月3日美联社报道，胡塞导弹遭拦截后碎片落入利雅得，造成4人受伤。威胁已造成人员伤害。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "Debris from intercepted Houthi missile in Riyadh injures 4, and other Mideast news",
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/debris-from-intercepted-houthi-missile-in-riyadh-injures-4-and-other-mideast-news",
+          "related": []
         }
       }
     },
@@ -1604,11 +1668,11 @@
       "dominant_theme_id": "global_duration",
       "signals": {
         "growth": "→",
-        "inflation": "?",
+        "inflation": "↓",
         "rates": "↕",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1664,9 +1728,14 @@
           "evidence": "美国11月非农就业减少6千人，失业率4.0%。就业近乎停滞，尚不能据此确认持续裁员。"
         },
         "inflation": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "短券利率无法分离通胀补偿。"
+          "text": "价格压力代理 · 12月3日发布的ISM月报",
+          "basis": "历史补证 · 发布 2026-12-03",
+          "evidence": "11月服务业购进价格指数由73.0降至68.5，回落4.5点。反映价格压力缓和，不能解读为CPI下跌。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "ISM · Services PMI, November 2026",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/?asof=20261203",
+          "related": []
         },
         "rates": {
           "text": "期限分化",
@@ -1674,19 +1743,40 @@
           "evidence": "52周券收益率4.67%（-4bp），较13周券高34bp。一年期回落而13周上行，期限利差收窄5bp。"
         },
         "earnings": {
-          "text": "盈利预测未核",
-          "basis": "日报原文",
-          "evidence": "标普上涨家数多于下跌家数，但英伟达拖累指数。收益率回落未抵消对AI投资回报的担忧。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利预测未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动代理",
-          "basis": "日报原文",
-          "evidence": "CBOE VIX 21.67（+3.21点）。波动率跳升与纳指领跌同时发生，需防范对冲成本上升。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "12月3日SOFR为3.93%，同期准备金利率为3.90%。两者之差由上个交易日+9bp变为+3bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动代理",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "未取得可归因的地缘冲击证据。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-04T15:15:00+03:00",
+          "evidence": "12月3日晚起，伊朗革命卫队海军称3艘试图通过霍尔木兹海峡的油轮触雷起火，另2艘掉头。由通行转为受损或折返，风险上升。 船损为伊方说法，未独立核实。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "Iran says 3 tankers struck mines in Strait of Hormuz",
+          "url": "https://www.arabnews.com/middle-east/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-3015204",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -1700,11 +1790,11 @@
       "dominant_theme_id": "market_structure",
       "signals": {
         "growth": "→",
-        "inflation": "?",
+        "inflation": "↓",
         "rates": "↕",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1760,9 +1850,14 @@
           "evidence": "美国11月非农就业减少6千人，失业率4.0%。就业近乎停滞，尚不能据此确认持续裁员。"
         },
         "inflation": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "短券利率无法分离通胀补偿。"
+          "text": "价格压力代理 · 12月3日发布的ISM月报",
+          "basis": "历史补证 · 发布 2026-12-03",
+          "evidence": "11月服务业购进价格指数由73.0降至68.5，回落4.5点。反映价格压力缓和，不能解读为CPI下跌。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "ISM · Services PMI, November 2026",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/?asof=20261203",
+          "related": []
         },
         "rates": {
           "text": "期限分化",
@@ -1770,19 +1865,42 @@
           "evidence": "52周券收益率4.67%（-4bp），较13周券高34bp。一年期回落而13周上行，期限利差收窄5bp。"
         },
         "earnings": {
-          "text": "盈利预测未核",
-          "basis": "日报原文",
-          "evidence": "周六没有新增美国现金收盘。周五标普全周仅跌0.42点，罗素周涨22.61点，纳指周涨57.28点。周度韧性与周五抛压同时存在。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利预测未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动代理",
-          "basis": "日报原文",
-          "evidence": "CBOE VIX 21.67（+3.21点）。波动率跳升与纳指领跌同时发生，需防范对冲成本上升。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "12月3日SOFR为3.93%，同期准备金利率为3.90%。两者之差由上个交易日+9bp变为+3bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动代理",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "待核",
-          "basis": "日报原文",
-          "evidence": "未取得可归因的地缘冲击证据。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-05T22:00:00+05:30",
+          "evidence": "12月5日沙特主导的联军宣布对胡塞武装发动军事反击，冲突升级。",
+          "original": "待核",
+          "supplemented": true,
+          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites – ThePrint – ReutersFeed",
+          "url": "https://theprint.in/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites/3118779/",
+          "related": [
+            "https://saudigazette.com.sa/article/666754/saudi-arabia/al-maliki-coalition-delivers-decisive-military-response-against-houthi-militia"
+          ]
         }
       },
       "regime_basis": "price_confirmation",
@@ -1798,9 +1916,9 @@
         "growth": "→",
         "inflation": "↓",
         "rates": "↓",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1866,19 +1984,40 @@
           "evidence": "美债2年期4.79%，10年期5.01%（日变动-7bp），期限差22bp。"
         },
         "earnings": {
-          "text": "盈利修正未核",
-          "basis": "日报原文",
-          "evidence": "英伟达拖累指数，标普成分股上涨家数却多于下跌家数。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利修正未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "资金流未核",
-          "basis": "日报原文",
-          "evidence": "VIX收于21.67，日变动+3.21点。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "12月3日SOFR为3.93%，同期准备金利率为3.90%。两者之差由上个交易日+9bp变为+3bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "资金流未核",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "Brent与WTI分别结算于每桶91.63和83.15美元。就业与库存消息压低油价。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-06T08:00:00-05:00",
+          "evidence": "12月6日美联社报道，美军称又使1艘试图绕过伊朗港口封锁的商用油轮丧失航行能力。新增直接军事干预。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news",
+          "url": "https://www.local10.com/news/world/2026/12/06/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -1894,9 +2033,9 @@
         "growth": "→",
         "inflation": "↓",
         "rates": "→",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -1962,19 +2101,40 @@
           "evidence": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。"
         },
         "earnings": {
-          "text": "盈利修正未核",
-          "basis": "日报原文",
-          "evidence": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利修正未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "资金流未核",
-          "basis": "日报原文",
-          "evidence": "VIX收于23.26，日变动+1.59点。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-07",
+          "evidence": "12月4日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+3bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "资金流未核",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-07T18:08:00Z",
+          "evidence": "路透社报道，伊朗方面12月7日称霍尔木兹海峡有4艘油轮触雷起火。按当日新增警讯判断风险，船损未独立核实。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+          "url": "https://www.reuters.com/world/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz-2026-12-07/",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -1990,9 +2150,9 @@
         "growth": "→",
         "inflation": "↑",
         "rates": "→",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "→",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2058,19 +2218,40 @@
           "evidence": "美债2年期4.83%，10年期5.01%（日变动0bp），期限差18bp。"
         },
         "earnings": {
-          "text": "盈利修正未核",
-          "basis": "日报原文",
-          "evidence": "微软、苹果支撑反弹，部分AI公司仍下跌。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利修正未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "资金流未核",
-          "basis": "日报原文",
-          "evidence": "VIX收于21.83，日变动-1.43点。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-08",
+          "evidence": "12月7日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "资金流未核",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "Brent与WTI分别结算于每桶90.75和82.29美元。中东供应风险推动油价回升。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-08T12:06:42Z",
+          "evidence": "12月8日据沙特能源部官员，胡塞无人机袭击致天然气设施由运行转为临时停运，起火并伤4人。能源供应风险增加。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+          "url": "https://www.reuters.com/world/middle-east/houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition-2026-12-08/",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2086,9 +2267,9 @@
         "growth": "→",
         "inflation": "↓",
         "rates": "↓",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "→",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2154,19 +2335,40 @@
           "evidence": "美债2年期4.78%，10年期4.92%（日变动-9bp），期限差14bp。"
         },
         "earnings": {
-          "text": "盈利修正未核",
-          "basis": "日报原文",
-          "evidence": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "盈利修正未核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "资金流未核",
-          "basis": "日报原文",
-          "evidence": "VIX收于20.73，日变动-1.10点。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-09",
+          "evidence": "12月8日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "资金流未核",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-09T03:19:00-05:00",
+          "evidence": "12月8日胡塞威胁袭击利雅得地标，9日凌晨当地1座高楼实际遇袭，至少13人受伤。风险由威胁升级为实害。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news",
+          "url": "https://www.local10.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2179,12 +2381,12 @@
       "regime_label": "通胀结构分化与美股普跌",
       "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "↓",
         "rates": "↑",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↑",
+        "liquidity": "→",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2235,9 +2437,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "小盘承压",
-          "basis": "日报原文",
-          "evidence": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "小盘承压",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "能源拖低总指数",
@@ -2250,19 +2457,40 @@
           "evidence": "两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。"
         },
         "earnings": {
-          "text": "修正方向待核",
-          "basis": "日报原文",
-          "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。"
+          "text": "盈利预期修正 · FactSet周报 12-04",
+          "basis": "历史补证 · 发布 2026-12-04",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "修正方向待核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-04",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+          ]
         },
         "liquidity": {
-          "text": "避险升温",
-          "basis": "日报原文",
-          "evidence": "VIX由20.73跳至26.23，波动率与股票跌幅互相印证。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-10",
+          "evidence": "12月9日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "避险升温",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-10T21:46:00+00:00",
+          "evidence": "12月10日伊朗宣布扩大霍尔木兹限航范围。原限制涉及以色列的起讫港、船权或租船关系，新增自2027年1月1日起挂靠以色列港口的船舶禁行24个月。政策风险上升，尚未生效。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Iran announces two-year Hormuz ban for ships visiting Israeli ports",
+          "url": "https://www.iranintl.com/en/202612107460",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2275,12 +2503,12 @@
       "regime_label": "油价急跌，科技股率先企稳",
       "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "↓",
         "rates": "↓",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↓",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2331,9 +2559,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "小盘承压",
-          "basis": "日报原文",
-          "evidence": "2026-12-11 纳指涨1.09%，标普涨0.28%，罗素2000跌0.26%。纳指收复前一日729.04点跌幅中的253.62点，约三分之一。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "小盘承压",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "能源拖低总指数",
@@ -2346,19 +2579,42 @@
           "evidence": "两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。"
         },
         "earnings": {
-          "text": "修正方向待核",
-          "basis": "日报原文",
-          "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。"
+          "text": "盈利预期修正 · FactSet周报 12-11",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期29.5%调整至29.4%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "修正方向待核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-11",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动回落",
-          "basis": "日报原文",
-          "evidence": "VIX由26.23降至23.25，仍高于12月4日的21.67。短期避险需求有所缓和。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "12月10日SOFR为4.15%，同期准备金利率为4.15%。两者之差由上个交易日+1bp变为+0bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动回落",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "路透报道美国众议院表决和以色列政局变化带来局势缓和预期。实际通航仍需船运数据确认。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-11T11:53:00-05:00",
+          "evidence": "12月11日英国海事监测机构通报，亚丁湾1艘小艇由接近转为向1艘油轮开火。红海入口航线新增实弹威胁，袭击方未定。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Tanker shot at in Gulf of Aden, Trump invites Eisenkot to White House - WGAU",
+          "url": "https://www.wgauradio.com/news/world/tanker-shot-gulf/3DC4GKJX7YZIXHS2XX4SYUAUMQ/",
+          "related": [
+            "https://www.ukmto.org/-/media/ukmto/products/20261112-ukmto_-warning-239-26-1.pdf?rev=d923c492c19b4c369269de024b30fa6e#page=1"
+          ]
         }
       },
       "regime_basis": "price_confirmation",
@@ -2371,12 +2627,12 @@
       "regime_label": "周末复盘，小盘承压与能源短缺",
       "dominant_theme_id": "geopolitics_energy",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "↓",
         "rates": "↓",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↓",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2427,9 +2683,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "小盘承压",
-          "basis": "日报原文",
-          "evidence": "2026-12-11 纳指涨1.09%，标普涨0.28%，罗素2000跌0.26%。纳指收复前一日729.04点跌幅中的253.62点，约三分之一。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "小盘承压",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "能源拖低总指数",
@@ -2442,19 +2703,40 @@
           "evidence": "两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。"
         },
         "earnings": {
-          "text": "修正方向待核",
-          "basis": "日报原文",
-          "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。"
+          "text": "盈利预期修正 · FactSet周报 12-11",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期29.5%调整至29.4%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "修正方向待核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-11",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动回落",
-          "basis": "日报原文",
-          "evidence": "VIX由26.23降至23.25，仍高于12月4日的21.67。短期避险需求有所缓和。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "12月10日SOFR为4.15%，同期准备金利率为4.15%。两者之差由上个交易日+1bp变为+0bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动回落",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "伊朗宣布周六关闭公共机构和学校，以节约天然气并控制流感传播。国内用气紧张不能直接推算海运原油供应。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-12T06:23:00+03:00",
+          "evidence": "12月12日联军通报，胡塞武装向利雅得地区及沙特西部发射2架无人机和2枚弹道导弹，4个来袭目标均被拦截。新增跨境攻击推高区域风险，非红海船舶遇袭。原文13:44更新，按沙特当地时间。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2467,12 +2749,12 @@
       "regime_label": "周一开盘前，航运风险再受关注",
       "dominant_theme_id": "geopolitics_energy",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "↓",
         "rates": "↓",
-        "earnings": "?",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "earnings": "↓",
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2523,9 +2805,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "小盘承压",
-          "basis": "日报原文",
-          "evidence": "2026-12-11 纳指涨1.09%，标普涨0.28%，罗素2000跌0.26%。纳指收复前一日729.04点跌幅中的253.62点，约三分之一。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "小盘承压",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "能源拖低总指数",
@@ -2538,19 +2825,40 @@
           "evidence": "两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。"
         },
         "earnings": {
-          "text": "修正方向待核",
-          "basis": "日报原文",
-          "evidence": "未恢复一致盈利预测，不能根据股价推断盈利上修。"
+          "text": "盈利预期修正 · FactSet周报 12-11",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期29.5%调整至29.4%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+          "original": "修正方向待核",
+          "supplemented": true,
+          "title": "FactSet · Earnings Insight 12-11",
+          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+          "related": [
+            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+          ]
         },
         "liquidity": {
-          "text": "波动回落",
-          "basis": "日报原文",
-          "evidence": "VIX由26.23降至23.25，仍高于12月4日的21.67。短期避险需求有所缓和。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-11",
+          "evidence": "12月10日SOFR为4.15%，同期准备金利率为4.15%。两者之差由上个交易日+1bp变为+0bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动回落",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "供应风险待核",
-          "basis": "日报原文",
-          "evidence": "据美联社，胡塞武装将周日空袭归咎于沙特。责任归属未经独立核实，也未核实新增运输损失。"
+          "text": "当期事件影响 · 外交活动受扰，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-13T18:29:17Z",
+          "evidence": "美联社报道，利雅得遭袭后，沙特王储由预计赴美出席G20转为留国内处理安全局势。冲突已影响外交行程。未采信当日存在争议的油轮损失数字。",
+          "original": "供应风险待核",
+          "supplemented": true,
+          "title": "AP · Saudi crown prince to miss G20 amid Houthi attacks",
+          "url": "https://apnews.com/article/be2cb778c44a74cd82f2d111e61c953c",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2563,12 +2871,12 @@
       "regime_label": "避险升温，银行承压",
       "dominant_theme_id": "ai_earnings",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "→",
         "rates": "↓",
         "earnings": "↕",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "liquidity": "↑",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2619,9 +2927,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "需求待验证",
-          "basis": "日报原文",
-          "evidence": "市场担心高利率拖慢经济。银行股与小盘股齐跌，后续应核对信贷损失和贷款需求。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "需求待验证",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "油价近稳",
@@ -2639,14 +2952,28 @@
           "evidence": "摩根大通较8月纪录低近19%，这是累计回撤，不能当作单日跌幅或盈利下修幅度。"
         },
         "liquidity": {
-          "text": "波动升高",
-          "basis": "日报原文",
-          "evidence": "VIX报24.61，日变动+1.36pts，无法据此识别期权净头寸。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-14",
+          "evidence": "12月11日SOFR为4.13%，同期准备金利率为4.15%。两者之差由上个交易日+0bp变为-2bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动升高",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "航运风险",
-          "basis": "日报原文",
-          "evidence": "中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-14T23:48:00+00:00",
+          "evidence": "12月14日UKMTO通报，1艘油轮通过霍尔木兹海峡时遭不明弹体击中，随后继续航行。新增1起命中报告，未报重大损坏，全员在船。",
+          "original": "航运风险",
+          "supplemented": true,
+          "title": "Tanker struck by unknown projectile in Strait of Hormuz - UKMTO",
+          "url": "https://www.iranintl.com/en/202612146653",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2659,12 +2986,12 @@
       "regime_label": "股债分化，需求担忧加深",
       "dominant_theme_id": "global_duration",
       "signals": {
-        "growth": "?",
+        "growth": "↓",
         "inflation": "↓",
         "rates": "↓",
         "earnings": "↕",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "liquidity": "↓",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2715,9 +3042,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "需求待验证",
-          "basis": "日报原文",
-          "evidence": "美国11月批发端通胀略有降温，但仍处高位。长债走强与股票下跌并存，需防需求走弱。"
+          "text": "就业增长代理 · 12月10日发布的周度读数",
+          "basis": "历史补证 · 发布 2026-12-10T08:30:00-05:00",
+          "evidence": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+          "original": "需求待验证",
+          "supplemented": true,
+          "title": "美国劳工部 · 首次申请失业救济周报",
+          "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+          "related": []
         },
         "inflation": {
           "text": "成本回落",
@@ -2735,14 +3067,28 @@
           "evidence": "甲骨文财报后逆势上涨，英伟达、苹果和微软拖累大盘。云业务的个股反应尚未扩散到科技板块。"
         },
         "liquidity": {
-          "text": "波动升高",
-          "basis": "日报原文",
-          "evidence": "VIX报25.4，日变动+0.79pts，无法据此识别期权净头寸。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-15",
+          "evidence": "12月14日SOFR为4.14%，同期准备金利率为4.15%。两者之差由上个交易日-2bp变为-1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动升高",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "航运风险",
-          "basis": "日报原文",
-          "evidence": "需求担忧压过中东航运威胁，两油收于约四个月低位。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-15T09:05:00+00:00",
+          "evidence": "12月15日UKMTO披露，14日17:00 UTC在海塞卜以西11海里，1艘出峡LNG船遭弹体击中后机舱起火，全员安全。新增起火报告，区别于此前未报重大损坏的通报，按披露日计。",
+          "original": "航运风险",
+          "supplemented": true,
+          "title": "LNG tanker catches fire after being struck in Strait of Hormuz, UKMTO says",
+          "url": "https://www.iranintl.com/en/202612152977",
+          "related": []
         }
       },
       "regime_basis": "price_confirmation",
@@ -2755,12 +3101,12 @@
       "regime_label": "科技领涨，成本压力回升",
       "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "?",
+        "growth": "→",
         "inflation": "↑",
-        "rates": "?",
+        "rates": "↑",
         "earnings": "↕",
-        "liquidity": "?",
-        "geopolitics": "?"
+        "liquidity": "↓",
+        "geopolitics": "↑"
       },
       "catalysts": [
         {
@@ -2811,9 +3157,14 @@
       ],
       "signal_context": {
         "growth": {
-          "text": "需求待验证",
-          "basis": "日报原文",
-          "evidence": "美债收益率与油价同步回升，科技股仍跑赢。若融资成本持续上升，盈利增长需要承担更多估值支撑。"
+          "text": "消费增长代理 · 11月零售月报",
+          "basis": "历史补证 · 发布 2026-12-16",
+          "evidence": "11月零售及餐饮销售初值7487亿美元，较上月基本持平，误差范围±0.4%。为名义销售额。",
+          "original": "需求待验证",
+          "supplemented": true,
+          "title": "美国人口普查局 · CB26-203",
+          "url": "https://www.census.gov/retail/sales.html",
+          "related": []
         },
         "inflation": {
           "text": "成本回升",
@@ -2821,9 +3172,14 @@
           "evidence": "布油与WTI分别结算于每桶86.18和78.34美元。美国原油库存意外下降，海湾油轮再遭袭击，布油日涨幅超过3%。"
         },
         "rates": {
-          "text": "长端承压",
-          "basis": "日报原文",
-          "evidence": "美债2年期4.71%（+4bp），10年期4.90%（+6bp），期限利差19bp。"
+          "text": "利率压力 · 10年期美债",
+          "basis": "历史补证 · 发布 2026-12-16T21:26:00+00:00",
+          "evidence": "12月16日美国10年期国债市场收益率升5.6个基点至4.894%。该市场报价和财政部固定期限利率口径有别。",
+          "original": "长端承压",
+          "supplemented": true,
+          "title": "WSJ · U.S. Treasury Yields Rise Following Flurry of Economic Data",
+          "url": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de",
+          "related": []
         },
         "earnings": {
           "text": "盈利分化",
@@ -2831,14 +3187,30 @@
           "evidence": "芯片股领涨，航空股随油价走高而承压。后续需分别核对存储器定价与燃油成本对利润的影响。"
         },
         "liquidity": {
-          "text": "波动回落",
-          "basis": "日报原文",
-          "evidence": "VIX报23.77，日变动-1.63pts，无法据此识别期权净头寸。"
+          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+          "basis": "历史补证 · 发布 2026-12-16",
+          "evidence": "12月15日SOFR为4.20%，同期准备金利率为4.15%。两者之差由上个交易日-1bp变为+5bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+          "original": "波动回落",
+          "supplemented": true,
+          "title": "纽约联储 / FRED · SOFR 与 IORB",
+          "url": "https://fred.stlouisfed.org/data/SOFR",
+          "related": [
+            "https://fred.stlouisfed.org/data/IORB",
+            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+            "https://www.newyorkfed.org/markets/reference-rates/sofr"
+          ]
         },
         "geopolitics": {
-          "text": "航运风险",
-          "basis": "日报原文",
-          "evidence": "美国原油库存意外下降，海湾油轮再遭袭击，布油日涨幅超过3%。"
+          "text": "当期事件影响 · 新增风险，非连续风险指数",
+          "basis": "历史补证 · 发布 2026-12-16T09:49:00-05:00",
+          "evidence": "12月16日上午，波斯湾北部沙特海夫吉以东96海里，1艘油轮遭不明弹体击中后机舱起火。UKMTO新增1起遇袭起火报告，风险上升。",
+          "original": "航运风险",
+          "supplemented": true,
+          "title": "Tanker attacked off Saudi coast, UKMTO says",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone?entryId=139001011&id=138898700&source=newscura",
+          "related": [
+            "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf#page=1"
+          ]
         }
       },
       "regime_basis": "price_confirmation",
@@ -3909,6 +4281,12 @@
       ]
     }
   },
+  "signal_audit": {
+    "cells": 180,
+    "supplemented": 56,
+    "unresolved": [],
+    "basis": "Historical evidence added after publication. Periodic indicators use the latest documented release, not daily changes. Date-only records use publication date, not a verified intraday timestamp."
+  },
   "monthly_coverage": {
     "month": "2026-12",
     "through": "2026-12-18",
@@ -3919,8 +4297,10 @@
       "2026-12-03",
       "2026-12-04"
     ],
-    "unknown_signal_cells": 56,
+    "unknown_signal_cells": 0,
     "price_proxy_dates": [
+      "2026-12-03",
+      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",

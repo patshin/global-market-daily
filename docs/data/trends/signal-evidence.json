@@ -1,0 +1,551 @@
+{
+  "reviewed_on": "2026-12-18",
+  "records": [
+    {
+      "metric": "growth",
+      "dates": [
+        "2026-12-03"
+      ],
+      "direction": "↑",
+      "published": "2026-12-02",
+      "title": "ADP · November 2026 National Employment Report",
+      "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+      "text": "11月美国私营就业净增7.6万人，10月修订后为6.7万人。仅反映私营就业，官方非农尚未公布。",
+      "basis": "就业增长代理 · ADP月报",
+      "related": []
+    },
+    {
+      "metric": "growth",
+      "dates": [
+        "2026-12-04"
+      ],
+      "direction": "↑",
+      "published": "2026-12-03T08:30:00-05:00",
+      "title": "美国劳工部 · 首次申请失业救济周报",
+      "url": "https://oui.doleta.gov/press/2026/120326.pdf",
+      "text": "截至11月28日当周，美国初请失业金人数由19.1万变为18.1万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+      "basis": "就业增长代理 · 12月03日发布的周度读数",
+      "related": []
+    },
+    {
+      "metric": "growth",
+      "dates": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
+      ],
+      "direction": "↓",
+      "published": "2026-12-10T08:30:00-05:00",
+      "title": "美国劳工部 · 首次申请失业救济周报",
+      "url": "https://oui.doleta.gov/press/2026/121026.pdf",
+      "text": "截至12月5日当周，美国初请失业金人数由18.1万变为19.3万。初请增加对应就业动能减弱，减少对应增强。采用当期首次发布值。",
+      "basis": "就业增长代理 · 12月10日发布的周度读数",
+      "related": []
+    },
+    {
+      "metric": "growth",
+      "dates": [
+        "2026-12-17"
+      ],
+      "direction": "→",
+      "published": "2026-12-16",
+      "title": "美国人口普查局 · CB26-203",
+      "url": "https://www.census.gov/retail/sales.html",
+      "text": "11月零售及餐饮销售初值7487亿美元，较上月基本持平，误差范围±0.4%。为名义销售额。",
+      "basis": "消费增长代理 · 11月零售月报",
+      "related": []
+    },
+    {
+      "metric": "inflation",
+      "dates": [
+        "2026-12-03"
+      ],
+      "direction": "↓",
+      "published": "2026-12-01",
+      "title": "ISM · Manufacturing PMI, November 2026",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
+      "text": "11月制造业购进价格指数从75.2降至70.2。价格仍在上涨，涨价范围收窄。",
+      "basis": "价格压力代理 · ISM月报",
+      "related": []
+    },
+    {
+      "metric": "inflation",
+      "dates": [
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "direction": "↓",
+      "published": "2026-12-03",
+      "title": "ISM · Services PMI, November 2026",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/?asof=20261203",
+      "text": "11月服务业购进价格指数由73.0降至68.5，回落4.5点。反映价格压力缓和，不能解读为CPI下跌。",
+      "basis": "价格压力代理 · 12月3日发布的ISM月报",
+      "related": []
+    },
+    {
+      "metric": "rates",
+      "dates": [
+        "2026-12-17"
+      ],
+      "direction": "↑",
+      "published": "2026-12-16T21:26:00+00:00",
+      "title": "WSJ · U.S. Treasury Yields Rise Following Flurry of Economic Data",
+      "url": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de",
+      "text": "12月16日美国10年期国债市场收益率升5.6个基点至4.894%。该市场报价和财政部固定期限利率口径有别。",
+      "basis": "利率压力 · 10年期美债",
+      "related": []
+    },
+    {
+      "metric": "earnings",
+      "dates": [
+        "2026-12-03",
+        "2026-12-04"
+      ],
+      "direction": "↑",
+      "published": "2026-11-20",
+      "title": "FactSet · Earnings Insight 11-20",
+      "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf",
+      "text": "标普500成分公司2026年四季度盈利同比增速预期从上期28.3%调整至28.9%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+      "basis": "盈利预期修正 · FactSet周报 11-20",
+      "related": [
+        "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+      ]
+    },
+    {
+      "metric": "earnings",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "direction": "↑",
+      "published": "2026-12-04",
+      "title": "FactSet · Earnings Insight 12-04",
+      "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf",
+      "text": "标普500成分公司2026年四季度盈利同比增速预期从上期28.9%调整至29.5%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+      "basis": "盈利预期修正 · FactSet周报 12-04",
+      "related": [
+        "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+      ]
+    },
+    {
+      "metric": "earnings",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "direction": "↓",
+      "published": "2026-12-11",
+      "title": "FactSet · Earnings Insight 12-11",
+      "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+      "text": "标普500成分公司2026年四季度盈利同比增速预期从上期29.5%调整至29.4%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
+      "basis": "盈利预期修正 · FactSet周报 12-11",
+      "related": [
+        "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-03"
+      ],
+      "direction": "↑",
+      "published": "2026-12-02",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月1日SOFR为4.02%，同期准备金利率为3.90%。两者之差由上个交易日+13bp变为+12bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-04"
+      ],
+      "direction": "↑",
+      "published": "2026-12-03",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月2日SOFR为3.99%，同期准备金利率为3.90%。两者之差由上个交易日+12bp变为+9bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "direction": "↑",
+      "published": "2026-12-04",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月3日SOFR为3.93%，同期准备金利率为3.90%。两者之差由上个交易日+9bp变为+3bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-08"
+      ],
+      "direction": "↑",
+      "published": "2026-12-07",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月4日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+3bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-09"
+      ],
+      "direction": "→",
+      "published": "2026-12-08",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月7日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-10"
+      ],
+      "direction": "→",
+      "published": "2026-12-09",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月8日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-11"
+      ],
+      "direction": "→",
+      "published": "2026-12-10",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月9日SOFR为3.91%，同期准备金利率为3.90%。两者之差由上个交易日+1bp变为+1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "direction": "↑",
+      "published": "2026-12-11",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月10日SOFR为4.15%，同期准备金利率为4.15%。两者之差由上个交易日+1bp变为+0bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-15"
+      ],
+      "direction": "↑",
+      "published": "2026-12-14",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月11日SOFR为4.13%，同期准备金利率为4.15%。两者之差由上个交易日+0bp变为-2bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-16"
+      ],
+      "direction": "↓",
+      "published": "2026-12-15",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月14日SOFR为4.14%，同期准备金利率为4.15%。两者之差由上个交易日-2bp变为-1bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "liquidity",
+      "dates": [
+        "2026-12-17"
+      ],
+      "direction": "↓",
+      "published": "2026-12-16",
+      "title": "纽约联储 / FRED · SOFR 与 IORB",
+      "url": "https://fred.stlouisfed.org/data/SOFR",
+      "text": "12月15日SOFR为4.20%，同期准备金利率为4.15%。两者之差由上个交易日-1bp变为+5bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
+      "basis": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
+      "related": [
+        "https://fred.stlouisfed.org/data/IORB",
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "https://www.newyorkfed.org/markets/reference-rates/sofr"
+      ]
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-03"
+      ],
+      "direction": "↑",
+      "published": "2026-12-02T19:09:00+03:00",
+      "title": "LNG tanker struck in Hormuz strait: maritime agency",
+      "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
+      "text": "12月2日英国UKMTO通报，1艘液化天然气船驶出霍尔木兹海峡时遭不明弹体击中，船员安全。由出航转为遇袭，航运风险上升。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": [
+        "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/"
+      ]
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-05"
+      ],
+      "direction": "↑",
+      "published": "2026-12-04T15:15:00+03:00",
+      "title": "Iran says 3 tankers struck mines in Strait of Hormuz",
+      "url": "https://www.arabnews.com/middle-east/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-3015204",
+      "text": "12月3日晚起，伊朗革命卫队海军称3艘试图通过霍尔木兹海峡的油轮触雷起火，另2艘掉头。由通行转为受损或折返，风险上升。 船损为伊方说法，未独立核实。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-04"
+      ],
+      "direction": "↑",
+      "published": "2026-12-03T06:51:00-05:00",
+      "title": "Debris from intercepted Houthi missile in Riyadh injures 4, and other Mideast news",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/03/debris-from-intercepted-houthi-missile-in-riyadh-injures-4-and-other-mideast-news",
+      "text": "12月3日美联社报道，胡塞导弹遭拦截后碎片落入利雅得，造成4人受伤。威胁已造成人员伤害。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-06"
+      ],
+      "direction": "↑",
+      "published": "2026-12-05T22:00:00+05:30",
+      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites – ThePrint – ReutersFeed",
+      "url": "https://theprint.in/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites/3118779/",
+      "text": "12月5日沙特主导的联军宣布对胡塞武装发动军事反击，冲突升级。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": [
+        "https://saudigazette.com.sa/article/666754/saudi-arabia/al-maliki-coalition-delivers-decisive-military-response-against-houthi-militia"
+      ]
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-07"
+      ],
+      "direction": "↑",
+      "published": "2026-12-06T08:00:00-05:00",
+      "title": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news",
+      "url": "https://www.local10.com/news/world/2026/12/06/israeli-opposition-leader-races-to-meet-deadline-to-replace-netanyahu-and-other-mideast-news/",
+      "text": "12月6日美联社报道，美军称又使1艘试图绕过伊朗港口封锁的商用油轮丧失航行能力。新增直接军事干预。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-08"
+      ],
+      "direction": "↑",
+      "published": "2026-12-07T18:08:00Z",
+      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+      "url": "https://www.reuters.com/world/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz-2026-12-07/",
+      "text": "路透社报道，伊朗方面12月7日称霍尔木兹海峡有4艘油轮触雷起火。按当日新增警讯判断风险，船损未独立核实。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-09"
+      ],
+      "direction": "↑",
+      "published": "2026-12-08T12:06:42Z",
+      "title": "Houthi drone hits Saudi gas facility as group threatens famous Riyadh tower",
+      "url": "https://www.reuters.com/world/middle-east/houthi-drone-targets-saudi-gas-station-four-people-reported-injured-coalition-2026-12-08/",
+      "text": "12月8日据沙特能源部官员，胡塞无人机袭击致天然气设施由运行转为临时停运，起火并伤4人。能源供应风险增加。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-10"
+      ],
+      "direction": "↑",
+      "published": "2026-12-09T03:19:00-05:00",
+      "title": "Iran-backed Houthis hit a Saudi skyscraper, and other Mideast news",
+      "url": "https://www.local10.com/news/world/2026/12/09/iran-backed-houthis-hit-a-saudi-skyscraper-and-other-mideast-news/",
+      "text": "12月8日胡塞威胁袭击利雅得地标，9日凌晨当地1座高楼实际遇袭，至少13人受伤。风险由威胁升级为实害。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-12"
+      ],
+      "direction": "↑",
+      "published": "2026-12-11T11:53:00-05:00",
+      "title": "Tanker shot at in Gulf of Aden, Trump invites Eisenkot to White House - WGAU",
+      "url": "https://www.wgauradio.com/news/world/tanker-shot-gulf/3DC4GKJX7YZIXHS2XX4SYUAUMQ/",
+      "text": "12月11日英国海事监测机构通报，亚丁湾1艘小艇由接近转为向1艘油轮开火。红海入口航线新增实弹威胁，袭击方未定。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": [
+        "https://www.ukmto.org/-/media/ukmto/products/20261112-ukmto_-warning-239-26-1.pdf?rev=d923c492c19b4c369269de024b30fa6e#page=1"
+      ]
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-11"
+      ],
+      "direction": "↑",
+      "published": "2026-12-10T21:46:00+00:00",
+      "title": "Iran announces two-year Hormuz ban for ships visiting Israeli ports",
+      "url": "https://www.iranintl.com/en/202612107460",
+      "text": "12月10日伊朗宣布扩大霍尔木兹限航范围。原限制涉及以色列的起讫港、船权或租船关系，新增自2027年1月1日起挂靠以色列港口的船舶禁行24个月。政策风险上升，尚未生效。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-13"
+      ],
+      "direction": "↑",
+      "published": "2026-12-12T06:23:00+03:00",
+      "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+      "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
+      "text": "12月12日联军通报，胡塞武装向利雅得地区及沙特西部发射2架无人机和2枚弹道导弹，4个来袭目标均被拦截。新增跨境攻击推高区域风险，非红海船舶遇袭。原文13:44更新，按沙特当地时间。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-15"
+      ],
+      "direction": "↑",
+      "published": "2026-12-14T23:48:00+00:00",
+      "title": "Tanker struck by unknown projectile in Strait of Hormuz - UKMTO",
+      "url": "https://www.iranintl.com/en/202612146653",
+      "text": "12月14日UKMTO通报，1艘油轮通过霍尔木兹海峡时遭不明弹体击中，随后继续航行。新增1起命中报告，未报重大损坏，全员在船。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-16"
+      ],
+      "direction": "↑",
+      "published": "2026-12-15T09:05:00+00:00",
+      "title": "LNG tanker catches fire after being struck in Strait of Hormuz, UKMTO says",
+      "url": "https://www.iranintl.com/en/202612152977",
+      "text": "12月15日UKMTO披露，14日17:00 UTC在海塞卜以西11海里，1艘出峡LNG船遭弹体击中后机舱起火，全员安全。新增起火报告，区别于此前未报重大损坏的通报，按披露日计。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": []
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-17"
+      ],
+      "direction": "↑",
+      "published": "2026-12-16T09:49:00-05:00",
+      "title": "Tanker attacked off Saudi coast, UKMTO says",
+      "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone?entryId=139001011&id=138898700&source=newscura",
+      "text": "12月16日上午，波斯湾北部沙特海夫吉以东96海里，1艘油轮遭不明弹体击中后机舱起火。UKMTO新增1起遇袭起火报告，风险上升。",
+      "basis": "当期事件影响 · 新增风险，非连续风险指数",
+      "related": [
+        "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf#page=1"
+      ]
+    },
+    {
+      "metric": "geopolitics",
+      "dates": [
+        "2026-12-14"
+      ],
+      "direction": "↑",
+      "published": "2026-12-13T18:29:17Z",
+      "title": "AP · Saudi crown prince to miss G20 amid Houthi attacks",
+      "url": "https://apnews.com/article/be2cb778c44a74cd82f2d111e61c953c",
+      "text": "美联社报道，利雅得遭袭后，沙特王储由预计赴美出席G20转为留国内处理安全局势。冲突已影响外交行程。未采信当日存在争议的油轮损失数字。",
+      "basis": "当期事件影响 · 外交活动受扰，非连续风险指数",
+      "related": []
+    }
+  ]
+}

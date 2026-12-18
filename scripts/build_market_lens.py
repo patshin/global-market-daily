@@ -214,12 +214,41 @@ def close_session(report):
                 return session
     return None
 
+def load_signal_evidence(path):
+    """Only explicit dated records may resolve missing historical signals."""
+    if not path.is_file():
+        return {}
+    records=json.loads(path.read_text(encoding='utf-8'))['records']
+    by_cell={}
+    allowed={'growth','inflation','rates','earnings','liquidity','geopolitics'}
+    for row in records:
+        if row['metric'] not in allowed or row['direction'] not in {'↑','↓','→','↕','↔'}:
+            raise ValueError('Invalid signal evidence')
+        if not all(row.get(field) for field in ('dates','title','basis','text','url','published')):
+            raise ValueError('Incomplete signal evidence')
+        if not all(link.startswith('https://') for link in [row['url'],*row.get('related',[])]):
+            raise ValueError('Invalid evidence URL')
+        for day in row['dates']:
+            cutoff=datetime.fromisoformat(day+'T09:00:00+08:00')
+            published=row['published']
+            if len(published)==10:
+                timely=date.fromisoformat(published)<cutoff.date()
+            else:
+                stamp=datetime.fromisoformat(published.replace('Z','+00:00'))
+                timely=stamp.tzinfo is not None and stamp<=cutoff
+            key=(day,row['metric'])
+            if not timely or key in by_cell:
+                raise ValueError(f'Duplicate or late signal evidence: {key}')
+            by_cell[key]=row
+    return by_cell
+
 def build(refresh=True):
     if refresh:
         ensure_history()
     raw={sid:merge_history(HISTORY_DIR.parent,sid,read_csv(HISTORY_DIR/f'{sid}.csv',sid) if (HISTORY_DIR/f'{sid}.csv').is_file() else []) for sid in SERIES}
     maps={sid:{p['date']:p['value'] for p in pts} for sid,pts in raw.items()}
     master_dates=sorted(set(maps['NASDAQCOM']) | set(maps['SP500']))
+    evidence_by_cell=load_signal_evidence(OUT_DIR/'signal-evidence.json')
     native=load_native_reports()
     verified_events=load_verified_events()
     as_of=max(max(master_dates), max(native) if native else max(master_dates))
@@ -318,6 +347,15 @@ def build(refresh=True):
                     day['regime_code']=proxy['regime_code']
                     day['regime_label']='市场价格代理（非原编辑判断） · '+proxy['regime_code']
                     day['regime_basis']='historical_price_proxy'
+            for key in signals:
+                record=evidence_by_cell.get((d,key))
+                if signals[key]!='?' or record is None:
+                    continue
+                original=context[key]['text']
+                signals[key]=record['direction']
+                context[key]={'text':record['basis'],'basis':'历史补证 · 发布 '+record['published'],
+                              'evidence':record['text'],'original':original,'supplemented':True,
+                              'title':record['title'],'url':record['url'],'related':record.get('related',[])}
             day['signal_context']=context
             if session and day['regime_code']=='unclassified':
                 spx=v('SP500',session,'change')
@@ -530,6 +568,11 @@ def build(refresh=True):
         'days':days,'regime_transitions':transitions,'persistent_themes':persistent[:12],'cross_asset_confirmation':confirmation,
         'series':{sid:{**SERIES[sid], 'points':[p for p in market_history['series'][sid]['points'] if window_start<=p['date']<=as_of]} for sid in SERIES}
     }
+    rolling['signal_audit']={
+        'cells':6*len(days),
+        'supplemented':sum(info.get('supplemented',False) for d in days for info in d.get('signal_context',{}).values()),
+        'unresolved':[{'date':d['date'],'metric':key} for d in days for key,value in d['signals'].items() if value=='?'],
+        'basis':'Historical evidence added after publication. Periodic indicators use the latest documented release, not daily changes. Date-only records use publication date, not a verified intraday timestamp.'}
     month_start=as_of[:7]+'-01'
     expected=[(date.fromisoformat(month_start)+timedelta(days=i)).isoformat() for i in range((as_of_date-date.fromisoformat(month_start)).days+1)]
     month_days=[d for d in days if month_start<=d['date']<=as_of]
@@ -537,7 +580,7 @@ def build(refresh=True):
         'missing_dates':[d for d in expected if not any(x['date']==d for x in month_days)],
         'unclassified_dates':[d['date'] for d in month_days if d['regime_code'] in {'unclassified','unavailable'}],
         'unknown_signal_cells':sum(v=='?' for d in month_days for v in d.get('signals',{}).values()),
-        'price_proxy_dates':[d['date'] for d in month_days if d.get('price_proxy') or d.get('regime_basis')=='price_confirmation' or any('代理' in x['basis'] for x in d.get('signal_context',{}).values())],
+        'price_proxy_dates':[d['date'] for d in month_days if d.get('price_proxy') or d.get('regime_basis')=='price_confirmation' or any('代理' in x['basis'] or '代理' in x['text'] for x in d.get('signal_context',{}).values())],
         'note':'Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments.'}
     rolling['series_freshness']={sid:{'last_observation':s['points'][-1]['date'] if s['points'] else None,'source':s['source'],
         'note':'Independent provider as_of; no forward-fill or cross-instrument substitution.'} for sid,s in rolling['series'].items()}

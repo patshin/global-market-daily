@@ -117,3 +117,17 @@ fixture={'date':'2026-12-18','market_tape':[{'asset':'S&P 500','as_of':'2026-12-
 assert builder.close_session(fixture)=='2026-12-17'
 fixture['market_tape'][0]['as_of']='2026-12-18'
 assert builder.close_session(fixture) is None
+
+with tempfile.TemporaryDirectory() as tmp:
+    f=Path(tmp)/'signal-evidence.json'
+    row=dict(metric='growth',dates=['2026-12-05'],published='2026-12-05T00:59:00Z',
+             direction='↑',title='test',basis='test',text='test',url='https://example.org/source')
+    f.write_text(json.dumps({'records':[row]}))
+    assert builder.load_signal_evidence(f)[('2026-12-05','growth')]['direction']=='↑'
+    for bad in ([row,row],[dict(row,published='2026-12-05T01:01:00Z')],
+                [dict(row,published='2026-12-05')],[dict(row,url='')],[dict(row,direction='?')]):
+        f.write_text(json.dumps({'records':bad}))
+        try: builder.load_signal_evidence(f)
+        except ValueError: pass
+        else: raise AssertionError('Invalid or time-inconsistent evidence accepted')
+print('Supplemental evidence: duplicate, cutoff, provenance and direction checks passed')
