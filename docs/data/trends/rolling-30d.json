@@ -1735,30 +1735,70 @@
       "source_mode": "objective_market_reconstruction",
       "regime_code": "unavailable",
       "regime_label": "Insufficient data",
-      "dominant_theme_id": "market_structure",
+      "dominant_theme_id": "global_duration",
       "signals": {
-        "growth": "?",
+        "growth": "↑",
         "inflation": "?",
-        "rates": "?",
-        "earnings": "?",
+        "rates": "↑",
+        "earnings": "↑",
         "liquidity": "?",
         "geopolitics": "?"
       },
-      "catalysts": [],
+      "catalysts": [
+        {
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "US 10Y moves +6.0bp",
+          "evidence": "DGS10 +6.0bp",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 1
+        },
+        {
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
+          "title": "US 2Y moves +4.0bp",
+          "evidence": "DGS2 +4.0bp",
+          "market_bias": "risk_off",
+          "importance_level": 3,
+          "importance": "★★★",
+          "transmission": "2Y ↑ → policy path reprices tighter",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 2
+        },
+        {
+          "theme_id": "growth_duration_rotation",
+          "theme_label": "Growth / Duration Rotation",
+          "category": "earnings_ai_semis",
+          "title": "Nasdaq relative to S&P 500 +0.31pp",
+          "evidence": "NASDAQCOM +1.48% vs SP500 +1.17%",
+          "market_bias": "risk_on",
+          "importance_level": 3,
+          "importance": "★★★",
+          "transmission": "Growth leadership strengthens",
+          "source_mode": "objective_market_reconstruction",
+          "rank": 3
+        }
+      ],
       "data_quality": {
         "status": "partial",
-        "available_driver_count": 0,
+        "available_driver_count": 3,
         "available_series": [
-          "SP500"
-        ],
-        "missing_series": [
           "NASDAQCOM",
+          "SP500",
           "VIXCLS",
           "DGS2",
           "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
           "BAMLH0A0HYM2"
+        ],
+        "missing_series": [
+          "DCOILBRENTEU",
+          "DTWEXBGS"
         ],
         "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
       }
@@ -1890,15 +1930,31 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 11,
+      "days_in_top3": 12,
       "best_rank": 1,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-09",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "10Y ↓ → discount rate eases",
+      "last_seen": "2026-12-16",
+      "latest_rank": 1,
+      "state": "Persistent",
+      "latest_transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
       "source_modes": [
         "native_daily",
+        "objective_market_reconstruction",
+        "reconstructed_daily"
+      ]
+    },
+    {
+      "theme_id": "fed_policy_path",
+      "theme_label": "Fed Policy Path",
+      "category": "central_banks_fiscal",
+      "days_in_top3": 8,
+      "best_rank": 1,
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-16",
+      "latest_rank": 2,
+      "state": "Escalating",
+      "latest_transmission": "2Y ↑ → policy path reprices tighter",
+      "source_modes": [
         "objective_market_reconstruction",
         "reconstructed_daily"
       ]
@@ -1920,19 +1976,18 @@
       ]
     },
     {
-      "theme_id": "fed_policy_path",
-      "theme_label": "Fed Policy Path",
-      "category": "central_banks_fiscal",
+      "theme_id": "growth_duration_rotation",
+      "theme_label": "Growth / Duration Rotation",
+      "category": "earnings_ai_semis",
       "days_in_top3": 7,
       "best_rank": 1,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-15",
-      "latest_rank": null,
-      "state": "Escalating",
-      "latest_transmission": "2Y ↓ → policy path reprices easier",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-16",
+      "latest_rank": 3,
+      "state": "Persistent",
+      "latest_transmission": "Growth leadership strengthens",
       "source_modes": [
-        "objective_market_reconstruction",
-        "reconstructed_daily"
+        "objective_market_reconstruction"
       ]
     },
     {
@@ -1948,21 +2003,6 @@
       "latest_transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
       "source_modes": [
         "reconstructed_daily"
-      ]
-    },
-    {
-      "theme_id": "growth_duration_rotation",
-      "theme_label": "Growth / Duration Rotation",
-      "category": "earnings_ai_semis",
-      "days_in_top3": 6,
-      "best_rank": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-15",
-      "latest_rank": null,
-      "state": "Persistent",
-      "latest_transmission": "Growth leadership strengthens",
-      "source_modes": [
-        "objective_market_reconstruction"
       ]
     },
     {
@@ -2057,32 +2097,45 @@
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "market_structure",
-    "theme_label": "Market Structure",
+    "theme_id": "global_duration",
+    "theme_label": "Global Duration / Term Premium",
     "as_of": "2026-12-16",
     "confirming": [
       {
-        "series_id": "SP500",
-        "label": "S&P 500",
+        "series_id": "DGS10",
+        "label": "US 10Y Treasury Yield",
         "as_of": "2026-12-16",
         "source_mode": "objective_market_reconstruction",
-        "change": "+1.17%"
+        "change": "+6.0bp"
+      },
+      {
+        "series_id": "DGS2",
+        "label": "US 2Y Treasury Yield",
+        "as_of": "2026-12-16",
+        "source_mode": "objective_market_reconstruction",
+        "change": "+4.0bp"
       }
     ],
-    "diverging": [],
-    "unavailable": [
+    "diverging": [
       {
         "series_id": "NASDAQCOM",
-        "label": "Nasdaq Composite"
+        "label": "Nasdaq Composite",
+        "as_of": "2026-12-16",
+        "source_mode": "objective_market_reconstruction",
+        "change": "+1.48%"
       },
       {
         "series_id": "VIXCLS",
-        "label": "VIX"
+        "label": "VIX",
+        "as_of": "2026-12-16",
+        "source_mode": "objective_market_reconstruction",
+        "change": "-6.42%"
       }
     ],
+    "unavailable": [],
     "expectation_basis": "Thematic conditional comparison; not a verified causal attribution.",
-    "interpretation_note": "1 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
-    "what_would_flip_it": ""
+    "interpretation_note": "2 项资产方向与当前主线一致，2 项出现背离；不是因果证明。",
+    "what_would_flip_it": "A material reversal in the key confirming assets."
   },
   "series": {
     "NASDAQCOM": {
@@ -2170,6 +2223,10 @@
         {
           "date": "2026-12-15",
           "value": 23106.43
+        },
+        {
+          "date": "2026-12-16",
+          "value": 23448.5
         }
       ]
     },
@@ -2354,6 +2411,10 @@
         {
           "date": "2026-12-15",
           "value": 25.4
+        },
+        {
+          "date": "2026-12-16",
+          "value": 23.77
         }
       ]
     },
@@ -2442,6 +2503,10 @@
         {
           "date": "2026-12-15",
           "value": 4.67
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.71
         }
       ]
     },
@@ -2530,6 +2595,10 @@
         {
           "date": "2026-12-15",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.9
         }
       ]
     },
@@ -2794,6 +2863,10 @@
         {
           "date": "2026-12-15",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-16",
+          "value": 3.89
         }
       ]
     }
@@ -2814,13 +2887,13 @@
       "2026-12-15",
       "2026-12-16"
     ],
-    "unknown_signal_cells": 8,
+    "unknown_signal_cells": 5,
     "price_proxy_dates": [],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-15",
+      "last_observation": "2026-12-16",
       "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -2830,17 +2903,17 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-15",
+      "last_observation": "2026-12-16",
       "source": "CBOE via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-15",
+      "last_observation": "2026-12-16",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-15",
+      "last_observation": "2026-12-16",
       "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -2855,7 +2928,7 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "BAMLH0A0HYM2": {
-      "last_observation": "2026-12-15",
+      "last_observation": "2026-12-16",
       "source": "ICE BofA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     }
