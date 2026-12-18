@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-16",
-  "window_start": "2026-11-17",
-  "window_end": "2026-12-16",
+  "as_of": "2026-12-18",
+  "window_start": "2026-11-19",
+  "window_end": "2026-12-18",
   "coverage": {
-    "market_sessions": 26,
-    "native_daily_days": 1,
-    "reconstructed_daily_days": 15,
-    "reconstructed_days": 10,
-    "partial_days": 3,
+    "market_sessions": 30,
+    "native_daily_days": 2,
+    "reconstructed_daily_days": 28,
+    "reconstructed_days": 0,
+    "partial_days": 0,
     "verified_event_days": 0,
     "historical_series_start": "2025-08-01"
   },
@@ -88,130 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-17",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "AI De-rating / Regulatory Risk / High Rates despite Oil Surplus",
-      "dominant_theme_id": "ai_earnings",
-      "signals": {
-        "growth": "↓",
-        "inflation": "→",
-        "rates": "↑",
-        "earnings": "↓",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "11月16日美股全面回撤：Nasdaq -2.49%、S&P 500 -1.92%、SOX -5.3%，NVIDIA财报前AI估值承压",
-          "evidence": "Reuters和AP分别报告11月16日现金盘，Nasdaq收24,509.76、标普收7,416.59，费城半导体指数下跌5.3%；NVIDIA跌约4.1%，CoreWeave和Nebius也明显承压。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "AI盈利质疑→成长股风险溢价与融资利差→Nasdaq/SOX相对价格→全球风险资产配置",
-          "confirmation": "11/17晚间核对NVIDIA官方业绩指引及SOX与纳指的后续收盘相对表现，同时检查美国2Y与10Y同一时段变化，避免仅凭盘前反弹判定反转。",
-          "invalidation": "若正式NVIDIA营收利润率与指引明显改善，半导体广度、信用与国债同步确认修复，此次风险溢价上行可能被部分逆转。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "BIS明确先进AI算力远程访问临时规则：第三国云数据中心绕行限制的合规路径被收紧",
-          "evidence": "BIS官方网站公布针对远程访问先进SI芯片和服务器的临时最终规则，核心是阻止利用第三国数据中心规避现有先进技术限制；新闻稿可核对，细节和实际生效日需要查正式法律文本。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "远程算力合规边界→海外AI服务交付与资本开支→芯片需求指引→NVDA/SOX/云服务商",
-          "confirmation": "跟踪BIS正式IFR法律文本、生效日期及许可例外，再通过公司公告核对实际受影响服务和营收口径。",
-          "invalidation": "若正式文本明确一般许可和合理过渡、公司业务说明实际不受影响，政策折价不应继续按最严格情形外推。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "geopolitics_energy",
-          "theme_label": "Geopolitics / Energy",
-          "category": "geopolitics_energy",
-          "title": "11月17日油价随IEA四季度供应盈余预期下跌：Brent约92美元、WTI约85.28美元",
-          "evidence": "Reuters在11/17 01:02 GMT观察Brent期货$92.00、WTI$85.28，均跌约$0.44；IEA 11月油市报告预计四季度转为供应盈余，同时指出海湾航运与能源设施袭击仍在持续。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "IEA盈余预期与海湾出口恢复→Brent/WTI→通胀预期和UST长期端→全球股票估值",
-          "confirmation": "以同合约后续正式结算、IEA更新及海湾实际装运量共同确认降价是否持续；不以一笔盘中报价推断整周趋势。",
-          "invalidation": "若海湾实物供应再度中断或OPEC+政策造成减供，Brent和WTI或重新升水，使短期通胀缓解假说失效。",
-          "source_mode": "reconstructed_daily"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "Tactical AI Bounce / Broad Risk-Off / High Rates",
-      "dominant_theme_id": "ai_earnings",
-      "signals": {
-        "growth": "→",
-        "inflation": "↑",
-        "rates": "↑",
-        "earnings": "↑",
-        "liquidity": "→",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "NVIDIA正式公布FY2027 Q3营收115.8bn美元及下一季收入指引130bn美元，盘后AI链迎来关键需求验证",
-          "evidence": "NVIDIA官方发布季度营收115.8bn美元、数据中心107.6bn美元、非GAAP毛利率74.9%及EPS 2.68；下一季收入指引130bn±3%，预估毛利率71–72%，美东盘后NVDA指示涨4.7%。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "公司实际订单与指引→半导体盈利预期→AI云融资与资本开支→纳指与亚洲芯片股",
-          "confirmation": "11/18美股常规现金交易时段验证涨幅、SOX广度和国债收益率，勿把盘后4.7%写成当天现金收盘。",
-          "invalidation": "若11/18现货开盘后回落且毛利率下降成为主导，盘后需求验证可能被估值和出口许可风险抵消。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "美国11月17日现金盘再度广泛下挫：标普-1.03%而零售总量+0.2%、核心消费+0.6%分化",
-          "evidence": "AP记录标普7,340.53、道指50,759.42、纳指24,328.38、Russell 2,701.87；同日公布的10月零售月增0.2%，control group增0.6%，住房建造商信心指数跌至25。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "消费与住宅需求→盈利修订/信贷质量→美股广度及收益率曲线→全球配置",
-          "confirmation": "看未来零售价格平减修正、NAHB后续指标与美股等权及银行板块相对收益是否企稳。",
-          "invalidation": "若强劲核心销售转化为通胀和鹰派政策预期，名义消费韧性反而可能拉高贴现率。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "美国BIS远程先进算力许可新规与海峡石油运输风险构成AI盈利反弹之外的结构性尾部约束",
-          "evidence": "Reuters报道新增许可针对部分第三国远程提供大型AI算力与特定芯片目的地；法律评估列出12 million TPP门槛并预计11/19刊登，油价则因海峡船只袭击在11/17结算小幅反弹。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "算力出口许可/海峡油价→云服务交付和通胀预期→利率与资本开支回报→全球AI估值",
-          "confirmation": "持续核验Federal Register正式文本和生效日、授权例外与公司地域指引，并监控Brent结算而非传闻即时报价。",
-          "invalidation": "如果规则包含明确豁免且运输供给持续恢复，对盈利和能源成本的直接冲击可能低于风险定价。",
-          "source_mode": "reconstructed_daily"
-        }
-      ]
-    },
     {
       "date": "2026-11-19",
       "source_mode": "reconstructed_daily",
@@ -1082,726 +958,995 @@
     },
     {
       "date": "2026-12-03",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "neutral",
-      "regime_label": "Neutral",
-      "dominant_theme_id": "energy_inflation",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "多数股票上涨，英伟达拖累纳指",
+      "dominant_theme_id": "market_structure",
       "signals": {
-        "growth": "→",
-        "inflation": "↓",
-        "rates": "→",
-        "earnings": "↑",
-        "liquidity": "→",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move -2.25%",
-          "evidence": "DCOILBRENTEU -2.25%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Oil ↓ → inflation impulse eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 +0.28pp",
-          "evidence": "NASDAQCOM +0.34% vs SP500 +0.06%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Growth leadership strengthens",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "US 2Y moves +0.0bp",
-          "evidence": "DGS2 +0.0bp",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "2Y ↓ → policy path reprices easier",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "risk_off",
-      "regime_label": "Risk-Off",
-      "dominant_theme_id": "growth_duration_rotation",
-      "signals": {
-        "growth": "↓",
-        "inflation": "↓",
-        "rates": "↓",
-        "earnings": "↓",
-        "liquidity": "→",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 -0.90pp",
-          "evidence": "NASDAQCOM -2.37% vs SP500 -1.47%",
-          "market_bias": "risk_off",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Long-duration growth underperforms",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "volatility_event_risk",
-          "theme_label": "Volatility / Event Risk",
-          "category": "market_structure",
-          "title": "VIX daily move +17.39%",
-          "evidence": "VIXCLS +17.39%",
-          "market_bias": "risk_off",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "Volatility ↑ → hedging demand ↑ → equity risk appetite ↓",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "US 10Y moves -7.0bp",
-          "evidence": "DGS10 -7.0bp",
-          "market_bias": "risk_on",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "10Y ↓ → discount rate eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-07",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "neutral",
-      "regime_label": "Neutral",
-      "dominant_theme_id": "growth_duration_rotation",
-      "signals": {
-        "growth": "↓",
-        "inflation": "↓",
-        "rates": "→",
-        "earnings": "↓",
-        "liquidity": "→",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 -0.47pp",
-          "evidence": "NASDAQCOM -1.49% vs SP500 -1.02%",
-          "market_bias": "risk_off",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "Long-duration growth underperforms",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "credit_conditions",
-          "theme_label": "Credit Conditions",
-          "category": "liquidity_credit",
-          "title": "HY OAS moves +8.0bp",
-          "evidence": "BAMLH0A0HYM2 +8.0bp",
-          "market_bias": "risk_off",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Credit spreads wider → funding conditions tighten",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "usd_financial_conditions",
-          "theme_label": "USD Financial Conditions",
-          "category": "liquidity_credit",
-          "title": "Broad USD daily move -0.01%",
-          "evidence": "DTWEXBGS -0.01%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "USD ↓ → global conditions ease",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-08",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "neutral",
-      "regime_label": "Neutral",
-      "dominant_theme_id": "energy_inflation",
-      "signals": {
-        "growth": "→",
-        "inflation": "↑",
-        "rates": "→",
-        "earnings": "↑",
-        "liquidity": "→",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move +6.48%",
-          "evidence": "DCOILBRENTEU +6.48%",
-          "market_bias": "risk_off",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Oil ↑ → inflation expectations ↑ → rates pressure ↑",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 +0.36pp",
-          "evidence": "NASDAQCOM +0.84% vs SP500 +0.48%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Growth leadership strengthens",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "volatility_event_risk",
-          "theme_label": "Volatility / Event Risk",
-          "category": "market_structure",
-          "title": "VIX daily move -6.15%",
-          "evidence": "VIXCLS -6.15%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Volatility ↓ → event premium eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "risk_on",
-      "regime_label": "Risk-On",
-      "dominant_theme_id": "energy_inflation",
-      "signals": {
-        "growth": "→",
-        "inflation": "↓",
-        "rates": "↓",
-        "earnings": "→",
-        "liquidity": "↑",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move -5.58%",
-          "evidence": "DCOILBRENTEU -5.58%",
-          "market_bias": "risk_on",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Oil ↓ → inflation impulse eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "US 10Y moves -9.0bp",
-          "evidence": "DGS10 -9.0bp",
-          "market_bias": "risk_on",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "10Y ↓ → discount rate eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "usd_financial_conditions",
-          "theme_label": "USD Financial Conditions",
-          "category": "liquidity_credit",
-          "title": "Broad USD daily move -0.14%",
-          "evidence": "DTWEXBGS -0.14%",
-          "market_bias": "risk_on",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "USD ↓ → global conditions ease",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-10",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "event_risk",
-      "regime_label": "Event Risk",
-      "dominant_theme_id": "usd_financial_conditions",
-      "signals": {
-        "growth": "↓",
-        "inflation": "↓",
-        "rates": "→",
-        "earnings": "→",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "theme_id": "usd_financial_conditions",
-          "theme_label": "USD Financial Conditions",
-          "category": "liquidity_credit",
-          "title": "Broad USD daily move +0.52%",
-          "evidence": "DTWEXBGS +0.52%",
-          "market_bias": "risk_off",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "USD ↑ → global financial conditions tighten",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "volatility_event_risk",
-          "theme_label": "Volatility / Event Risk",
-          "category": "market_structure",
-          "title": "VIX daily move +26.53%",
-          "evidence": "VIXCLS +26.53%",
-          "market_bias": "risk_off",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Volatility ↑ → hedging demand ↑ → equity risk appetite ↓",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move -5.09%",
-          "evidence": "DCOILBRENTEU -5.09%",
-          "market_bias": "risk_on",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "Oil ↓ → inflation impulse eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "risk_on",
-      "regime_label": "Risk-On",
-      "dominant_theme_id": "growth_duration_rotation",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↓",
-        "rates": "↓",
-        "earnings": "↑",
-        "liquidity": "→",
-        "geopolitics": "↓"
-      },
-      "catalysts": [
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 +0.81pp",
-          "evidence": "NASDAQCOM +1.09% vs SP500 +0.28%",
-          "market_bias": "risk_on",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Growth leadership strengthens",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "Brent daily move -7.11%",
-          "evidence": "DCOILBRENTEU -7.11%",
-          "market_bias": "risk_on",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "Oil ↓ → inflation impulse eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "volatility_event_risk",
-          "theme_label": "Volatility / Event Risk",
-          "category": "market_structure",
-          "title": "VIX daily move -11.36%",
-          "evidence": "VIXCLS -11.36%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Volatility ↓ → event premium eases",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "complete",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "DTWEXBGS",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "unavailable",
-      "regime_label": "Insufficient data",
-      "dominant_theme_id": "equity_risk_appetite",
-      "signals": {
-        "growth": "→",
-        "inflation": "→",
-        "rates": "→",
-        "earnings": "→",
-        "liquidity": "?",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "theme_id": "equity_risk_appetite",
-          "theme_label": "Equity Risk Appetite",
-          "category": "growth_macro",
-          "title": "Nasdaq daily move -1.18%",
-          "evidence": "NASDAQCOM -1.18% vs prior close",
-          "market_bias": "risk_off",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Equity move → risk appetite / duration repricing",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "volatility_event_risk",
-          "theme_label": "Volatility / Event Risk",
-          "category": "market_structure",
-          "title": "VIX daily move +5.85%",
-          "evidence": "VIXCLS +5.85%",
-          "market_bias": "risk_off",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Volatility ↑ → hedging demand ↑ → equity risk appetite ↓",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "US 2Y moves -2.0bp",
-          "evidence": "DGS2 -2.0bp",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "2Y ↓ → policy path reprices easier",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "partial",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [
-          "DTWEXBGS"
-        ],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-15",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "unavailable",
-      "regime_label": "Insufficient data",
-      "dominant_theme_id": "growth_duration_rotation",
-      "signals": {
-        "growth": "→",
-        "inflation": "→",
-        "rates": "↓",
-        "earnings": "↑",
-        "liquidity": "?",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 +0.44pp",
-          "evidence": "NASDAQCOM -0.87% vs SP500 -1.30%",
-          "market_bias": "risk_on",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "Growth leadership strengthens",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
-        },
-        {
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "US 2Y moves -5.0bp",
-          "evidence": "DGS2 -5.0bp",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "2Y ↓ → policy path reprices easier",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
-        },
-        {
-          "theme_id": "credit_conditions",
-          "theme_label": "Credit Conditions",
-          "category": "liquidity_credit",
-          "title": "HY OAS moves +6.0bp",
-          "evidence": "BAMLH0A0HYM2 +6.0bp",
-          "market_bias": "risk_off",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Credit spreads wider → funding conditions tighten",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
-        }
-      ],
-      "data_quality": {
-        "status": "partial",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "DCOILBRENTEU",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [
-          "DTWEXBGS"
-        ],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "source_mode": "objective_market_reconstruction",
-      "regime_code": "unavailable",
-      "regime_label": "Insufficient data",
-      "dominant_theme_id": "global_duration",
-      "signals": {
-        "growth": "↑",
+        "growth": "?",
         "inflation": "?",
-        "rates": "↑",
-        "earnings": "↑",
+        "rates": "?",
+        "earnings": "?",
         "liquidity": "?",
         "geopolitics": "?"
       },
       "catalysts": [
         {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜权重与小盘表现分化",
+          "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；Nasdaq Composite 24,689.01（日变动 -0.45%）；Russell 2000 2,781.24（日变动 +0.55%）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
           "theme_id": "global_duration",
           "theme_label": "Global Duration / Term Premium",
           "category": "inflation_rates",
-          "title": "US 10Y moves +6.0bp",
-          "evidence": "DGS10 +6.0bp",
-          "market_bias": "risk_off",
+          "title": "美国利率与融资条件｜短端利差变化",
+          "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。同期市场观察，US T-Bill 4W (coupon equivalent) 4.20%（日变动 +0bp）；US T-Bill 6W (coupon equivalent) 4.21%（日变动 -1bp）；US T-Bill 8W (coupon equivalent) 4.20%（日变动 +0bp）。",
+          "market_bias": "mixed",
           "importance_level": 4,
           "importance": "★★★★",
-          "transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 1
+          "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
         },
         {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "期权市场与风险偏好｜波动率重估",
+          "evidence": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；CBOE VIX 18.38（日变动 -0.88点）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
+          "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
+          "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "科技反弹有限，盘中波动高于收盘所示",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜权重与小盘表现分化",
+          "evidence": "英伟达在参议员质询后震荡。标普早盘一度跌0.8%，午间一度涨0.3%，小盘收跌。同期市场观察，S&P 500 7,405.98（日变动 +0.06%）；Nasdaq Composite 24,773.02（日变动 +0.34%）；Russell 2000 2,778.70（日变动 -0.09%）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜短端利差变化",
+          "evidence": "52周券收益率4.71%（-1bp），较13周券高39bp。13周持平，一年期微降，短端未呈一致下移。同期市场观察，US T-Bill 4W (coupon equivalent) 4.18%（日变动 -2bp）；US T-Bill 6W (coupon equivalent) 4.18%（日变动 -3bp）；US T-Bill 8W (coupon equivalent) 4.25%（日变动 +5bp）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "期权市场与风险偏好｜波动率重估",
+          "evidence": "CBOE VIX 18.46（+0.08点）。盘中最高21.87，收盘接近前值，日终读数掩盖了盘中保护需求。同期市场观察，S&P 500 7,405.98（日变动 +0.06%）；CBOE VIX 18.46（日变动 +0.08点）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
+          "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
+          "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "就业停滞，AI权重股拖累大盘",
+      "dominant_theme_id": "global_duration",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美股收盘与市场广度｜权重与小盘表现分化",
+          "evidence": "标普上涨家数多于下跌家数，但英伟达拖累指数。收益率回落未抵消对AI投资回报的担忧。同期市场观察，S&P 500 7,297.07（日变动 -1.47%）；Nasdaq Composite 24,186.78（日变动 -2.37%）；Russell 2000 2,772.90（日变动 -0.21%）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜短端利差变化",
+          "evidence": "52周券收益率4.67%（-4bp），较13周券高34bp。一年期回落而13周上行，期限利差收窄5bp。同期市场观察，US T-Bill 4W (coupon equivalent) 4.17%（日变动 -1bp）；US T-Bill 6W (coupon equivalent) 4.18%（日变动 +0bp）；US T-Bill 8W (coupon equivalent) 4.25%（日变动 +0bp）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "期权市场与风险偏好｜波动率重估",
+          "evidence": "CBOE VIX 21.67（+3.21点）。波动率跳升与纳指领跌同时发生，需防范对冲成本上升。同期市场观察，S&P 500 7,297.07（日变动 -1.47%）；CBOE VIX 21.67（日变动 +3.21点）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
+          "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
+          "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "周末复盘：小盘周涨幅领先，科技股抛压待验证",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜权重与小盘表现分化",
+          "evidence": "周六没有新增美国现金收盘。周五标普全周仅跌0.42点，罗素周涨22.61点，纳指周涨57.28点。周度韧性与周五抛压同时存在。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜短端利差变化",
+          "evidence": "52周券收益率4.67%（-4bp），较13周券高34bp。一年期回落而13周上行，期限利差收窄5bp。同期市场观察，US T-Bill 4W (coupon equivalent) 4.17%（日变动 -1bp）；US T-Bill 6W (coupon equivalent) 4.18%（日变动 +0bp）；US T-Bill 8W (coupon equivalent) 4.25%（日变动 +0bp）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "期权市场与风险偏好｜波动率重估",
+          "evidence": "CBOE VIX 21.67（+3.21点）。波动率跳升与纳指领跌同时发生，需防范对冲成本上升。同期市场观察，S&P 500 7,297.07（日变动 -1.47%）；CBOE VIX 21.67（日变动 +3.21点）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
+          "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
+          "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "权重股拖累，广度分化",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜权重股拖累，广度分化",
+          "evidence": "英伟达拖累指数，标普成分股上涨家数却多于下跌家数。同期市场观察，S&P 500 7297.07（日变动 -1.47%）；Nasdaq Composite 24186.78（日变动 -2.37%）；Russell 2000 2772.90（日变动 -0.21%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "纳指止跌且小盘转强。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "抛压扩散至小盘且VIX继续上升。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线",
+          "evidence": "美债2年期4.79%，10年期5.01%（日变动-7bp），期限差22bp。同期市场观察，US Treasury 3M par yield 4.34%（日变动 0bp）；US Treasury 2Y par yield 4.79%（日变动 -7bp）；US Treasury 5Y par yield 4.85%（日变动 -7bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "纳指止跌且小盘转强。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "抛压扩散至小盘且VIX继续上升。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜原油结算",
+          "evidence": "Brent与WTI分别结算于每桶91.63和83.15美元。就业与库存消息压低油价。同期市场观察，ICE Brent futures 91.63（日变动 -1.40%）；NYMEX WTI futures 83.15（日变动 -1.43%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "纳指止跌且小盘转强。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "抛压扩散至小盘且VIX继续上升。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "风险收缩扩散至小盘",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜风险收缩扩散至小盘",
+          "evidence": "英伟达推迟递交季度报告，特斯拉结束与SpaceX的合并谈判。同期市场观察，S&P 500 7222.54（日变动 -1.02%）；Nasdaq Composite 23826.04（日变动 -1.49%）；Russell 2000 2725.26（日变动 -1.72%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线",
+          "evidence": "美债2年期4.79%，10年期5.01%（日变动0bp），期限差22bp。同期市场观察，US Treasury 3M par yield 4.37%（日变动 +3bp）；US Treasury 2Y par yield 4.79%（日变动 0bp）；US Treasury 5Y par yield 4.84%（日变动 -1bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜原油结算",
+          "evidence": "Brent与WTI分别结算于每桶89.89和81.59美元。供应过剩担忧压过运输风险。同期市场观察，ICE Brent futures 89.89（日变动 -1.90%）；NYMEX WTI futures 81.59（日变动 -1.88%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "英伟达披露进度明确且罗素收复周一跌幅。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "披露继续推迟且波动率再升。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "大盘科技反弹，小盘落后",
+      "dominant_theme_id": "ai_earnings",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "ai_earnings",
+          "theme_label": "AI / Earnings",
+          "category": "earnings_ai_semis",
+          "title": "美股收盘与市场广度｜大盘科技反弹，小盘落后",
+          "evidence": "微软、苹果支撑反弹，部分AI公司仍下跌。同期市场观察，S&P 500 7257.08（日变动 +0.48%）；Nasdaq Composite 24026.10（日变动 +0.84%）；Russell 2000 2716.49（日变动 -0.32%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线",
+          "evidence": "美债2年期4.83%，10年期5.01%（日变动0bp），期限差18bp。同期市场观察，US Treasury 3M par yield 4.37%（日变动 0bp）；US Treasury 2Y par yield 4.83%（日变动 +4bp）；US Treasury 5Y par yield 4.85%（日变动 +1bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜原油结算",
+          "evidence": "Brent与WTI分别结算于每桶90.75和82.29美元。中东供应风险推动油价回升。同期市场观察，ICE Brent futures 90.75（日变动 +1.00%）；NYMEX WTI futures 82.29（日变动 +0.90%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "加息后股债波动收敛",
+      "dominant_theme_id": "fed_policy_path",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
           "theme_id": "fed_policy_path",
           "theme_label": "Fed Policy Path",
           "category": "central_banks_fiscal",
-          "title": "US 2Y moves +4.0bp",
-          "evidence": "DGS2 +4.0bp",
-          "market_bias": "risk_off",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "2Y ↑ → policy path reprices tighter",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 2
+          "title": "美股收盘与市场广度｜加息后股债波动收敛",
+          "evidence": "美联储宣布加息后标普一度跌约1.4%，收盘收复跌幅。同期市场观察，S&P 500 7258.07（日变动 +0.01%）；Nasdaq Composite 24063.38（日变动 +0.16%）；Russell 2000 2734.85（日变动 +0.68%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
         },
         {
-          "theme_id": "growth_duration_rotation",
-          "theme_label": "Growth / Duration Rotation",
-          "category": "earnings_ai_semis",
-          "title": "Nasdaq relative to S&P 500 +0.31pp",
-          "evidence": "NASDAQCOM +1.48% vs SP500 +1.17%",
-          "market_bias": "risk_on",
-          "importance_level": 3,
-          "importance": "★★★",
-          "transmission": "Growth leadership strengthens",
-          "source_mode": "objective_market_reconstruction",
-          "rank": 3
+          "rank": 2,
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
+          "title": "美国利率与融资条件｜联储加息",
+          "evidence": "12月9日FOMC以12比0通过加息25bp，目标区间升至4.00%–4.25%。同期市场观察，US Treasury 3M par yield 4.38%（日变动 +1bp）；US Treasury 2Y par yield 4.78%（日变动 -5bp）；US Treasury 5Y par yield 4.78%（日变动 -7bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜原油结算",
+          "evidence": "Brent与WTI分别结算于每桶89.70和82.01美元。美国原油库存增加，布油跌幅大于美油。同期市场观察，ICE Brent futures 89.70（日变动 -1.16%）；NYMEX WTI futures 82.01（日变动 -0.34%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "十年期维持5%下方且小盘延续上涨。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "长端重返5%以上且小盘转跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
         }
-      ],
-      "data_quality": {
-        "status": "partial",
-        "available_driver_count": 3,
-        "available_series": [
-          "NASDAQCOM",
-          "SP500",
-          "VIXCLS",
-          "DGS2",
-          "DGS10",
-          "BAMLH0A0HYM2"
-        ],
-        "missing_series": [
-          "DCOILBRENTEU",
-          "DTWEXBGS"
-        ],
-        "note": "Only contemporaneously available observations are ranked; missing releases are not filled or treated as neutral."
-      }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "通胀结构分化与美股普跌",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜通胀结构分化与美股普跌",
+          "evidence": "2026-12-10 标普跌211.50点至7,046.57，接近95%的成分股下跌。道指跌逾1,580点，小盘也跌近3%。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "风险偏好→权益风险溢价→小盘估值。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘跌破最近收盘且VIX上升。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "小盘与科技同步上涨，VIX走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源价格与运输成本",
+          "evidence": "油轮遇袭风险与供应增加预期相抵。布油升0.48美元至90.18，WTI跌0.10美元至81.91，两地价差扩大。同期市场观察，ICE Brent futures 90.18（日变动 +0.54%）；NYMEX WTI futures 81.91（日变动 -0.12%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供应预期→燃油支出→利润率。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "布油回升且航空板块走弱。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "运费稳定且布油继续回落。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "美国利率与融资条件｜通胀构成与美债曲线",
+          "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。两年期持平于4.78%，十年期升1bp至4.93%。曲线变化有限，单靠无风险利率难解释股市跌幅。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "价格黏性→政策预期→折现率。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "两年期和十年期同时上行。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "核心压力缓和且收益率下行。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "油价急跌，科技股率先企稳",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "油价急跌，科技股率先企稳",
+          "evidence": "2026-12-11 纳指涨1.09%，标普涨0.28%，罗素2000跌0.26%。纳指收复前一日729.04点跌幅中的253.62点，约三分之一。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "风险偏好→权益风险溢价→小盘估值。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘跌破最近收盘且VIX上升。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "小盘与科技同步上涨，VIX走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源价格与运输成本",
+          "evidence": "布油结算84.77美元，WTI为77.20美元。库存压力与经济放缓担忧叠加，燃料成本下降利好航空，能源企业收入面临压力。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供应预期→燃油支出→利润率。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "布油回升且航空板块走弱。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "运费稳定且布油继续回落。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "美国利率与融资条件｜通胀构成与美债曲线",
+          "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "价格黏性→政策预期→折现率。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "两年期和十年期同时上行。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "核心压力缓和且收益率下行。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "周末复盘，小盘承压与能源短缺",
+      "dominant_theme_id": "geopolitics_energy",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "周末复盘，小盘承压与能源短缺",
+          "evidence": "伊朗宣布周六关闭公共机构和学校，以节约天然气并控制流感传播。国内用气紧张不能直接推算海运原油供应。同期市场观察，S&P 500 7,066.17（日变动 +0.28%）；Nasdaq Composite 23,587.96（日变动 +1.09%）；Russell 2000 2,646.16（日变动 -0.26%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "风险偏好→权益风险溢价→小盘估值。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘跌破最近收盘且VIX上升。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "小盘与科技同步上涨，VIX走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源价格与运输成本",
+          "evidence": "布油结算84.77美元，WTI为77.20美元。库存压力与经济放缓担忧叠加，燃料成本下降利好航空，能源企业收入面临压力。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供应预期→燃油支出→利润率。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "布油回升且航空板块走弱。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "运费稳定且布油继续回落。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "美国利率与融资条件｜通胀构成与美债曲线",
+          "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "价格黏性→政策预期→折现率。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "两年期和十年期同时上行。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "核心压力缓和且收益率下行。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "周一开盘前，航运风险再受关注",
+      "dominant_theme_id": "geopolitics_energy",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "周一开盘前，航运风险再受关注",
+          "evidence": "据美联社，胡塞武装将周日空袭归咎于沙特。责任归属未经独立核实，也未核实新增运输损失。同期市场观察，S&P 500 7,066.17（日变动 +0.28%）；Nasdaq Composite 23,587.96（日变动 +1.09%）；Russell 2000 2,646.16（日变动 -0.26%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "风险偏好→权益风险溢价→小盘估值。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘跌破最近收盘且VIX上升。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "小盘与科技同步上涨，VIX走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源价格与运输成本",
+          "evidence": "布油结算84.77美元，WTI为77.20美元。库存压力与经济放缓担忧叠加，燃料成本下降利好航空，能源企业收入面临压力。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供应预期→燃油支出→利润率。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "布油回升且航空板块走弱。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "运费稳定且布油继续回落。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "美国利率与融资条件｜通胀构成与美债曲线",
+          "evidence": "美国11月CPI季调环比由+0.4%降至−0.1%，汽油跌8.6%，住房涨0.4%。核心环比+0.2%，总体和核心同比分别为3.7%和2.9%。两年期降4bp至4.74%，十年期降5bp至4.88%，期限差缩至14bp。长端回落有利于成长股估值。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "价格黏性→政策预期→折现率。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "两年期和十年期同时上行。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "核心压力缓和且收益率下行。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "避险升温，银行承压",
+      "dominant_theme_id": "ai_earnings",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "ai_earnings",
+          "theme_label": "AI / Earnings",
+          "category": "earnings_ai_semis",
+          "title": "美股收盘与市场广度｜避险升温，银行承压",
+          "evidence": "标普早盘一度接近上涨1%，收盘跌破7000点。银行股拖累大盘，部分AI股的早盘涨幅也收窄。同期市场观察，S&P 500 6984.58（日变动 -1.15%）；Nasdaq Composite 23308.75（日变动 -1.18%）；Russell 2000 2620.58（日变动 -0.97%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "银行企稳且标普收复7000点。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "标普和小盘同步走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线变化",
+          "evidence": "美债2年期4.72%（-2bp），10年期4.86%（-2bp），期限利差14bp。同期市场观察，US Treasury 3M par yield 4.39%（日变动 +2bp）；US Treasury 2Y par yield 4.72%（日变动 -2bp）；US Treasury 5Y par yield 4.70%（日变动 -3bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "国债收益率改变远期盈利折现值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "十年期收益率回落且小盘上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "长端收益率上升且纳指转弱。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源供需再定价",
+          "evidence": "布油与WTI分别结算于每桶84.78和77.52美元。中东袭击和沙特减产未能推动布油明显上涨，市场仍关注2027年潜在过剩。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "油价回稳且运输股改善。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "油价急升且航空股下跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "股债分化，需求担忧加深",
+      "dominant_theme_id": "global_duration",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美股收盘与市场广度｜股债分化，需求担忧加深",
+          "evidence": "标普连续两日累计下跌172.71点。道指跌幅大于纳指，国债收益率下行仍未带来普遍买盘。同期市场观察，S&P 500 6893.46（日变动 -1.30%）；Nasdaq Composite 23106.43（日变动 -0.87%）；Russell 2000 2585.55（日变动 -1.34%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "道指止跌且标普收复6984.58点。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "标普和小盘同步走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线变化",
+          "evidence": "美债2年期4.67%（-5bp），10年期4.84%（-2bp），期限利差17bp。同期市场观察，US Treasury 3M par yield 4.39%（日变动 +0bp）；US Treasury 2Y par yield 4.67%（日变动 -5bp）；US Treasury 5Y par yield 4.66%（日变动 -4bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "国债收益率改变远期盈利折现值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "十年期收益率回落且小盘上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "长端收益率上升且纳指转弱。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源供需再定价",
+          "evidence": "布油与WTI分别结算于每桶83.17和76.08美元。需求担忧压过中东航运威胁，两油收于约四个月低位。同期市场观察，ICE Brent futures 83.17 USD/bbl（日变动 -1.90%）；NYMEX WTI futures 76.08 USD/bbl（日变动 -1.86%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "油价回稳且运输股改善。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "油价急升且航空股下跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "source_mode": "reconstructed_daily",
+      "regime_code": "unclassified",
+      "regime_label": "科技领涨，成本压力回升",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美股收盘与市场广度｜科技领涨，成本压力回升",
+          "evidence": "美光和英伟达推动纳指年内重新转正。标普反弹80.62点，仍未收复周二91.12点的跌幅。同期市场观察，S&P 500 6974.08（日变动 +1.17%）；Nasdaq Composite 23448.50（日变动 +1.48%）；Russell 2000 2606.77（日变动 +0.82%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘跟涨且标普突破7000点。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "标普和小盘同步走低。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
+          "title": "美国利率与融资条件｜美债曲线变化",
+          "evidence": "美债2年期4.71%（+4bp），10年期4.90%（+6bp），期限利差19bp。同期市场观察，US Treasury 3M par yield 4.39%（日变动 +0bp）；US Treasury 2Y par yield 4.71%（日变动 +4bp）；US Treasury 5Y par yield 4.73%（日变动 +7bp）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "国债收益率改变远期盈利折现值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "十年期收益率回落且小盘上涨。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "长端收益率上升且纳指转弱。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "reconstructed_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜能源供需再定价",
+          "evidence": "布油与WTI分别结算于每桶86.18和78.34美元。美国原油库存意外下降，海湾油轮再遭袭击，布油日涨幅超过3%。同期市场观察，ICE Brent futures 86.18 USD/bbl（日变动 +3.62%）；NYMEX WTI futures 78.34 USD/bbl（日变动 +2.97%）。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "油价回稳且运输股改善。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "油价急升且航空股下跌。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "reconstructed_daily"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "source_mode": "native_daily",
+      "regime_code": "unclassified",
+      "regime_label": "科技领涨，油价和利率同步上行",
+      "dominant_theme_id": "ai_earnings",
+      "signals": {
+        "growth": "?",
+        "inflation": "?",
+        "rates": "?",
+        "earnings": "?",
+        "liquidity": "?",
+        "geopolitics": "?"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "ai_earnings",
+          "theme_label": "AI / Earnings",
+          "category": "earnings_ai_semis",
+          "title": "美股收盘与市场广度｜AI带动美股反弹",
+          "evidence": "12月17日纳指收涨4.1%，标普500上涨3.2%，英伟达贡献突出。罗素2000也涨2.3%，但落后纳指1.8个百分点。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "算力预期改善推升芯片权重。市值权重放大龙头波动，进而影响被动组合的净值。",
+          "confirmation": "小盘股追赶。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+          "invalidation": "纳指回吐涨幅。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "credit_conditions",
+          "theme_label": "Credit Conditions",
+          "category": "liquidity_credit",
+          "title": "美国利率与融资条件｜美债曲线整体上移",
+          "evidence": "美债2年期从4.71%升至4.81%，10年期从4.90%升至4.99%，两者利差由19收至18个基点。同期市场观察，US 2Y 4.81%（日变动 +10bp）；US 3Y 4.81%（日变动 +11bp）；US 5Y 4.82%（日变动 +9bp）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "无风险利率上行压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+          "confirmation": "十年期突破5%。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+          "invalidation": "十年期回落至4.90%。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "原油市场与成本传导｜油轮遇袭推升原油",
+          "evidence": "路透援引海事安全人士称中东多艘油轮遇袭。布伦特结算涨4.04%至89.66美元，WTI涨4.05%至81.51美元。同期市场观察，Brent $89.66（日变动 +4.04%）；WTI $81.51（日变动 +4.05%）。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "供应风险增加燃料成本。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+          "confirmation": "布油站上90美元。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+          "invalidation": "布油回到86.18美元。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+          "source_mode": "native_daily"
+        }
+      ]
     }
   ],
   "regime_transitions": [
@@ -1868,44 +2013,8 @@
     {
       "date": "2026-12-03",
       "from": "Selective risk-on / 科技反弹与能源利率逆风",
-      "to": "Neutral",
-      "dominant_theme_id": "energy_inflation"
-    },
-    {
-      "date": "2026-12-04",
-      "from": "Neutral",
-      "to": "Risk-Off",
-      "dominant_theme_id": "growth_duration_rotation"
-    },
-    {
-      "date": "2026-12-07",
-      "from": "Risk-Off",
-      "to": "Neutral",
-      "dominant_theme_id": "growth_duration_rotation"
-    },
-    {
-      "date": "2026-12-09",
-      "from": "Neutral",
-      "to": "Risk-On",
-      "dominant_theme_id": "energy_inflation"
-    },
-    {
-      "date": "2026-12-10",
-      "from": "Risk-On",
-      "to": "Event Risk",
-      "dominant_theme_id": "usd_financial_conditions"
-    },
-    {
-      "date": "2026-12-11",
-      "from": "Event Risk",
-      "to": "Risk-On",
-      "dominant_theme_id": "growth_duration_rotation"
-    },
-    {
-      "date": "2026-12-14",
-      "from": "Risk-On",
-      "to": "Insufficient data",
-      "dominant_theme_id": "equity_risk_appetite"
+      "to": "多数股票上涨，英伟达拖累纳指",
+      "dominant_theme_id": "market_structure"
     }
   ],
   "persistent_themes": [
@@ -1913,16 +2022,15 @@
       "theme_id": "energy_inflation",
       "theme_label": "Energy Inflation",
       "category": "geopolitics_energy",
-      "days_in_top3": 16,
+      "days_in_top3": 22,
       "best_rank": 1,
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-11",
-      "latest_rank": null,
+      "last_seen": "2026-12-18",
+      "latest_rank": 3,
       "state": "Persistent",
-      "latest_transmission": "Oil ↓ → inflation impulse eases",
+      "latest_transmission": "供应风险增加燃料成本。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
       "source_modes": [
         "native_daily",
-        "objective_market_reconstruction",
         "reconstructed_daily"
       ]
     },
@@ -1930,32 +2038,30 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 12,
+      "days_in_top3": 19,
       "best_rank": 1,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-16",
-      "latest_rank": 1,
+      "last_seen": "2026-12-17",
+      "latest_rank": null,
       "state": "Persistent",
-      "latest_transmission": "10Y ↑ → discount rate ↑ → long-duration equity valuation ↓",
+      "latest_transmission": "国债收益率改变远期盈利折现值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
       "source_modes": [
         "native_daily",
-        "objective_market_reconstruction",
         "reconstructed_daily"
       ]
     },
     {
-      "theme_id": "fed_policy_path",
-      "theme_label": "Fed Policy Path",
-      "category": "central_banks_fiscal",
-      "days_in_top3": 8,
+      "theme_id": "market_structure",
+      "theme_label": "Market Structure",
+      "category": "market_structure",
+      "days_in_top3": 14,
       "best_rank": 1,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-16",
-      "latest_rank": 2,
-      "state": "Escalating",
-      "latest_transmission": "2Y ↑ → policy path reprices tighter",
+      "last_seen": "2026-12-17",
+      "latest_rank": null,
+      "state": "Persistent",
+      "latest_transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
-        "objective_market_reconstruction",
         "reconstructed_daily"
       ]
     },
@@ -1963,76 +2069,62 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 7,
+      "days_in_top3": 8,
       "best_rank": 1,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-02",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-18",
+      "latest_rank": 1,
+      "state": "Escalating",
+      "latest_transmission": "算力预期改善推升芯片权重。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
       ]
     },
     {
-      "theme_id": "growth_duration_rotation",
-      "theme_label": "Growth / Duration Rotation",
-      "category": "earnings_ai_semis",
-      "days_in_top3": 7,
+      "theme_id": "fed_policy_path",
+      "theme_label": "Fed Policy Path",
+      "category": "central_banks_fiscal",
+      "days_in_top3": 5,
       "best_rank": 1,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-16",
-      "latest_rank": 3,
-      "state": "Persistent",
-      "latest_transmission": "Growth leadership strengthens",
-      "source_modes": [
-        "objective_market_reconstruction"
-      ]
-    },
-    {
-      "theme_id": "market_structure",
-      "theme_label": "Market Structure",
-      "category": "market_structure",
-      "days_in_top3": 6,
-      "best_rank": 1,
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-10",
       "latest_rank": null,
       "state": "Resolved",
-      "latest_transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
+      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "reconstructed_daily"
       ]
     },
     {
-      "theme_id": "volatility_event_risk",
-      "theme_label": "Volatility / Event Risk",
-      "category": "market_structure",
+      "theme_id": "credit_conditions",
+      "theme_label": "Credit Conditions",
+      "category": "liquidity_credit",
       "days_in_top3": 5,
       "best_rank": 2,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-14",
-      "latest_rank": null,
-      "state": "Persistent",
-      "latest_transmission": "Volatility ↑ → hedging demand ↑ → equity risk appetite ↓",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-18",
+      "latest_rank": 2,
+      "state": "Escalating",
+      "latest_transmission": "无风险利率上行压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
       "source_modes": [
-        "objective_market_reconstruction"
+        "native_daily",
+        "reconstructed_daily"
       ]
     },
     {
-      "theme_id": "usd_financial_conditions",
-      "theme_label": "USD Financial Conditions",
-      "category": "liquidity_credit",
-      "days_in_top3": 3,
+      "theme_id": "geopolitics_energy",
+      "theme_label": "Geopolitics / Energy",
+      "category": "geopolitics_energy",
+      "days_in_top3": 4,
       "best_rank": 1,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-16",
       "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "USD ↑ → global financial conditions tighten",
+      "state": "Escalating",
+      "latest_transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
       "source_modes": [
-        "objective_market_reconstruction"
+        "reconstructed_daily"
       ]
     },
     {
@@ -2064,78 +2156,38 @@
       "source_modes": [
         "reconstructed_daily"
       ]
-    },
-    {
-      "theme_id": "credit_conditions",
-      "theme_label": "Credit Conditions",
-      "category": "liquidity_credit",
-      "days_in_top3": 2,
-      "best_rank": 2,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-15",
-      "latest_rank": null,
-      "state": "Persistent",
-      "latest_transmission": "Credit spreads wider → funding conditions tighten",
-      "source_modes": [
-        "objective_market_reconstruction"
-      ]
-    },
-    {
-      "theme_id": "geopolitics_energy",
-      "theme_label": "Geopolitics / Energy",
-      "category": "geopolitics_energy",
-      "days_in_top3": 2,
-      "best_rank": 3,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-20",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-      "source_modes": [
-        "reconstructed_daily"
-      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "global_duration",
-    "theme_label": "Global Duration / Term Premium",
-    "as_of": "2026-12-16",
+    "theme_id": "ai_earnings",
+    "theme_label": "AI / Earnings",
+    "as_of": "2026-12-18",
     "confirming": [
-      {
-        "series_id": "DGS10",
-        "label": "US 10Y Treasury Yield",
-        "as_of": "2026-12-16",
-        "source_mode": "objective_market_reconstruction",
-        "change": "+6.0bp"
-      },
-      {
-        "series_id": "DGS2",
-        "label": "US 2Y Treasury Yield",
-        "as_of": "2026-12-16",
-        "source_mode": "objective_market_reconstruction",
-        "change": "+4.0bp"
-      }
-    ],
-    "diverging": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-16",
-        "source_mode": "objective_market_reconstruction",
-        "change": "+1.48%"
+        "as_of": "2026-12-17",
+        "source_mode": "native_daily",
+        "change": "+4.1%"
       },
       {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-16",
-        "source_mode": "objective_market_reconstruction",
-        "change": "-6.42%"
+        "series_id": "SP500",
+        "label": "S&P 500",
+        "as_of": "2026-12-17",
+        "source_mode": "native_daily",
+        "change": "+3.2%"
       }
     ],
-    "unavailable": [],
-    "expectation_basis": "Thematic conditional comparison; not a verified causal attribution.",
-    "interpretation_note": "2 项资产方向与当前主线一致，2 项出现背离；不是因果证明。",
-    "what_would_flip_it": "A material reversal in the key confirming assets."
+    "diverging": [],
+    "unavailable": [
+      {
+        "series_id": "VIXCLS",
+        "label": "VIX"
+      }
+    ],
+    "expectation_basis": "Explicit leading catalyst: 偏多",
+    "interpretation_note": "2 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
+    "what_would_flip_it": "纳指回吐涨幅。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。"
   },
   "series": {
     "NASDAQCOM": {
@@ -2144,14 +2196,6 @@
       "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-17",
-          "value": 24328.38
-        },
-        {
-          "date": "2026-11-18",
-          "value": 24429.88
-        },
         {
           "date": "2026-11-19",
           "value": 23879.2
@@ -2237,14 +2281,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-17",
-          "value": 7340.53
-        },
-        {
-          "date": "2026-11-18",
-          "value": 7323.63
-        },
-        {
           "date": "2026-11-19",
           "value": 7175.83
         },
@@ -2328,14 +2364,6 @@
       "source": "CBOE via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-17",
-          "value": 25.46
-        },
-        {
-          "date": "2026-11-18",
-          "value": 24.56
-        },
         {
           "date": "2026-11-19",
           "value": 28.44
@@ -2425,14 +2453,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-11-17",
-          "value": 4.8
-        },
-        {
-          "date": "2026-11-18",
-          "value": 4.8
-        },
-        {
           "date": "2026-11-19",
           "value": 4.76
         },
@@ -2516,14 +2536,6 @@
       "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-17",
-          "value": 5.1
-        },
-        {
-          "date": "2026-11-18",
-          "value": 5.07
-        },
         {
           "date": "2026-11-19",
           "value": 5.04
@@ -2609,14 +2621,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-17",
-          "value": 92.94
-        },
-        {
-          "date": "2026-11-18",
-          "value": 92.88
-        },
-        {
           "date": "2026-11-19",
           "value": 95.17
         },
@@ -2701,14 +2705,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-17",
-          "value": 122.6097
-        },
-        {
-          "date": "2026-11-18",
-          "value": 123.1376
-        },
-        {
           "date": "2026-11-19",
           "value": 123.5253
         },
@@ -2780,14 +2776,6 @@
       "source": "ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-17",
-          "value": 3.43
-        },
-        {
-          "date": "2026-11-18",
-          "value": 3.47
-        },
         {
           "date": "2026-11-19",
           "value": 3.52
@@ -2873,21 +2861,29 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-16",
-    "expected_days": 16,
-    "present_days": 12,
-    "missing_dates": [
+    "through": "2026-12-18",
+    "expected_days": 18,
+    "present_days": 18,
+    "missing_dates": [],
+    "unclassified_dates": [
+      "2026-12-03",
+      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
-    ],
-    "unclassified_dates": [
+      "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
     ],
-    "unknown_signal_cells": 5,
+    "unknown_signal_cells": 96,
     "price_proxy_dates": [],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
