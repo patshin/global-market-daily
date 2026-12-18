@@ -1,5 +1,6 @@
 {
   "schema_version": "1.0.0",
+  "supplement_verified_on": "2026-12-18",
   "retrieved_at": "2026-10-19T11:49:45+08:00",
   "methodology": "Verified provider-history cache. Available live-provider values have priority; cached records only supply absent observations. No forward-fill, no spot/futures or broad-USD/DXY splicing.",
   "series": {
@@ -1451,6 +1452,13 @@
           "date": "2026-10-16",
           "value": 26140.03,
           "source_url": "https://apnews.com/article/c27809783ae3230b44c26e5ee4bea056"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 24420.18,
+          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
+          "verified_on": "2026-12-18",
+          "provider": "AP"
         }
       ],
       "last_verified_observation": "2026-10-16"
@@ -2903,6 +2911,13 @@
           "date": "2026-10-16",
           "value": 7659.44,
           "source_url": "https://fred.stlouisfed.org/series/SP500"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 7196.6,
+          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
+          "verified_on": "2026-12-18",
+          "provider": "AP"
         }
       ],
       "last_verified_observation": "2026-10-16"
@@ -4475,6 +4490,13 @@
           "date": "2026-10-16",
           "value": 19.99,
           "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 20.38,
+          "source_url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+          "verified_on": "2026-12-18",
+          "provider": "Reuters"
         }
       ],
       "last_verified_observation": "2026-10-16"
@@ -5917,6 +5939,13 @@
           "date": "2026-10-16",
           "value": 4.74,
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.81,
+          "source_url": "https://www.ustreas.gov/",
+          "verified_on": "2026-12-18",
+          "provider": "US Treasury"
         }
       ],
       "last_verified_observation": "2026-10-16"
@@ -7359,6 +7388,13 @@
           "date": "2026-10-16",
           "value": 5.09,
           "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.99,
+          "source_url": "https://www.ustreas.gov/",
+          "verified_on": "2026-12-18",
+          "provider": "US Treasury"
         }
       ],
       "last_verified_observation": "2026-10-16"

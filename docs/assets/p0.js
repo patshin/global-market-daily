@@ -107,6 +107,7 @@ function renderPreview(data) {
   data.days.forEach((day) => {
     const cell = lensEl("span", `regime-ribbon__cell regime-ribbon__cell--${day.regime_code}${day.source_mode === "native_daily" ? " regime-ribbon__cell--native" : day.price_proxy ? " regime-ribbon__cell--proxy" : ""}`);
     cell.title = `${day.date} · ${day.regime_label} · ${day.source_mode === "native_daily" ? "Native Daily" : day.source_mode === "reconstructed_daily" ? "Historical Backfill" : "Market Reconstruction"}`;
+    if(day.regime_evidence){cell.title+=" · "+day.regime_evidence;cell.classList.add("regime-ribbon__cell--proxy");}
     ribbon.appendChild(cell);
   });
   primary.appendChild(ribbon);

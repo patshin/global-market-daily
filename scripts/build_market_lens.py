@@ -46,6 +46,13 @@ def ensure_history():
         except Exception:
             if not path.exists() or path.stat().st_size<=100:
                 cached=cached_points(HISTORY_DIR.parent,sid)
+                # Keep the last known observations on provider failure, never
+                # replace a recent history with only the original backfill.
+                snapshot=OUT_DIR/'market-history.json'
+                if snapshot.is_file():
+                    previous=json.loads(snapshot.read_text())['series'].get(sid,{}).get('points',[])
+                    prior=[x for x in previous if not x.get('source_url')]
+                    if prior: cached=prior
                 if not cached: raise
                 with path.open('w',encoding='utf-8',newline='') as output:
                     writer=csv.writer(output);writer.writerow(['observation_date',sid])
@@ -130,6 +137,7 @@ def theme_from_text(text: str):
     if any(k in t for k in ['10y','yield','treasury','jgb','主权债','收益率','term premium']): return 'global_duration'
     if re.search(r'(?<![a-z])(?:ai|dell|broadcom|avgo|nvda|applied digital)(?![a-z])|semiconductor|半导体|财报', t): return 'ai_earnings'
     if any(k in t for k in ['oil','brent','wti','iea','diesel','emergency-stock','原油','能源','库存释放']): return 'energy_inflation'
+    if '美债' in t or '利率与融资条件' in t: return 'global_duration'
     if any(k in t for k in ['credit','spread','融资','liquidity']): return 'credit_conditions'
     return 'market_structure'
 
@@ -187,6 +195,24 @@ def load_native_reports():
         d=r.get('date')
         if d and d in archived: native[d]=r
     return native
+
+# Only normalize explicit phrases. Unknowns and levels alone are not directions.
+PHRASES = {
+    'growth': {'消费需求分化':'↕','就业持平':'→','就业停滞':'→'},
+    'inflation': {'能源成本上升':'↑','油价回落':'↓','油价上行':'↑','能源拖低总指数':'↓','油价近稳':'→','成本回落':'↓','成本回升':'↑'},
+    'rates': {'折现率压力增加':'↑','期限分化':'↕','长端微升':'↑','长端回落':'↓'},
+    'earnings': {'盈利分化':'↕'},
+    'geopolitics': {'航运风险升温':'↑'}
+}
+
+def close_session(report):
+    # Use the equity observation in the report, never the calendar date of the edition.
+    for row in report.get('market_tape',[]):
+        if row.get('asset') in ('S&P 500','SP500') and row.get('sources'):
+            session=str(row.get('as_of',''))[:10]
+            if re.fullmatch(r'\d{4}-\d{2}-\d{2}',session) and session<report['date']:
+                return session
+    return None
 
 def build(refresh=True):
     if refresh:
@@ -249,13 +275,32 @@ def build(refresh=True):
                     'transmission':c.get('transmission',''),'confirmation':c.get('confirmation',''),'invalidation':c.get('invalidation',''),
                     'source_mode':report_mode
                 })
+            session=close_session(r)
             signals={}
+            context={}
             smap={'growth':'growth_impulse','inflation':'inflation_impulse','rates':'rates_pressure','earnings':'earnings_revision','liquidity':'liquidity','geopolitics':'geopolitical_risk'}
             sp=r.get('signal_panel') or {}
             for key,source_key in smap.items():
                 item=sp.get(source_key) or {}
                 cur=item.get('current','?') if isinstance(item,dict) else '?'
-                signals[key]=editorial_direction(cur)
+                direction=editorial_direction(cur)
+                if direction=='?':
+                    direction=PHRASES.get(key,{}).get(cur,'?')
+                evidence=item.get('evidence','') if isinstance(item,dict) else ''
+                basis='日报原文'
+                if direction=='?' and key=='liquidity' and cur=='融资成本上行，资金量未知':
+                    direction='↓'
+                    basis='融资条件代理：成本上升表示融资条件收紧，资金流量未核实'
+                if direction=='?' and key=='earnings' and cur=='存储盈利强劲' and '上季' in evidence:
+                    direction='↑'
+                    basis='行业经营代理：美光营收环比增加，不代表全市场盈利预测上修'
+                if direction=='?' and key=='rates' and str(cur).startswith('2s10s ') and session:
+                    move=v('DGS10',session,'change')
+                    if move is not None:
+                        direction='↑' if move>0 else '↓' if move<0 else '→'
+                        basis=f'利率代理：{session} 美国10年期国债收益率 {move:+.1f}bp'
+                signals[key]=direction
+                context[key]={'text':cur,'basis':basis,'evidence':evidence}
             risks=[]
             for rr in r.get('top_risks') or []:
                 tid=theme_from_text(rr.get('risk','')+' '+rr.get('transmission',''))
@@ -273,6 +318,14 @@ def build(refresh=True):
                     day['regime_code']=proxy['regime_code']
                     day['regime_label']='市场价格代理（非原编辑判断） · '+proxy['regime_code']
                     day['regime_basis']='historical_price_proxy'
+            day['signal_context']=context
+            if session and day['regime_code']=='unclassified':
+                spx=v('SP500',session,'change')
+                vol=v('VIXCLS',session,'change')
+                if spx is not None and vol is not None and spx*vol<0:
+                    day['regime_code']='risk_on' if spx>0 else 'risk_off'
+                    day['regime_basis']='price_confirmation'
+                    day['regime_evidence']=f'{session} 标普500 {spx:+.2f}% · VIX {vol:+.2f}%（价格代理）'
             days.append(day)
             continue
 
@@ -440,6 +493,8 @@ def build(refresh=True):
         display_delta=None
         # native tape parsing when possible
         asset=tape.get(aliases.get(sid,''))
+        if not asset and sid in ('DGS2','DGS10'):
+            asset=tape.get('US '+sid[3:]+'Y')
         if asset is None and sid=='VIXCLS':asset=tape.get('CBOE VIX') or tape.get('Cboe VIX')
         if asset:
             rawc=str(asset.get('change_1d',''))
@@ -449,10 +504,18 @@ def build(refresh=True):
             except Exception: pass
             if delta is not None:
                 display_delta=rawc
+        # Supplement a missing volatility leg only for the exact, already closed
+        # equity session. It is separately attributed, never a native tape quote.
+        session=close_session(current_report)
+        if delta is None and sid=='VIXCLS' and session and v(sid,session,'change') is not None:
+            delta=v(sid,session,'change')
+            asset={'as_of':session,'supplemental':True}
         if delta is None:
             unavailable.append({'series_id':sid,'label':SERIES[sid]['label']}); continue
         actual=1 if delta>0 else -1 if delta<0 else 0
         item={'series_id':sid,'label':SERIES[sid]['label'],'as_of':asset.get('as_of') if asset else current['date'],'source_mode':current.get('source_mode'),'change':display_delta or (f'{delta:+.1f}bp' if SERIES[sid]['kind']=='yield' else f'{delta:+.2f}%')}
+        if asset and asset.get('supplemental'):
+            item.update(source_mode='observed_close',source='VIXCLS',label='VIX · 收盘补充')
         (confirms if actual==sgn else diverges).append(item)
     confirmation={'theme_id':tid,'theme_label':THEMES.get(tid,(tid,''))[0],'as_of':current['date'],'confirming':confirms,'diverging':diverges,'unavailable':unavailable,
                   'expectation_basis':expectation_note,'interpretation_note':f"{len(confirms)} 项资产方向与当前主线一致，{len(diverges)} 项出现背离；不是因果证明。",
@@ -474,10 +537,15 @@ def build(refresh=True):
         'missing_dates':[d for d in expected if not any(x['date']==d for x in month_days)],
         'unclassified_dates':[d['date'] for d in month_days if d['regime_code'] in {'unclassified','unavailable'}],
         'unknown_signal_cells':sum(v=='?' for d in month_days for v in d.get('signals',{}).values()),
-        'price_proxy_dates':[d['date'] for d in month_days if d.get('price_proxy')],
+        'price_proxy_dates':[d['date'] for d in month_days if d.get('price_proxy') or d.get('regime_basis')=='price_confirmation' or any('代理' in x['basis'] for x in d.get('signal_context',{}).values())],
         'note':'Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments.'}
     rolling['series_freshness']={sid:{'last_observation':s['points'][-1]['date'] if s['points'] else None,'source':s['source'],
         'note':'Independent provider as_of; no forward-fill or cross-instrument substitution.'} for sid,s in rolling['series'].items()}
+    for sid,series in rolling['series'].items():
+        if series['points'] and series['points'][-1].get('provider'):
+            provider=series['points'][-1]['provider']
+            series['source']+=' · 最新 '+provider
+            rolling['series_freshness'][sid]['source']=series['source']
     (OUT_DIR/'market-history.json').write_text(json.dumps(market_history,ensure_ascii=False,indent=2),encoding='utf-8')
     (OUT_DIR/'rolling-30d.json').write_text(json.dumps(rolling,ensure_ascii=False,indent=2),encoding='utf-8')
     (OUT_DIR/'theme-registry.json').write_text(json.dumps({'schema_version':'1.0.0','themes':rolling['themes'],'categories':CATEGORY_LABELS},ensure_ascii=False,indent=2),encoding='utf-8')

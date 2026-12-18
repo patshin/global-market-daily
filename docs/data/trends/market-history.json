@@ -1375,6 +1375,13 @@
         {
           "date": "2026-12-16",
           "value": 23448.5
+        },
+        {
+          "date": "2026-12-17",
+          "value": 24420.18,
+          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
+          "verified_on": "2026-12-18",
+          "provider": "AP"
         }
       ]
     },
@@ -2750,6 +2757,13 @@
         {
           "date": "2026-12-16",
           "value": 6974.08
+        },
+        {
+          "date": "2026-12-17",
+          "value": 7196.6,
+          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
+          "verified_on": "2026-12-18",
+          "provider": "AP"
         }
       ]
     },
@@ -4242,6 +4256,13 @@
         {
           "date": "2026-12-16",
           "value": 23.77
+        },
+        {
+          "date": "2026-12-17",
+          "value": 20.38,
+          "source_url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
+          "verified_on": "2026-12-18",
+          "provider": "Reuters"
         }
       ]
     },
@@ -5604,6 +5625,13 @@
         {
           "date": "2026-12-16",
           "value": 4.71
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.81,
+          "source_url": "https://www.ustreas.gov/",
+          "verified_on": "2026-12-18",
+          "provider": "US Treasury"
         }
       ]
     },
@@ -6966,6 +6994,13 @@
         {
           "date": "2026-12-16",
           "value": 4.9
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.99,
+          "source_url": "https://www.ustreas.gov/",
+          "verified_on": "2026-12-18",
+          "provider": "US Treasury"
         }
       ]
     },

@@ -62,6 +62,19 @@ def main() -> int:
             if window_start <= day <= window_end and day not in native_dates:
                 errors.append(f"formal native day {day} is inside the lens window but missing from native_daily days")
 
+    if rolling.get("days"):
+        latest=rolling["days"][-1]
+        signals=latest.get("signals",{})
+        if latest.get("source_mode")=="native_daily":
+            if len(signals)!=6 or all(v=="?" for v in signals.values()):
+                errors.append("Latest native edition lacks readable signals. Review signal_panel.current and provenance.")
+            if latest.get("date")!=rolling["as_of"]:
+                errors.append("Latest signal date does not match lens")
+        for sid in ("SP500","NASDAQCOM","VIXCLS","DGS2","DGS10","DCOILBRENTEU","DTWEXBGS","BAMLH0A0HYM2"):
+            points=rolling.get("series",{}).get(sid,{}).get("points",[])
+            dates=[p["date"] for p in points]
+            if not dates or dates!=sorted(set(dates)) or dates[-1]>rolling["as_of"]:
+                errors.append(f"{sid} missing, unordered or future observations")
     if errors:
         print("MARKET LENS FRESHNESS FAILED")
         for error in errors:
