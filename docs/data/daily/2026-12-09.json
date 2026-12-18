@@ -313,23 +313,24 @@
   "top_catalysts": [
     {
       "rank": 1,
-      "event": "大盘科技反弹，小盘落后",
+      "event": "美股收盘与市场广度｜大盘科技反弹，小盘落后",
       "status": "Confirmed",
       "event_time_et": "2026-12-08 16:00 EST",
       "event_time_sgt": "2026-12-09 05:00 SGT",
       "importance": "★★★★★",
       "direction": "大盘科技反弹，小盘落后",
-      "what_happened": "微软、苹果支撑反弹，部分AI公司仍下跌。",
+      "what_happened": "微软、苹果支撑反弹，部分AI公司仍下跌。同期市场观察，S&P 500 7257.08（日变动 +0.48%）；Nasdaq Composite 24026.10（日变动 +0.84%）；Russell 2000 2716.49（日变动 -0.32%）。",
       "what_changed": "2026-12-08 S&P 500 7257.08（+0.48%），Nasdaq Composite 24026.10（+0.84%），Dow Jones Industrial Average 50738.80（+0.63%），Russell 2000 2716.49（-0.32%）。",
       "why_it_matters": "纳指领涨但罗素继续下跌，短端收益率回升。反弹集中在大型科技股，融资敏感板块尚未跟上。",
-      "transmission": "权重股→指数→风险偏好",
+      "transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
       "affected_assets": [
         "Nasdaq Composite",
         "Russell 2000",
-        "US Treasury 10Y par yield"
+        "US Treasury 10Y par yield",
+        "S&P 500"
       ],
-      "confirmation": "小盘补涨且两年期收益率回落",
-      "invalidation": "前端利率上行且权重科技回吐涨幅",
+      "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
+      "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
       "theme_id": "us_cross_asset_2026-12-08",
       "sources": [
         "S01",
@@ -343,23 +344,26 @@
     },
     {
       "rank": 2,
-      "event": "美债曲线",
+      "event": "美国利率与融资条件｜美债曲线",
       "status": "Confirmed",
       "event_time_et": "2026-12-08 美盘，分钟未核",
       "event_time_sgt": "2026-12-09 凌晨，分钟未核",
       "importance": "★★★★★",
       "direction": "2s10s +18bp",
-      "what_happened": "美债2年期4.83%，10年期5.01%（日变动0bp），期限差18bp。",
+      "what_happened": "美债2年期4.83%，10年期5.01%（日变动0bp），期限差18bp。同期市场观察，US Treasury 3M par yield 4.37%（日变动 0bp）；US Treasury 2Y par yield 4.83%（日变动 +4bp）；US Treasury 5Y par yield 4.85%（日变动 +1bp）。",
       "what_changed": "美债2年期4.83%，10年期5.01%（日变动0bp），期限差18bp。",
-      "why_it_matters": "短端影响再融资，长端影响估值。",
-      "transmission": "收益率→折现率→成长股",
+      "why_it_matters": "短端影响再融资，长端影响估值。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
+      "transmission": "收益率→折现率→成长股。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
       "affected_assets": [
         "Nasdaq Composite",
         "Russell 2000",
-        "US Treasury 10Y par yield"
+        "US Treasury 10Y par yield",
+        "美国短债",
+        "美国长债",
+        "成长股"
       ],
-      "confirmation": "小盘补涨且两年期收益率回落",
-      "invalidation": "前端利率上行且权重科技回吐涨幅",
+      "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
+      "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
       "theme_id": "us_cross_asset_2026-12-08",
       "sources": [
         "S01",
@@ -373,23 +377,26 @@
     },
     {
       "rank": 3,
-      "event": "原油结算",
+      "event": "原油市场与成本传导｜原油结算",
       "status": "Confirmed",
       "event_time_et": "2026-12-08 美盘，分钟未核",
       "event_time_sgt": "2026-12-09 凌晨，分钟未核",
       "importance": "★★★★★",
       "direction": "油价上行",
-      "what_happened": "Brent与WTI分别结算于每桶90.75和82.29美元。中东供应风险推动油价回升。",
+      "what_happened": "Brent与WTI分别结算于每桶90.75和82.29美元。中东供应风险推动油价回升。同期市场观察，ICE Brent futures 90.75（日变动 +1.00%）；NYMEX WTI futures 82.29（日变动 +0.90%）。",
       "what_changed": "Brent与WTI分别结算于每桶90.75和82.29美元。中东供应风险推动油价回升。",
-      "why_it_matters": "原油影响运输成本与通胀预期。",
-      "transmission": "能源成本→利润率→消费",
+      "why_it_matters": "原油影响运输成本与通胀预期。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
+      "transmission": "能源成本→利润率→消费。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
       "affected_assets": [
         "Nasdaq Composite",
         "Russell 2000",
-        "US Treasury 10Y par yield"
+        "US Treasury 10Y par yield",
+        "Brent",
+        "WTI",
+        "航空股"
       ],
-      "confirmation": "小盘补涨且两年期收益率回落",
-      "invalidation": "前端利率上行且权重科技回吐涨幅",
+      "confirmation": "小盘补涨且两年期收益率回落。下一交易日观察上述信号能否延续。将两地同月合约与运费交叉核对，排除换月和区域供需差异。",
+      "invalidation": "前端利率上行且权重科技回吐涨幅。若出现这一反向信号，应重新评估原判断。炼厂采购和航空燃料成本会受原油报价影响，企业的套期保值及调价周期决定实际影响程度。",
       "theme_id": "us_cross_asset_2026-12-08",
       "sources": [
         "S01",
@@ -496,7 +503,8 @@
       "status": "资料缺口",
       "summary": "中日欧加政策公告未逐项恢复，无法归因地区政策。",
       "paragraphs": [
-        "中日欧加政策公告未逐项恢复，无法归因地区政策。"
+        "中日欧加政策公告未逐项恢复，无法归因地区政策。",
+        "判断跨地区政策影响须分别确认公告时间、实施日期和适用范围。"
       ],
       "tables": [],
       "sources": []
@@ -507,7 +515,8 @@
       "status": "资料缺口",
       "summary": "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
       "paragraphs": [
-        "未核指数调整生效清单，个股涨跌不能证明被动调仓。"
+        "未核指数调整生效清单，个股涨跌不能证明被动调仓。",
+        "指数调整须以编制机构公告及生效日期为准，个股涨跌不能证明被动调仓。"
       ],
       "tables": [],
       "sources": []
@@ -594,7 +603,8 @@
       "status": "已核观察与分析，范围见正文",
       "summary": "微软、苹果支撑反弹，部分AI公司仍下跌。",
       "paragraphs": [
-        "微软、苹果支撑反弹，部分AI公司仍下跌。"
+        "微软、苹果支撑反弹，部分AI公司仍下跌。",
+        "大盘科技反弹，小盘落后。纳指领涨但罗素继续下跌，短端收益率回升。反弹集中在大型科技股，融资敏感板块尚未跟上。"
       ],
       "tables": [],
       "sources": [
