@@ -3656,6 +3656,13 @@
           "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
           "verified_on": "2026-12-18",
           "provider": "AP"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 24888.18,
+          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+          "verified_on": "2026-12-19",
+          "provider": "AP"
         }
       ]
     },
@@ -3743,13 +3750,20 @@
           "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
           "verified_on": "2026-12-18",
           "provider": "AP"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 7301.33,
+          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+          "verified_on": "2026-12-19",
+          "provider": "AP"
         }
       ]
     },
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED · 最新 Reuters",
+      "source": "CBOE via FRED · 最新 Yahoo Finance / Cboe close",
       "kind": "price",
       "points": [
         {
@@ -3834,6 +3848,13 @@
           "source_url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
           "verified_on": "2026-12-18",
           "provider": "Reuters"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 17.39,
+          "source_url": "https://sg.finance.yahoo.com/quote/%255EVIX/history/",
+          "verified_on": "2026-12-19",
+          "provider": "Yahoo Finance / Cboe close"
         }
       ]
     },
@@ -3921,6 +3942,13 @@
           "source_url": "https://www.ustreas.gov/",
           "verified_on": "2026-12-18",
           "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.81,
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-19",
+          "provider": "US Treasury"
         }
       ]
     },
@@ -4007,6 +4035,13 @@
           "value": 4.99,
           "source_url": "https://www.ustreas.gov/",
           "verified_on": "2026-12-18",
+          "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98,
+          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-19",
           "provider": "US Treasury"
         }
       ]
@@ -4162,7 +4197,7 @@
     "BAMLH0A0HYM2": {
       "label": "US High Yield OAS",
       "unit": "%",
-      "source": "ICE BofA via FRED",
+      "source": "ICE BofA via FRED · 最新 ICE BofA via FRED",
       "kind": "yield",
       "points": [
         {
@@ -4240,6 +4275,13 @@
         {
           "date": "2026-12-16",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3.71,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+          "verified_on": "2026-12-19",
+          "provider": "ICE BofA via FRED"
         }
       ]
     }
@@ -4284,27 +4326,27 @@
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-17",
+      "last_observation": "2026-12-18",
       "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
-      "last_observation": "2026-12-17",
+      "last_observation": "2026-12-18",
       "source": "S&P Dow Jones Indices via FRED · 最新 AP",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-17",
-      "source": "CBOE via FRED · 最新 Reuters",
+      "last_observation": "2026-12-18",
+      "source": "CBOE via FRED · 最新 Yahoo Finance / Cboe close",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-17",
+      "last_observation": "2026-12-18",
       "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-17",
+      "last_observation": "2026-12-18",
       "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -4319,8 +4361,8 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "BAMLH0A0HYM2": {
-      "last_observation": "2026-12-16",
-      "source": "ICE BofA via FRED",
+      "last_observation": "2026-12-17",
+      "source": "ICE BofA via FRED · 最新 ICE BofA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     }
   }
