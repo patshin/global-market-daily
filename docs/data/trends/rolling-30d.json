@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-18",
-  "window_start": "2026-11-19",
-  "window_end": "2026-12-18",
+  "as_of": "2026-12-19",
+  "window_start": "2026-11-20",
+  "window_end": "2026-12-19",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 2,
-    "reconstructed_daily_days": 28,
+    "native_daily_days": 3,
+    "reconstructed_daily_days": 27,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -88,100 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-19",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "AI Earnings Strong / Rates Hawkish / Energy Disinflation",
-      "dominant_theme_id": "market_structure",
-      "signals": {
-        "growth": "→",
-        "inflation": "↓",
-        "rates": "↑",
-        "earnings": "→",
-        "liquidity": "→",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "NVIDIA FY2027第三财季收入达1158亿美元且下一季指引1300亿美元，但11/18现金股价仍跌约2.9%",
-          "evidence": "NVIDIA公布财季收入1158亿美元，下一季收入展望约1300亿美元；即便在收入和前瞻指引双双上修之后，公司11月18日美股现金盘仍下跌约2.9%，表明高资本开支与投资者风险偏好仍制约定价。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "财报与指引→AI终端需求预期→数据中心融资条件→NVDA和科技股估值",
-          "confirmation": "观察下一交易日NVDA、AI云运营商及科技板块的价格广度与融资利差",
-          "invalidation": "若成本与融资压力仍压倒需求改善，股价可能继续弱于强劲季报",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "FOMC十月会议纪要发布，决策者偏向进一步加息并讨论更大幅度，金融条件成为风险资产关键约束",
-          "evidence": "美联储11月18日公布10月会议纪要：大多数委员认为通胀风险仍需警惕，若经济沿着预期路径运行可能仍需进一步加息，部分委员讨论更大幅度动作。纪要属于既往会议表态，并非已经作出的12月利率决定。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "政策倾向→美债收益率与美元→消费/信贷条件→股市估值",
-          "confirmation": "关注11/19与下次会议前利率曲线、美元和信用利差如何重新定价",
-          "invalidation": "若后续通胀和增长数据转弱，鹰派措辞的实际加息幅度可能不及市场预期",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "Anthropic IPO以每股83美元定价，11月19日拟挂牌，与AI股票普遍承压形成一级和二级市场反差",
-          "evidence": "Reuters和AP确认发行价83美元、估值约1.5万亿美元，预期今天在纳斯达克以ANT交易，尚无可核实现金盘口首笔成交。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "IPO新资金→AI算力承诺与现金消耗→行业融资成本→科技股风险偏好",
-          "confirmation": "待正式上市后确认开盘价、成交与估值，未开盘不写涨跌幅",
-          "invalidation": "上市后若显著低于发行价，可能重新加大AI盈利质量争议",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "→ 企业与住房分化",
-          "basis": "日报原文",
-          "evidence": "AP报道新屋开工与零售商财报，不能据此推断总体信贷已宽松。"
-        },
-        "inflation": {
-          "text": "↓ 原油库存使能源下跌",
-          "basis": "日报原文",
-          "evidence": "Reuters油价结算和英国通胀报道直接区分美欧价格信号。"
-        },
-        "rates": {
-          "text": "↑ 会议纪要偏鹰、当日长端略回落",
-          "basis": "日报原文",
-          "evidence": "Fed原文与美国财政部官方日度曲线转录。"
-        },
-        "earnings": {
-          "text": "→ 超预期财报与弱股价背离",
-          "basis": "日报原文",
-          "evidence": "NVIDIA财报一级公告与AP现金股价对照。"
-        },
-        "liquidity": {
-          "text": "→ 巨额新股发行吸纳资金",
-          "basis": "日报原文",
-          "evidence": "Reuters与AP报道IPO定价及预计挂牌，尚无交易成交价。"
-        },
-        "geopolitics": {
-          "text": "→ 运输风险存在、现货库存偏松",
-          "basis": "日报原文",
-          "evidence": "Reuters原油库存与霍尔木兹运输扰动。"
-        }
-      }
-    },
     {
       "date": "2026-11-20",
       "source_mode": "reconstructed_daily",
@@ -3311,15 +3217,103 @@
       },
       "regime_basis": "price_confirmation",
       "regime_evidence": "2026-12-17 标普500 +3.19% · VIX -14.26%（价格代理）"
+    },
+    {
+      "date": "2026-12-19",
+      "source_mode": "native_daily",
+      "regime_code": "risk_on",
+      "regime_label": "Risk-On / 广度改善，紧缩未解除",
+      "dominant_theme_id": "ai_earnings",
+      "signals": {
+        "growth": "↑",
+        "inflation": "↕",
+        "rates": "→",
+        "earnings": "↕",
+        "liquidity": "↑",
+        "geopolitics": "→"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "ai_earnings",
+          "theme_label": "AI / Earnings",
+          "category": "earnings_ai_semis",
+          "title": "美股三连涨｜广度修复与美光分化",
+          "evidence": "标普收于7301.33点，纳指24888.18点，道指49574.63点；标普11行业均上涨，但美光跌6.2%，费城半导体指数仅微涨。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
+          "confirmation": "周一观察等权表现、小盘相对纳指与波动率是否同步改善，而非仅由权重科技拉动。",
+          "invalidation": "若芯片弱势扩散到大盘且VIX回升，即使个别权重股上涨，也应下调广度持续性判断。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
+          "title": "日本央行加息25bp｜全球融资条件再定价",
+          "evidence": "日本央行12月18日以7比2通过将隔夜利率目标提高至1.5%的决定，12月21日生效。Reuters称日元一度升至160.75兑一美元，随后回至161.68。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
+          "confirmation": "周一生效后关注日元是否持续升值、日债收益率与美债长端是否出现同步重定价。",
+          "invalidation": "若日元继续走弱且长端收益率没有同步上行，不能把股市波动直接归因于套息交易平仓。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "美国消费信心终值上修｜通胀预期回落",
+          "evidence": "密歇根大学12月消费者信心终值为56.4，高于初值55.7及11月51.5；一年期通胀预期从3.7%降至3.5%，五年期由3.3%降至3.2%。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "信心改善→潜在消费支出及盈利支撑；通胀预期下降→通胀风险溢价可能缓和→估值。",
+          "confirmation": "等待12月23日PCE和个人支出数据，若价格放缓且实际支出稳健，消费信号获得进一步支持。",
+          "invalidation": "若实际支出走弱或核心通胀再度加速，则不能以信心调查推断增长和通胀同时改善。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "↑ 消费信心改善",
+          "basis": "日报原文",
+          "evidence": "12月18日公布12月密歇根信心终值56.4，11月51.5，初值55.7；增长调查代理。"
+        },
+        "inflation": {
+          "text": "↕ 通胀预期与能源分化",
+          "basis": "日报原文",
+          "evidence": "12月一年通胀预期3.5%，11月3.7%；12月18日布油90.01美元，较11日84.77美元上涨。"
+        },
+        "rates": {
+          "text": "→ 美债高位、日银收紧",
+          "basis": "日报原文",
+          "evidence": "12月18日2年期4.81%持平、10年期4.98%较17日降1bp，较11日升10bp；日银决议1.5%。"
+        },
+        "earnings": {
+          "text": "↕ 存储指引与需求分化",
+          "basis": "日报原文",
+          "evidence": "美光12月17日公布FY27 Q1收入636.1亿美元，Q2指引680亿美元中点对LSEG预期676.4亿美元；18日股价跌6.2%。"
+        },
+        "liquidity": {
+          "text": "↑ 风险偏好修复（代理）",
+          "basis": "日报原文",
+          "evidence": "12月18日VIX历史收盘17.39，17日20.38；标普11行业上涨，2年期4.81%持平。官网spot显示值与日终数据不同。"
+        },
+        "geopolitics": {
+          "text": "→ 航运风险仍高",
+          "basis": "日报原文",
+          "evidence": "12月18日布油90.01美元，较17日89.66美元小涨；Reuters报道中东运输风险延续，未把单一报道中的袭击数量视为独立核实事实。"
+        }
+      }
     }
   ],
   "regime_transitions": [
-    {
-      "date": "2026-11-20",
-      "from": "AI Earnings Strong / Rates Hawkish / Energy Disinflation",
-      "to": "Risk-off / AI融资与成长估值共振",
-      "dominant_theme_id": "global_duration"
-    },
     {
       "date": "2026-11-21",
       "from": "Risk-off / AI融资与成长估值共振",
@@ -3426,7 +3420,7 @@
       "best_rank": 1,
       "first_seen": "2026-11-20",
       "last_seen": "2026-12-18",
-      "latest_rank": 2,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "无风险利率上行压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
       "source_modes": [
@@ -3442,7 +3436,7 @@
       "best_rank": 1,
       "first_seen": "2026-11-22",
       "last_seen": "2026-12-18",
-      "latest_rank": 3,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "供应风险增加燃料成本。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
       "source_modes": [
@@ -3456,12 +3450,13 @@
       "category": "market_structure",
       "days_in_top3": 14,
       "best_rank": 1,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-17",
-      "latest_rank": null,
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-19",
+      "latest_rank": 3,
       "state": "Persistent",
-      "latest_transmission": "盈利预期变化影响股票风险溢价。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "latest_transmission": "信心改善→潜在消费支出及盈利支撑；通胀预期下降→通胀风险溢价可能缓和→估值。",
       "source_modes": [
+        "native_daily",
         "reconstructed_daily"
       ]
     },
@@ -3471,11 +3466,11 @@
       "category": "earnings_ai_semis",
       "days_in_top3": 8,
       "best_rank": 1,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "first_seen": "2026-11-21",
+      "last_seen": "2026-12-19",
       "latest_rank": 1,
       "state": "Escalating",
-      "latest_transmission": "算力预期改善推升芯片权重。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "latest_transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3487,12 +3482,13 @@
       "category": "central_banks_fiscal",
       "days_in_top3": 5,
       "best_rank": 1,
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-10",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-19",
+      "latest_rank": 2,
+      "state": "Persistent",
+      "latest_transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
       "source_modes": [
+        "native_daily",
         "reconstructed_daily"
       ]
     },
@@ -3545,36 +3541,35 @@
   "cross_asset_confirmation": {
     "theme_id": "ai_earnings",
     "theme_label": "AI / Earnings",
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "source_mode": "native_daily",
-        "change": "+4.1%"
+        "change": "+1.92%"
       },
       {
         "series_id": "SP500",
         "label": "S&P 500",
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "source_mode": "native_daily",
-        "change": "+3.2%"
+        "change": "+1.46%"
       },
       {
         "series_id": "VIXCLS",
-        "label": "VIX · 收盘补充",
-        "as_of": "2026-12-17",
-        "source_mode": "observed_close",
-        "change": "-14.26%",
-        "source": "VIXCLS"
+        "label": "VIX",
+        "as_of": "2026-12-18",
+        "source_mode": "native_daily",
+        "change": "-14.67%"
       }
     ],
     "diverging": [],
     "unavailable": [],
     "expectation_basis": "Explicit leading catalyst: 偏多",
     "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
-    "what_would_flip_it": "纳指回吐涨幅。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。"
+    "what_would_flip_it": "若芯片弱势扩散到大盘且VIX回升，即使个别权重股上涨，也应下调广度持续性判断。"
   },
   "series": {
     "NASDAQCOM": {
@@ -3583,10 +3578,6 @@
       "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-19",
-          "value": 23879.2
-        },
         {
           "date": "2026-11-20",
           "value": 22617.73
@@ -3675,10 +3666,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-19",
-          "value": 7175.83
-        },
-        {
           "date": "2026-11-20",
           "value": 6910.39
         },
@@ -3765,10 +3752,6 @@
       "source": "CBOE via FRED · 最新 Reuters",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-19",
-          "value": 28.44
-        },
         {
           "date": "2026-11-20",
           "value": 35.89
@@ -3861,10 +3844,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-11-19",
-          "value": 4.76
-        },
-        {
           "date": "2026-11-20",
           "value": 4.63
         },
@@ -3951,10 +3930,6 @@
       "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-19",
-          "value": 5.04
-        },
         {
           "date": "2026-11-20",
           "value": 4.92
@@ -4043,10 +4018,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-19",
-          "value": 95.17
-        },
-        {
           "date": "2026-11-20",
           "value": 92.76
         },
@@ -4127,10 +4098,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-19",
-          "value": 123.5253
-        },
-        {
           "date": "2026-11-20",
           "value": 123.5978
         },
@@ -4198,10 +4165,6 @@
       "source": "ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-19",
-          "value": 3.52
-        },
         {
           "date": "2026-11-20",
           "value": 3.76
@@ -4289,9 +4252,9 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-18",
-    "expected_days": 18,
-    "present_days": 18,
+    "through": "2026-12-19",
+    "expected_days": 19,
+    "present_days": 19,
     "missing_dates": [],
     "unclassified_dates": [
       "2026-12-03",
@@ -4314,7 +4277,8 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
