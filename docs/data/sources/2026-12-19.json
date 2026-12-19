@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-19",
+  "retrieved_at": "2026-12-19T09:04:11+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "How major US stock indexes fared Friday 12/18/2026",
+      "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "used_for": "四大指数收盘及周表现",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "Reuters",
+      "source_title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "source_url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+      "used_for": "股市广度、财报反应、到期日成交",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "used_for": "12月11、17、18日固定期限收益率",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "University of Michigan",
+      "source_title": "Sentiment improves, while uncertainty keeps consumers cautious",
+      "source_url": "https://isr.umich.edu/news-events/news-releases/sentiment-improves-while-uncertainty-keeps-consumers-cautious/",
+      "used_for": "12月消费者信心终值",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters",
+      "source_title": "US consumer sentiment improves in December",
+      "source_url": "https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+      "used_for": "消费者信心预期与通胀预期",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "Micron",
+      "source_title": "Quarterly results FY2027 Q1",
+      "source_url": "https://investors.micron.com/financials/quarterly-results/",
+      "used_for": "财报原值与指引",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S07",
+      "source_name": "Reuters",
+      "source_title": "Micron shares slide as export curbs, weak China demand cloud outlook",
+      "source_url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+      "used_for": "市场预期及需求风险",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S08",
+      "source_name": "Bank of Japan",
+      "source_title": "Change in the Guideline for Money Market Operations",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "used_for": "决议、表决与12月21日生效",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S09",
+      "source_name": "Reuters",
+      "source_title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "used_for": "跨市场、日元、日银决议",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S10",
+      "source_name": "Reuters",
+      "source_title": "Oil set for weekly gain on Middle East tanker attacks",
+      "source_url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+      "used_for": "两油结算、航运风险",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S11",
+      "source_name": "Reuters via Business Standard",
+      "source_title": "Oil falls to lowest level since August amid US economy slowdown concerns",
+      "source_url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
+      "used_for": "12月11日期货结算对比",
+      "published_at": "2026-12-11",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S12",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "VIX historical data",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "used_for": "VIX收盘日序列",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S13",
+      "source_name": "YCharts",
+      "source_title": "CBOE S&P 500 Volatility Index Level History",
+      "source_url": "https://ycharts.com/indices/%5EVIX/level",
+      "used_for": "VIX收盘交叉验证",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S14",
+      "source_name": "Yahoo Finance / Nasdaq GIDS",
+      "source_title": "PHLX Semiconductor Historical Data",
+      "source_url": "https://finance.yahoo.com/quote/%5ESOX/history/",
+      "used_for": "SOX收盘及五日变化",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S15",
+      "source_name": "YCharts",
+      "source_title": "PHLX Semiconductor Sector Level History",
+      "source_url": "https://ycharts.com/indices/%5ESOX/level",
+      "used_for": "SOX收盘交叉验证",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S16",
+      "source_name": "BEA",
+      "source_title": "Release Schedule",
+      "source_url": "https://www.bea.gov/news/schedule",
+      "used_for": "12月23日GDP与PCE发布排期",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S17",
+      "source_name": "Reuters",
+      "source_title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week",
+      "source_url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+      "used_for": "PCE预期、利率定价及假期风险",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S18",
+      "source_name": "Associated Press",
+      "source_title": "Beijing says it's working on extending trade truce with the US",
+      "source_url": "https://apnews.com/article/4dc825c0b0ee818de07c81272f585936",
+      "used_for": "中美贸易休战磋商",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S19",
+      "source_name": "Reuters",
+      "source_title": "China and US will work to extend trade truce, Chinese ministry says",
+      "source_url": "https://www.investing.com/news/world-news/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says-5091939",
+      "used_for": "贸易休战尚未正式延期",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S20",
+      "source_name": "Reuters",
+      "source_title": "BOJ raises interest rates to 31-year high",
+      "source_url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "used_for": "日本利率提高25bp及投票",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S21",
+      "source_name": "Cboe",
+      "source_title": "VIX Volatility Products",
+      "source_url": "https://www.cboe.com/tradable-products/vix/",
+      "used_for": "官网展示的spot与历史收盘口径冲突",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S22",
+      "source_name": "Wall Street Journal",
+      "source_title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "source_url": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+      "used_for": "三大指数及美光跌幅交叉验证",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-19T09:04:11+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    }
+  ]
+}

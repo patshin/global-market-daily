@@ -1,0 +1,959 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-19",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-19T09:04:11+08:00",
+  "data_cutoff_sgt": "2026-12-19 09:04 SGT",
+  "data_cutoff_et": "2026-12-18 20:04 EST",
+  "sources_path": "data/sources/2026-12-19.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-19T09:00:00+08:00",
+    "started_at_sgt": "2026-12-19T09:02:43+08:00",
+    "research_cutoff_sgt": "2026-12-19T09:04:11+08:00",
+    "mode": "morning",
+    "note": "周末正式晨报，市场数据为12月18日最新已公布收盘或日度观测。"
+  },
+  "comparison_basis": "12月18日对17日，5D为12月18日对11日同口径收盘；周六无新增现金盘收盘。指数周涨跌按点数反算，收益率及期限利差以bp计，期货为报道所列基准结算价，未作连续合约换月调整。",
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7301.33",
+      "change_1d": "+1.46%",
+      "change_5d": "+3.33%",
+      "signal": "上涨",
+      "driver": "11个行业均涨，反弹扩散",
+      "status": "现金盘收盘",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02",
+        "S22"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "24888.18",
+      "change_1d": "+1.92%",
+      "change_5d": "+5.51%",
+      "signal": "上涨",
+      "driver": "科技反弹延续，美光逆势下跌",
+      "status": "现金盘收盘",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02",
+        "S22"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "49574.63",
+      "change_1d": "+1.23%",
+      "change_5d": "+1.19%",
+      "signal": "上涨",
+      "driver": "周期及消费股参与反弹",
+      "status": "现金盘收盘",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02",
+        "S22"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2687.17",
+      "change_1d": "+0.72%",
+      "change_5d": "+1.55%",
+      "signal": "上涨",
+      "driver": "小盘跟涨但弱于大盘科技",
+      "status": "现金盘收盘",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01"
+      ]
+    },
+    {
+      "asset": "SOX",
+      "level": "10194.41",
+      "change_1d": "+0.14%",
+      "change_5d": "+11.20%",
+      "signal": "微涨",
+      "driver": "美光下跌限制芯片指数涨幅",
+      "status": "日终历史收盘，两家数据商一致",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S02",
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "17.39",
+      "change_1d": "-14.67%",
+      "change_5d": "-25.20%",
+      "signal": "下降",
+      "driver": "两家历史收盘数据一致；Cboe通用页面spot显示20.84，未将其当作收盘",
+      "status": "日终历史收盘，官网spot口径冲突披露",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S02",
+        "S12",
+        "S13",
+        "S21"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.81%",
+      "change_1d": "0bp",
+      "change_5d": "+7bp",
+      "signal": "持平",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 3Y",
+      "level": "4.82%",
+      "change_1d": "+1bp",
+      "change_5d": "+10bp",
+      "signal": "收益率上升",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.82%",
+      "change_1d": "0bp",
+      "change_5d": "+9bp",
+      "signal": "持平",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 7Y",
+      "level": "4.88%",
+      "change_1d": "-1bp",
+      "change_5d": "+8bp",
+      "signal": "收益率下降",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "4.98%",
+      "change_1d": "-1bp",
+      "change_5d": "+10bp",
+      "signal": "收益率下降",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.37%",
+      "change_1d": "-1bp",
+      "change_5d": "+11bp",
+      "signal": "收益率下降",
+      "driver": "日度变动有限，周度基准融资成本仍上行",
+      "status": "财政部固定期限估计值",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "$90.01",
+      "change_1d": "+0.39%",
+      "change_5d": "+6.18%",
+      "signal": "上涨",
+      "driver": "航运风险溢价延续",
+      "status": "期货结算，美元/桶；基准报道口径",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "$81.25",
+      "change_1d": "-0.32%",
+      "change_5d": "+5.25%",
+      "signal": "小跌",
+      "driver": "供给担忧与需求预期交织",
+      "status": "期货结算，美元/桶；基准报道口径",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S10",
+        "S11"
+      ]
+    }
+  ],
+  "thesis": "美股反弹扩散至所有标普行业，但美光回落与油价高企说明盈利质量和融资成本仍限制估值。周末重点观察日银加息生效后日元与全球久期资产的联动。",
+  "dominant_narrative": "12月18日标普500收于7301.33点，纳指收于24888.18点，分别上涨1.46%和1.92%；罗素2000上涨0.72%，反弹广度扩大但小盘相对落后。密歇根大学12月信心终值56.4，较11月51.5改善；一年通胀预期由3.7%降至3.5%。美光收入指引高于市场预期，但现金盘跌6.2%，出口许可及消费端需求仍有压力。美国2年期4.81%持平、10年期4.98%降1bp，较上周五仍高10bp。日本央行决定加息25bp至1.5%，12月21日生效；布油结算90.01美元。风险偏好修复尚不等于紧缩压力解除。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "↑ 消费信心改善",
+      "yesterday": "消费需求分化（12月18日晨报）",
+      "change_reason": "居民预期改善可支撑消费，但调查不等于实际支出。",
+      "evidence": "12月18日公布12月密歇根信心终值56.4，11月51.5，初值55.7；增长调查代理。",
+      "sources": [
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↕ 通胀预期与能源分化",
+      "yesterday": "能源成本上升（12月18日晨报）",
+      "change_reason": "家庭预期缓和与进口能源成本上行方向不一。",
+      "evidence": "12月一年通胀预期3.5%，11月3.7%；12月18日布油90.01美元，较11日84.77美元上涨。",
+      "sources": [
+        "S05",
+        "S10",
+        "S11"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "→ 美债高位、日银收紧",
+      "yesterday": "折现率压力增加；10年期4.99%",
+      "change_reason": "美债日度压力缓和，但日本政策收紧与周度上行约束估值。",
+      "evidence": "12月18日2年期4.81%持平、10年期4.98%较17日降1bp，较11日升10bp；日银决议1.5%。",
+      "sources": [
+        "S03",
+        "S08",
+        "S20"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↕ 存储指引与需求分化",
+      "yesterday": "存储盈利强劲（12月18日晨报）",
+      "change_reason": "盈利指引优于预期但终端风险可能压缩未来增长，属于行业代理而非全市场一致预期修正。",
+      "evidence": "美光12月17日公布FY27 Q1收入636.1亿美元，Q2指引680亿美元中点对LSEG预期676.4亿美元；18日股价跌6.2%。",
+      "sources": [
+        "S06",
+        "S07",
+        "S02"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↑ 风险偏好修复（代理）",
+      "yesterday": "融资成本上行，资金量未知",
+      "change_reason": "波动率下行与全行业上涨意味着风险承受意愿改善，不代表实际净流入或信用利差收窄。",
+      "evidence": "12月18日VIX历史收盘17.39，17日20.38；标普11行业上涨，2年期4.81%持平。官网spot显示值与日终数据不同。",
+      "sources": [
+        "S02",
+        "S03",
+        "S12",
+        "S13",
+        "S21"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "→ 航运风险仍高",
+      "yesterday": "航运风险升温（12月18日晨报）",
+      "change_reason": "已报道的运输风险未消除，实际出口缺口仍未得到充分验证。",
+      "evidence": "12月18日布油90.01美元，较17日89.66美元小涨；Reuters报道中东运输风险延续，未把单一报道中的袭击数量视为独立核实事实。",
+      "sources": [
+        "S10",
+        "S09"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "↑ 消费信心改善",
+      "evidence": "12月18日公布12月密歇根信心终值56.4，11月51.5，初值55.7；增长调查代理。",
+      "sources": [
+        "S04",
+        "S05"
+      ]
+    },
+    "inflation": {
+      "state": "↕ 通胀预期与能源分化",
+      "evidence": "12月一年通胀预期3.5%，11月3.7%；12月18日布油90.01美元，较11日84.77美元上涨。",
+      "sources": [
+        "S05",
+        "S10",
+        "S11"
+      ]
+    },
+    "rates": {
+      "state": "→ 美债高位、日银收紧",
+      "evidence": "12月18日2年期4.81%持平、10年期4.98%较17日降1bp，较11日升10bp；日银决议1.5%。",
+      "sources": [
+        "S03",
+        "S08",
+        "S20"
+      ]
+    },
+    "earnings": {
+      "state": "↕ 存储指引与需求分化",
+      "evidence": "美光12月17日公布FY27 Q1收入636.1亿美元，Q2指引680亿美元中点对LSEG预期676.4亿美元；18日股价跌6.2%。",
+      "sources": [
+        "S06",
+        "S07",
+        "S02"
+      ]
+    },
+    "liquidity": {
+      "state": "↑ 风险偏好修复（代理）",
+      "evidence": "12月18日VIX历史收盘17.39，17日20.38；标普11行业上涨，2年期4.81%持平。官网spot显示值与日终数据不同。",
+      "sources": [
+        "S02",
+        "S03",
+        "S12",
+        "S13",
+        "S21"
+      ]
+    },
+    "geopolitics": {
+      "state": "→ 航运风险仍高",
+      "evidence": "12月18日布油90.01美元，较17日89.66美元小涨；Reuters报道中东运输风险延续，未把单一报道中的袭击数量视为独立核实事实。",
+      "sources": [
+        "S10",
+        "S09"
+      ]
+    },
+    "overall": {
+      "state": "Risk-On / 广度改善，紧缩未解除",
+      "evidence": "12月18日四大股指齐涨，标普11行业上涨，VIX历史收盘下降；周度美债收益率和原油仍上涨，故仅定性当日风险偏好。",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S10",
+        "S12",
+        "S13"
+      ]
+    }
+  },
+  "what_changed": [
+    {
+      "yesterday": "12月17日标普上涨3.2%，纳指上涨4.1%",
+      "today": "12月18日标普上涨1.46%、纳指上涨1.92%，标普11行业均涨，美光跌6.2%。",
+      "why": "反弹延续但从芯片龙头扩散至其他行业，个股盈利风险仍可独立定价。",
+      "sources": [
+        "S01",
+        "S02",
+        "S22"
+      ]
+    },
+    {
+      "yesterday": "12月17日10年期美债4.99%，布油89.66美元",
+      "today": "12月18日10年期4.98%，布油90.01美元；日银公布1.5%政策利率。",
+      "why": "美国日度折现率略回落，日本紧缩与能源成本限制全球估值扩张。",
+      "sources": [
+        "S03",
+        "S08",
+        "S10",
+        "S20"
+      ]
+    },
+    {
+      "yesterday": "11月密歇根消费者信心51.5，12月初值55.7",
+      "today": "12月终值56.4，一年通胀预期3.5%。",
+      "why": "消费预期改善与通胀预期降温为需求端提供缓冲，仍须观察实际消费。",
+      "sources": [
+        "S04",
+        "S05"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "美股三连涨｜广度修复与美光分化",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-18 16:00 EST",
+      "event_time_sgt": "2026-12-19 05:00 SGT",
+      "importance": "★★★★★",
+      "direction": "偏多",
+      "what_happened": "标普收于7301.33点，纳指24888.18点，道指49574.63点；标普11行业均上涨，但美光跌6.2%，费城半导体指数仅微涨。",
+      "what_changed": "较17日的科技主导急涨，18日上涨覆盖标普所有行业，但小盘涨幅仍落后纳指，单一芯片公司的盈利指引并未转化为股价上涨。",
+      "why_it_matters": "上涨范围改善降低指数对少数权重股的依赖，但盈利风险仍可造成行业内部估值分化，不能把连续反弹直接视作趋势反转。",
+      "transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
+      "affected_assets": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Russell 2000",
+        "SOX"
+      ],
+      "confirmation": "周一观察等权表现、小盘相对纳指与波动率是否同步改善，而非仅由权重科技拉动。",
+      "invalidation": "若芯片弱势扩散到大盘且VIX回升，即使个别权重股上涨，也应下调广度持续性判断。",
+      "theme_id": "equity_risk_appetite",
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S22"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "日本央行加息25bp｜全球融资条件再定价",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-18（东京决议日，ET具体分钟未核实）",
+      "event_time_sgt": "2026-12-18（决议日，具体分钟未核实）",
+      "importance": "★★★★",
+      "direction": "混合",
+      "what_happened": "日本央行12月18日以7比2通过将隔夜利率目标提高至1.5%的决定，12月21日生效。Reuters称日元一度升至160.75兑一美元，随后回至161.68。",
+      "what_changed": "此前政策利率1.25%，本次提高25bp；日元未维持最初升势，表明利差和后续政策路径仍可能比单次决定重要。",
+      "why_it_matters": "日本资金成本变化可能影响跨境债券配置与套息策略，高估值资产对融资条件变化尤为敏感，实际仓位尚未获得证据。",
+      "transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
+      "affected_assets": [
+        "USDJPY",
+        "JGB",
+        "US 10Y",
+        "Nasdaq Composite"
+      ],
+      "confirmation": "周一生效后关注日元是否持续升值、日债收益率与美债长端是否出现同步重定价。",
+      "invalidation": "若日元继续走弱且长端收益率没有同步上行，不能把股市波动直接归因于套息交易平仓。",
+      "theme_id": "global_duration",
+      "sources": [
+        "S08",
+        "S09",
+        "S20"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "美国消费信心终值上修｜通胀预期回落",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-18 10:00 EST（调查公布日）",
+      "event_time_sgt": "2026-12-18 23:00 SGT",
+      "importance": "★★★★",
+      "direction": "偏多",
+      "what_happened": "密歇根大学12月消费者信心终值为56.4，高于初值55.7及11月51.5；一年期通胀预期从3.7%降至3.5%，五年期由3.3%降至3.2%。",
+      "what_changed": "终值超Reuters调查预期55.7，较11月提高4.9点，但调查仍显示消费者对价格与经济路径的担忧未消除。",
+      "why_it_matters": "若实际消费与预期共同改善，企业收入韧性可增强；通胀预期回落也有利于缓解利率上行压力，但不能替代PCE实际值。",
+      "transmission": "信心改善→潜在消费支出及盈利支撑；通胀预期下降→通胀风险溢价可能缓和→估值。",
+      "affected_assets": [
+        "US 2Y",
+        "S&P 500",
+        "消费股",
+        "USD"
+      ],
+      "confirmation": "等待12月23日PCE和个人支出数据，若价格放缓且实际支出稳健，消费信号获得进一步支持。",
+      "invalidation": "若实际支出走弱或核心通胀再度加速，则不能以信心调查推断增长和通胀同时改善。",
+      "theme_id": "growth_macro",
+      "sources": [
+        "S04",
+        "S05",
+        "S16"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "事实与观察",
+      "summary": "反弹延续但行业与个股存在分化，周末主要关注日银政策和消费预期。",
+      "paragraphs": [
+        "美股四大指数齐涨、日银加息与消费信心改善构成今日三项催化剂。高油价和周度利率上行仍是估值约束。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S08",
+        "S10"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "事实与观察",
+      "summary": "美光公布创纪录季度收入，下一季度指引略高于一致预期，但股价在周五下跌6.2%。",
+      "paragraphs": [
+        "市场关注出口限制及中国消费电子需求，而不是只看已实现利润。耐克周五跌6.7%，Reuters称收入低于预期，未独立核实完整财报口径。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S06",
+        "S07"
+      ],
+      "reported": [
+        {
+          "id": "MU-FY27Q1",
+          "ticker": "MU",
+          "company": "Micron Technology",
+          "period": "FY2027 Q1",
+          "status": "Reported",
+          "release_date": "2026-12-17",
+          "release_time_et": "2026-12-17 盘后（公告分钟未核实）",
+          "release_time_sgt": "2026-12-18 清晨（公告分钟未核实）",
+          "market_session": "盘后；次日现金盘反应",
+          "key_takeaway": "已实现收入和下一季指引较强，出口许可、数据中心监管与消费电子需求风险使估值承压。",
+          "metrics": [
+            {
+              "metric": "Revenue",
+              "actual": "$63.61bn",
+              "consensus": "未独立核实本季一致预期",
+              "previous_or_yoy": "上季$54.23bn",
+              "surprise": "公司称超过此前指引上限",
+              "notes": "截至12月3日的季度，公司披露"
+            },
+            {
+              "metric": "GAAP diluted EPS",
+              "actual": "$41.19",
+              "consensus": "未核实",
+              "previous_or_yoy": "未核实",
+              "surprise": "公司称超过此前指引上限",
+              "notes": "GAAP口径"
+            }
+          ],
+          "guidance": [
+            {
+              "metric": "FY27 Q2 Revenue",
+              "current": "$68.0bn ± $1.5bn",
+              "previous_or_consensus": "LSEG $67.64bn",
+              "change": "中点高于一致预期$0.36bn",
+              "interpretation": "收入仍增长，但终端需求及管制风险可能改变后续节奏"
+            }
+          ],
+          "market_reaction": {
+            "session": "12月18日现金盘",
+            "move": "-6.2%（Reuters）",
+            "as_of": "2026-12-18"
+          },
+          "one_offs": [],
+          "read_through": [
+            {
+              "asset": "SOX",
+              "implication": "存储股盈利表现与行业估值分化，不能外推所有半导体厂商"
+            }
+          ],
+          "sources": [
+            "S02",
+            "S06",
+            "S07"
+          ]
+        }
+      ],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "事实与观察",
+      "summary": "12月密歇根消费者信心终值56.4，较11月51.5回升，且高于预期55.7。",
+      "paragraphs": [
+        "一年期通胀预期降至3.5%，五年期降至3.2%。调查改善并不意味着实际消费已回升；下周以个人消费支出和收入数据检验。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S05",
+        "S16"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "事实与观察",
+      "summary": "日本央行12月18日决定将隔夜利率目标升至1.5%，12月21日生效。",
+      "paragraphs": [
+        "表决7比2，央行表示将视经济和价格变化继续调整。美债两年期持平、十年期微降，日美利率不能简单视为同步政策变化。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S08",
+        "S20"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "事实与观察",
+      "summary": "中东海运风险溢价持续，布油周五结算90.01美元，周度上涨约6.18%。",
+      "paragraphs": [
+        "Reuters称航运风险加剧，尚未从独立来源核实具体出口损失。不能把油价变化直接换算为物理供应缺口；观察后续运输及保险价格。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S10",
+        "S11"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "事实与观察",
+      "summary": "中美双方就延长贸易休战继续沟通；日本已公布加息决定，欧美及加拿大未确认新增重大政策文本。",
+      "paragraphs": [
+        "12月17日中国商务部表态经AP和Reuters报道，现有安排拟于1月到期，尚不等于正式延期。美光提到出口许可和中国需求风险，须区别企业表态与新增监管文件。欧洲及加拿大只保留观察，不宣称无政策变化。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07",
+        "S08",
+        "S18",
+        "S19"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "事实与观察",
+      "summary": "标普11个行业同步上涨；暂未获得可独立核实的新增指数调样公告。",
+      "paragraphs": [
+        "大盘、纳指与小盘涨幅分别为1.46%、1.92%、0.72%，市值加权指数的涨幅并不等同于等权组合或成分股数量。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "事实与观察",
+      "summary": "季度期权到期日成交量升至269.9亿股，资金流入方向仍未获得独立统计。",
+      "paragraphs": [
+        "到期相关对冲和换仓可放大成交，成交量包含买卖双方，不能将总成交量解释为主动净流入。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "事实与观察",
+      "summary": "四大股指本周均上涨，纳指领先；尚未取得同日基金份额变动与净申赎。",
+      "paragraphs": [
+        "ETF价格涨幅可以反映对应标的重估，但基金净流量需使用申赎份额与净值计算，不能把指数上涨等同于ETF净流入。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "事实与观察",
+      "summary": "12月18日为季度期权到期日，Reuters报道现金市场成交量显著增加。",
+      "paragraphs": [
+        "VIX历史日终17.39由两个数据商支持，Cboe通用网页spot显示20.84，未核实其采样时刻，不混用。未获得Gamma或具体仓位统计。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S12",
+        "S13",
+        "S21"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "事实与观察",
+      "summary": "财政部12月18日固定期限2年期4.81%，10年期4.98%，30年期5.37%。",
+      "paragraphs": [
+        "2s10s由18bp收窄至17bp，10s30s仍为39bp；较11日2年期升7bp、10年期升10bp、30年期升11bp。未核实新增拍卖完整结果，不推断投标结构。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "事实与观察",
+      "summary": "布油结算90.01美元，WTI结算81.25美元，周度均上涨。",
+      "paragraphs": [
+        "较11日布油84.77美元、WTI77.20美元，基准结算涨幅约6.18%与5.25%。油价高位可能传至运输成本与通胀，但换月和现货差异尚未校准。"
+      ],
+      "tables": [],
+      "sources": [
+        "S10",
+        "S11"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "事实与观察",
+      "summary": "美国五年期固定期限4.82%持平，较上周五4.73%高9bp。",
+      "paragraphs": [
+        "若信用利差不变，五年期基准成本较一周前上移，但实际发债利率需加上发行利差；未核实新融资项目到账或信用利差变化。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "事实与观察",
+      "summary": "12月18日新增市场信息包括美国消费信心终值和三大股指收盘。",
+      "paragraphs": [
+        "周六北京时点无新的美股现金交易。日银决议在12月18日日本公布、21日才生效；不将较早公布的决议重复描述为周末新事件。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S04",
+        "S08"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "事实与观察",
+      "summary": "权益上涨、波动率回落与美国长端日度微降共同显示风险偏好改善。",
+      "paragraphs": [
+        "油价周度上行、日银紧缩与美债仍处高位限制估值，周一先比较日元与美债长端，再观察小盘相对纳指，区分风险修复与融资冲击。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S08",
+        "S09",
+        "S10",
+        "S12",
+        "S13"
+      ]
+    }
+  },
+  "next_catalyst": {
+    "event": "美国11月个人收入与支出（PCE）及三季度GDP终值",
+    "date": "2026-12-23",
+    "et": "2026-12-23 08:30 EST",
+    "sgt": "2026-12-23 21:30 SGT",
+    "consensus": "核心PCE同比3.3%（Reuters报道预期）",
+    "previous": "前值未可靠核实",
+    "actual": "待公布",
+    "importance": "★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "实际通胀与消费将检验美联储2027年紧缩预期和股市反弹能否兼容。该事件超出严格72小时窗口，列为下一重要美国宏观催化剂。",
+    "first_market": "US 2Y",
+    "bull_interpretation": "核心PCE低于预期且实际消费有韧性，或降低紧缩预期。",
+    "bear_interpretation": "核心PCE高于预期或消费急弱，可能分别触发利率或盈利压力。",
+    "watch_first": [
+      "先看美国2年期收益率是否随核心PCE意外方向变化。",
+      "对照纳指与罗素2000表现，辨别折现率效应与增长担忧。",
+      "核对实际个人消费支出，避免只看名义支出增长。"
+    ],
+    "sources": [
+      "S16",
+      "S17"
+    ]
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "日本央行新利率操作指引生效（已公布，非新决议）",
+      "date": "2026-12-21",
+      "et": "2026-12-20/21 EST（生效时刻未披露）",
+      "sgt": "2026-12-21（东京生效日，时刻未披露）",
+      "consensus": "不适用，决议已公布",
+      "previous": "隔夜目标1.25%",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "政策生效后检验日元融资成本与跨境资产配置的变化。",
+      "first_market": "USDJPY",
+      "bull_interpretation": "若日元有序反应、全球长债稳定，则融资冲击有限。",
+      "bear_interpretation": "若日元急升并伴随风险资产回撤，关注融资交易减仓风险。",
+      "watch_first": [
+        "观察USDJPY是否延续周五最初升值方向，或继续回吐升幅。",
+        "对照日债和美国10年期收益率，确认是否有跨市场久期重定价。"
+      ],
+      "sources": [
+        "S08",
+        "S09",
+        "S20"
+      ]
+    }
+  ],
+  "top_risks": [
+    {
+      "risk": "AI盈利预期与终端需求错配",
+      "why_not_fully_priced": "美光指引超预期却下跌，行业后续需求风险尚未完全反映在其他芯片股表现中。",
+      "trigger": "存储芯片及AI产业链同步转弱",
+      "transmission": "终端需求预期下调→盈利增速下修→芯片估值及科技权重承压",
+      "first_asset": "SOX",
+      "theme_id": "ai_earnings",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "sources": [
+        "S02",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "risk": "日银加息与全球久期重定价",
+      "why_not_fully_priced": "周五日元回吐初始升幅，实际融资交易规模尚未核实，周一才生效。",
+      "trigger": "日元显著走强且长债收益率上行",
+      "transmission": "跨境融资条件变化→套息收益下降→久期资产风险溢价重估",
+      "first_asset": "USDJPY",
+      "theme_id": "global_duration",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "sources": [
+        "S03",
+        "S08",
+        "S09",
+        "S20"
+      ]
+    },
+    {
+      "risk": "能源供应风险与通胀重新定价",
+      "why_not_fully_priced": "油价已反弹但实际供应受阻规模仍未核实，需求与供给预期可能快速反转。",
+      "trigger": "布油进一步上升且运输成本同步走高",
+      "transmission": "运输成本→企业利润与通胀→政策利率预期→风险资产估值",
+      "first_asset": "Brent",
+      "theme_id": "energy_inflation",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "sources": [
+        "S10",
+        "S11"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "周一日银生效后市场有序，油价与美债维持高位",
+      "expected_market_reaction": "权益震荡，消费与周期相对表现取决于成本压力，科技估值仍分化。",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "SOX",
+        "USDJPY"
+      ],
+      "what_confirms_it": "日元与美债长端波动有限，标普行业上涨广度未明显收窄。",
+      "what_invalidates_it": "日元急升、油价或美债收益率显著上行并引发普跌。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "油价回落且日银生效未造成明显融资冲击",
+      "expected_market_reaction": "风险偏好改善延续，小盘和非科技板块可能追赶。",
+      "assets_most_sensitive": [
+        "Russell 2000",
+        "S&P 500",
+        "VIX"
+      ],
+      "what_confirms_it": "小盘相对纳指改善且VIX不反弹。",
+      "what_invalidates_it": "油价重拾升势或小盘重新落后，风险偏好修复失去广度。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "周末能源风险升级，或日元与长债同时重定价",
+      "expected_market_reaction": "高久期资产及成本敏感行业承压，波动率回升。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Brent",
+        "US 10Y",
+        "VIX"
+      ],
+      "what_confirms_it": "油价与收益率上升、股指回落且VIX同步上行。",
+      "what_invalidates_it": "油价回落、利率稳定且权益上涨范围继续扩大。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22"
+  ]
+}
