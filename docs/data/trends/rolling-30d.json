@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-19",
-  "window_start": "2026-11-20",
-  "window_end": "2026-12-19",
+  "as_of": "2026-12-20",
+  "window_start": "2026-11-21",
+  "window_end": "2026-12-20",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 3,
-    "reconstructed_daily_days": 27,
+    "native_daily_days": 4,
+    "reconstructed_daily_days": 26,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -88,100 +88,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-20",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "risk_off",
-      "regime_label": "Risk-off / AI融资与成长估值共振",
-      "dominant_theme_id": "global_duration",
-      "signals": {
-        "growth": "↓",
-        "inflation": "→",
-        "rates": "→",
-        "earnings": "↓",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "Anthropic 11月19日上市首日收97.17美元，标普500同期跌约2.02%，体现单股融资热与大盘风险偏好的分离",
-          "evidence": "11月19日美股标普500收7,175.83点、跌2.02%，纳指23,879.20点、跌2.25%，道指49,097.06点、跌2.19%；全市场超过90%的标普成分股下跌。Anthropic按83美元IPO定价后首日收97.17美元、上涨约17%，但公司个股需求不能代表全部AI股票盈利兑现。美国财政部10年期par yield为5.04%，股债市场开始定价增长与融资条件双向压缩。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "美联储10月FOMC纪要对通胀与AI相关信用风险保持警惕，11月19日美债10Y par yield 5.04%",
-          "evidence": "FOMC于11月18日发布的十月会议纪要强调价格和金融稳定风险；11月19日公布的初请失业救济约20.3万人，不能凭单一数据推断就业突然恶化。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "geopolitics_energy",
-          "theme_label": "Geopolitics / Energy",
-          "category": "geopolitics_energy",
-          "title": "11月19日中东油运扰动与全球供应过剩预期并存，January Brent结算91.98美元",
-          "evidence": "11月19日ICE January Brent结算91.98美元，环比仅加0.03%；航运地缘消息未被独立证明为可持续的原油减产。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "↓ 股市与需求预期走弱",
-          "basis": "日报原文",
-          "evidence": "11月19日美股标普500收7,175.83点、跌2.02%，纳指23,879.20点、跌2.25%，道指49,097.06点、跌2.19%；全市场超过90%的标普成分股下跌。Anthropic按83美元IPO定价后首日收97.17美元、上涨约17%，但公司个股需求不能代表全部AI股票盈利兑现。美国财政部10年期par yield为5.04%，股债市场开始定价增长与融资条件双向压缩。"
-        },
-        "inflation": {
-          "text": "→ 通胀与能源分化",
-          "basis": "日报原文",
-          "evidence": "11月19日ICE January Brent结算91.98美元，环比仅加0.03%；航运地缘消息未被独立证明为可持续的原油减产。"
-        },
-        "rates": {
-          "text": "→ 名义利率与避险重定价",
-          "basis": "日报原文",
-          "evidence": "FOMC于11月18日发布的十月会议纪要强调价格和金融稳定风险；11月19日公布的初请失业救济约20.3万人，不能凭单一数据推断就业突然恶化。"
-        },
-        "earnings": {
-          "text": "↓ 算力收入与估值分化",
-          "basis": "日报原文",
-          "evidence": "高资本开支AI公司即使新增订单充足，若债务利差扩大、资产抵押融资受阻且机房产能未兑现，现金流折现仍可能压低股票估值。"
-        },
-        "liquidity": {
-          "text": "↓ 风险资产去杠杆",
-          "basis": "日报原文",
-          "evidence": "11月19日美股标普500收7,175.83点、跌2.02%，纳指23,879.20点、跌2.25%，道指49,097.06点、跌2.19%；全市场超过90%的标普成分股下跌。Anthropic按83美元IPO定价后首日收97.17美元、上涨约17%，但公司个股需求不能代表全部AI股票盈利兑现。美国财政部10年期par yield为5.04%，股债市场开始定价增长与融资条件双向压缩。"
-        },
-        "geopolitics": {
-          "text": "↑ 供应风险未明",
-          "basis": "日报原文",
-          "evidence": "11月19日ICE January Brent结算91.98美元，环比仅加0.03%；航运地缘消息未被独立证明为可持续的原油减产。"
-        }
-      }
-    },
     {
       "date": "2026-11-21",
       "source_mode": "reconstructed_daily",
@@ -3311,15 +3217,103 @@
           "evidence": "12月18日布油90.01美元，较17日89.66美元小涨；Reuters报道中东运输风险延续，未把单一报道中的袭击数量视为独立核实事实。"
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "source_mode": "native_daily",
+      "regime_code": "neutral",
+      "regime_label": "Neutral / 周末待验证风险修复",
+      "dominant_theme_id": "market_structure",
+      "signals": {
+        "growth": "→",
+        "inflation": "↕",
+        "rates": "→",
+        "earnings": "→",
+        "liquidity": "→",
+        "geopolitics": "↑"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "俄南部炼厂火灾报道｜成品油供应风险",
+          "evidence": "12月19日乌克兰军方称打击俄南部Ilsky炼厂；俄地方政府确认当地一处企业火灾但未指名，Reuters称无法独立核实双方报告。实际装置停运程度、库存及供应中断期限尚无可靠确认。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "炼化供应风险→成品油相对价格及运输成本→通胀预期→长端收益率和成本敏感股",
+          "confirmation": "周一同时查看成品油相对原油价差、可验证的加工量变化及油价，避免仅由新闻标题判断供应冲击。",
+          "invalidation": "若运营方确认产能正常、成品油价差没有扩张且运费稳定，则下调供应风险推升通胀的判断。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "日银与纳指100调样｜周一双重生效",
+          "evidence": "日本央行12月18日公布新隔夜利率目标1.5%，12月21日起执行。Nasdaq在12月11日公告年度调样，12月21日美股盘前生效，新增Anthropic、GM、Hilton、Kimberly-Clark及Medline五家公司。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "日银政策→日元及全球久期；指数调整→被动持仓调整→相关股票成交和相对表现",
+          "confirmation": "先看亚洲时段日元和日债，随后观察美国盘前相关股票成交与指数相对表现，核对是否仅为换仓。",
+          "invalidation": "若日元及长债保持稳定且个股异常成交在调样后消退，则不应据此判断发生系统性融资冲击。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "market_structure",
+          "theme_label": "Market Structure",
+          "category": "market_structure",
+          "title": "假期前PCE与GDP｜折现率检验窗口",
+          "evidence": "BEA最新12月19日更新的日程列明，12月23日美国将同时公布11月个人收入与支出以及三季度GDP第三次估计。Reuters报道核心PCE同比预期为3.3%，明显高于2%的政策目标；结果尚未公布。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "PCE与GDP意外→美联储政策路径→美国2Y及长端收益率→科技和周期估值",
+          "confirmation": "数据公布后先比较2Y与10Y变化，再结合核心价格和实际消费，观察小盘与纳指是否出现方向分化。",
+          "invalidation": "若价格和支出数据不支持初始方向且收益率迅速回撤，则不把假期低流动性下的第一笔交易当作持续趋势。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "→ 消费信心改善待验证",
+          "basis": "日报原文",
+          "evidence": "12月18日密歇根12月终值56.4，11月51.5；当前经济状况52.9，11月49.4，属于调查代理。"
+        },
+        "inflation": {
+          "text": "↕ 能源风险与预期分化",
+          "basis": "日报原文",
+          "evidence": "12月18日布油90.01美元；12月一年期预期3.5%对11月3.7%，12月19日炼厂火灾报道未证实实际产量损失。"
+        },
+        "rates": {
+          "text": "→ 高位等待日银生效",
+          "basis": "日报原文",
+          "evidence": "12月18日美国2Y 4.81%、10Y 4.98%，10Y比11日高10bp；12月21日日银新目标1.5%生效。"
+        },
+        "earnings": {
+          "text": "→ 芯片分化待财报验证",
+          "basis": "日报原文",
+          "evidence": "12月18日美光下跌6.2%，SOX微涨0.14%；周末尚无可独立确认的新盈利数据。"
+        },
+        "liquidity": {
+          "text": "→ 既有风险偏好修复",
+          "basis": "日报原文",
+          "evidence": "12月17日HY OAS 3.71%对16日3.89%，12月18日VIX 17.39对17日20.38；无周末现金盘净流量。"
+        },
+        "geopolitics": {
+          "text": "↑ 成品油供应风险增加",
+          "basis": "日报原文",
+          "evidence": "12月19日乌方声明与俄地方火灾消息见Reuters及Ukrinform，实际炼厂停产、出口损失和持续期未独立证实。"
+        }
+      }
     }
   ],
   "regime_transitions": [
-    {
-      "date": "2026-11-21",
-      "from": "Risk-off / AI融资与成长估值共振",
-      "to": "Event Risk / AI去杠杆与美债避险",
-      "dominant_theme_id": "fed_policy_path"
-    },
     {
       "date": "2026-11-23",
       "from": "Weekend Event Risk / 市场休市后等待流动性重定价",
@@ -3409,6 +3403,12 @@
       "from": "股债分化，需求担忧加深",
       "to": "科技领涨，成本压力回升",
       "dominant_theme_id": "market_structure"
+    },
+    {
+      "date": "2026-12-20",
+      "from": "Risk-On / 广度改善，紧缩未解除",
+      "to": "Neutral / 周末待验证风险修复",
+      "dominant_theme_id": "market_structure"
     }
   ],
   "persistent_themes": [
@@ -3416,9 +3416,9 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 24,
+      "days_in_top3": 23,
       "best_rank": 1,
-      "first_seen": "2026-11-20",
+      "first_seen": "2026-11-24",
       "last_seen": "2026-12-18",
       "latest_rank": null,
       "state": "Persistent",
@@ -3448,13 +3448,13 @@
       "theme_id": "market_structure",
       "theme_label": "Market Structure",
       "category": "market_structure",
-      "days_in_top3": 14,
+      "days_in_top3": 15,
       "best_rank": 1,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-19",
-      "latest_rank": 3,
+      "last_seen": "2026-12-20",
+      "latest_rank": 1,
       "state": "Persistent",
-      "latest_transmission": "信心改善→潜在消费支出及盈利支撑；通胀预期下降→通胀风险溢价可能缓和→估值。",
+      "latest_transmission": "炼化供应风险→成品油相对价格及运输成本→通胀预期→长端收益率和成本敏感股",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3468,7 +3468,7 @@
       "best_rank": 1,
       "first_seen": "2026-11-21",
       "last_seen": "2026-12-19",
-      "latest_rank": 1,
+      "latest_rank": null,
       "state": "Escalating",
       "latest_transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
       "source_modes": [
@@ -3480,11 +3480,11 @@
       "theme_id": "fed_policy_path",
       "theme_label": "Fed Policy Path",
       "category": "central_banks_fiscal",
-      "days_in_top3": 5,
+      "days_in_top3": 4,
       "best_rank": 1,
-      "first_seen": "2026-11-20",
+      "first_seen": "2026-11-21",
       "last_seen": "2026-12-19",
-      "latest_rank": 2,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
       "source_modes": [
@@ -3496,12 +3496,12 @@
       "theme_id": "geopolitics_energy",
       "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
-      "days_in_top3": 4,
+      "days_in_top3": 3,
       "best_rank": 1,
-      "first_seen": "2026-11-20",
+      "first_seen": "2026-12-13",
       "last_seen": "2026-12-16",
       "latest_rank": null,
-      "state": "Escalating",
+      "state": "Persistent",
       "latest_transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
       "source_modes": [
         "reconstructed_daily"
@@ -3539,9 +3539,9 @@
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "ai_earnings",
-    "theme_label": "AI / Earnings",
-    "as_of": "2026-12-19",
+    "theme_id": "market_structure",
+    "theme_label": "Market Structure",
+    "as_of": "2026-12-20",
     "confirming": [
       {
         "series_id": "NASDAQCOM",
@@ -3567,9 +3567,9 @@
     ],
     "diverging": [],
     "unavailable": [],
-    "expectation_basis": "Explicit leading catalyst: 偏多",
+    "expectation_basis": "Explicit leading catalyst: 混合",
     "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
-    "what_would_flip_it": "若芯片弱势扩散到大盘且VIX回升，即使个别权重股上涨，也应下调广度持续性判断。"
+    "what_would_flip_it": "若运营方确认产能正常、成品油价差没有扩张且运费稳定，则下调供应风险推升通胀的判断。"
   },
   "series": {
     "NASDAQCOM": {
@@ -3578,10 +3578,6 @@
       "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-20",
-          "value": 22617.73
-        },
         {
           "date": "2026-11-23",
           "value": 24089.56
@@ -3673,10 +3669,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-20",
-          "value": 6910.39
-        },
-        {
           "date": "2026-11-23",
           "value": 7237.17
         },
@@ -3766,10 +3758,6 @@
       "source": "CBOE via FRED · 最新 Yahoo Finance / Cboe close",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-11-20",
-          "value": 35.89
-        },
         {
           "date": "2026-11-23",
           "value": 26.62
@@ -3865,10 +3853,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-11-20",
-          "value": 4.63
-        },
-        {
           "date": "2026-11-23",
           "value": 4.63
         },
@@ -3958,10 +3942,6 @@
       "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-20",
-          "value": 4.92
-        },
         {
           "date": "2026-11-23",
           "value": 4.92
@@ -4053,10 +4033,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-20",
-          "value": 92.76
-        },
-        {
           "date": "2026-11-23",
           "value": 91.2
         },
@@ -4133,10 +4109,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-11-20",
-          "value": 123.5978
-        },
-        {
           "date": "2026-11-23",
           "value": 124.0404
         },
@@ -4200,10 +4172,6 @@
       "source": "ICE BofA via FRED · 最新 ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-11-20",
-          "value": 3.76
-        },
         {
           "date": "2026-11-23",
           "value": 3.63
@@ -4294,9 +4262,9 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-19",
-    "expected_days": 19,
-    "present_days": 19,
+    "through": "2026-12-20",
+    "expected_days": 20,
+    "present_days": 20,
     "missing_dates": [],
     "unclassified_dates": [
       "2026-12-03",
