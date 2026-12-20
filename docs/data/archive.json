@@ -1,7 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-19T09:04:11+08:00",
+  "updated_at": "2026-12-20T09:04:07+08:00",
   "entries": [
+    {
+      "date": "2026-12-20",
+      "thesis": "周末未有新的美国现金盘，周一首先检验日银新利率与纳指100调样能否平稳落地；俄方炼厂火灾报道增加成品油供应的不确定性，而周三PCE才是检验反弹能否承受高利率的关键宏观数据。",
+      "dominant_narrative": "12月18日纳指收24888.18、标普收7301.33，本周分别上涨5.51%及3.33%；但美国10年期收益率4.98%，比11日高10bp。12月19日乌方称打击俄南部炼厂，俄地方政府确认一处企业火灾，实际产量损失仍无独立核实。12月21日日本新利率指引和纳指100年度调整都将生效，后者新增Anthropic等五家公司。12月22日消费信心及23日PCE、GDP将检验需求、通胀与折现率是否相容。周日不将周五涨幅或波动率跌幅写作新变化。",
+      "sources_path": "data/sources/2026-12-20.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-20T09:04:07+08:00",
+      "overall_regime": "Neutral / 周末待验证风险修复",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-20.md",
+      "daily_json_path": "data/daily/2026-12-20.json"
+    },
     {
       "date": "2026-12-19",
       "thesis": "美股反弹扩散至所有标普行业，但美光回落与油价高企说明盈利质量和融资成本仍限制估值。周末重点观察日银加息生效后日元与全球久期资产的联动。",

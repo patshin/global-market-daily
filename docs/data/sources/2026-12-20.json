@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-20",
+  "retrieved_at": "2026-12-20T09:04:07+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "Associated Press",
+      "source_title": "US stock indexes December 18 close",
+      "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
+      "used_for": "指数收盘与周点数",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "Reuters",
+      "source_title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "source_url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/",
+      "used_for": "行业广度、成交量与美光股价反应",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "US Treasury",
+      "source_title": "Daily Treasury Par Yield Curve Rates",
+      "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
+      "used_for": "12月11、17、18日固定期限收益率",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "Federal Reserve",
+      "source_title": "H.15 Selected Interest Rates",
+      "source_url": "https://www.federalreserve.gov/releases/h15/",
+      "used_for": "12月11和17日收益率复核",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "Nasdaq",
+      "source_title": "PHLX Semiconductor historical index values",
+      "source_url": "https://indexes.nasdaq.com/Index/History/SOX",
+      "used_for": "SOX历史收盘",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "VIX daily history",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/?frequency=1d",
+      "used_for": "VIX历史日终",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S07",
+      "source_name": "FRED / Cboe",
+      "source_title": "CBOE Volatility Index",
+      "source_url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "used_for": "12月11及17日VIX复核；最新FRED滞后",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S08",
+      "source_name": "Reuters via Business Times",
+      "source_title": "Oil set for weekly gain on Middle East tanker attacks",
+      "source_url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
+      "used_for": "期货结算、周度涨幅区间、供应不确定性",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S09",
+      "source_name": "University of Michigan",
+      "source_title": "Final Results for December 2026",
+      "source_url": "https://www.sca.isr.umich.edu/",
+      "used_for": "消费信心终值及分项",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S10",
+      "source_name": "Reuters",
+      "source_title": "US consumer sentiment improves in December, but inflation concerns remain",
+      "source_url": "https://www.reuters.com/business/us-consumer-sentiment-improves-december-2026-12-18/",
+      "used_for": "通胀预期及消费信心",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S11",
+      "source_name": "Bank of Japan",
+      "source_title": "Change in the Guideline for Money Market Operations",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "used_for": "政策利率与生效日",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S12",
+      "source_name": "Nasdaq",
+      "source_title": "Annual reconstitution of Nasdaq-100 Index",
+      "source_url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+      "used_for": "五进五出与生效日",
+      "published_at": "2026-12-11",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S13",
+      "source_name": "Investopedia",
+      "source_title": "Anthropic Stock: Key Dates To Watch",
+      "source_url": "https://www.investopedia.com/anthropic-stock-key-dates-to-watch-starting-with-monday-s-nasdaq-100-entry-ant-12386100",
+      "used_for": "指数纳入观察",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S14",
+      "source_name": "Reuters",
+      "source_title": "Ukraine says it hit oil refinery in southern Russia",
+      "source_url": "https://www.reuters.com/world/three-injured-fire-breaks-out-enterprise-drone-attacks-southern-russia-2026-12-19/",
+      "used_for": "俄乌双方表态及独立核验限制",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S15",
+      "source_name": "Ukrinform",
+      "source_title": "General Staff confirms strike on Ilsk Oil Refinery",
+      "source_url": "https://www.ukrinform.net/amp/rubric-ato/4197067-general-staff-confirms-strike-on-ilsk-oil-refinery-in-krasnodar-region.html",
+      "used_for": "乌方声明日期；不代表独立损失核验",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S16",
+      "source_name": "BEA",
+      "source_title": "Release schedule",
+      "source_url": "https://www.bea.gov/news/schedule",
+      "used_for": "GDP及PCE排期",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S17",
+      "source_name": "Reuters",
+      "source_title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week",
+      "source_url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/",
+      "used_for": "核心PCE预期及假期交易",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S18",
+      "source_name": "Kiplinger via Yahoo Finance",
+      "source_title": "What to Look Out for in Economic Data This Week",
+      "source_url": "https://finance.yahoo.com/economy/articles/look-economic-data-week-june-182922160.html",
+      "used_for": "12月22日信心与假期排期",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S19",
+      "source_name": "ICE Data Indices via FRED",
+      "source_title": "US high yield option-adjusted spread",
+      "source_url": "https://fredaccount.stlouisfed.org/public/dashboard/30917",
+      "used_for": "高收益债OAS观测",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S20",
+      "source_name": "AP",
+      "source_title": "Inflation and how consumers feel about the economy remain the big focus this week",
+      "source_url": "https://apnews.com/article/496590756f9fb0e0e5685204a1f4de36",
+      "used_for": "假期宏观排期及GDP预期",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S21",
+      "source_name": "YCharts",
+      "source_title": "PHLX Semiconductor Sector Level History",
+      "source_url": "https://ycharts.com/indices/%5ESOX/level",
+      "used_for": "SOX历史数据交叉核验",
+      "published_at": "2026-12-18",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S22",
+      "source_name": "Reuters",
+      "source_title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+      "source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "used_for": "日银决议与日元反应",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S23",
+      "source_name": "Associated Press",
+      "source_title": "Beijing says it's working on extending trade truce with the US",
+      "source_url": "https://apnews.com/article/4dc825c0b0ee818de07c81272f585936",
+      "used_for": "贸易磋商此前状态；尚非延期",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-20T09:04:07+08:00",
+      "tier": "Press",
+      "confidence": "High"
+    }
+  ]
+}
