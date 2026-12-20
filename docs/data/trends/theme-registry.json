@@ -56,6 +56,30 @@
     "china_semiconductor_policy": {
       "label": "China Semiconductor Policy",
       "category": "china_trade_policy"
+    },
+    "growth_macro": {
+      "label": "Growth / Macro",
+      "category": "growth_macro"
+    },
+    "inflation_rates": {
+      "label": "Inflation / Rates",
+      "category": "inflation_rates"
+    },
+    "central_banks_fiscal": {
+      "label": "Central Banks / Fiscal",
+      "category": "central_banks_fiscal"
+    },
+    "earnings_ai_semis": {
+      "label": "Earnings / AI / Semiconductors",
+      "category": "earnings_ai_semis"
+    },
+    "china_trade_policy": {
+      "label": "China / Trade / Industrial Policy",
+      "category": "china_trade_policy"
+    },
+    "liquidity_credit": {
+      "label": "Liquidity / Credit / Financing",
+      "category": "liquidity_credit"
     }
   },
   "categories": {

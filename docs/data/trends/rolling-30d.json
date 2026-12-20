@@ -85,6 +85,30 @@
     "china_semiconductor_policy": {
       "label": "China Semiconductor Policy",
       "category": "china_trade_policy"
+    },
+    "growth_macro": {
+      "label": "Growth / Macro",
+      "category": "growth_macro"
+    },
+    "inflation_rates": {
+      "label": "Inflation / Rates",
+      "category": "inflation_rates"
+    },
+    "central_banks_fiscal": {
+      "label": "Central Banks / Fiscal",
+      "category": "central_banks_fiscal"
+    },
+    "earnings_ai_semis": {
+      "label": "Earnings / AI / Semiconductors",
+      "category": "earnings_ai_semis"
+    },
+    "china_trade_policy": {
+      "label": "China / Trade / Industrial Policy",
+      "category": "china_trade_policy"
+    },
+    "liquidity_credit": {
+      "label": "Liquidity / Credit / Financing",
+      "category": "liquidity_credit"
     }
   },
   "days": [
@@ -1158,9 +1182,9 @@
         },
         {
           "rank": 2,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
           "title": "2026-12-02 宏观增长与政策利率的可核约束",
           "evidence": "BLS 12月1日公布10月JOLTS：职位空缺约770万、招聘约540万、离职约520万，变化不大。欧元区11月HICP初值同比3.7%（10月4.0%），剔除能源和食品等指标2.4%（前2.6%）。 财政部2026-12-01固定期限收益率：2Y 4.84%（+10bp），10Y 5.06%（+13bp），30Y 5.41%；2s10s +22bp，曲线同口径比较。",
           "market_bias": "mixed",
@@ -3129,7 +3153,7 @@
       "source_mode": "native_daily",
       "regime_code": "risk_on",
       "regime_label": "Risk-On / 广度改善，紧缩未解除",
-      "dominant_theme_id": "ai_earnings",
+      "dominant_theme_id": "equity_risk_appetite",
       "signals": {
         "growth": "↑",
         "inflation": "↕",
@@ -3141,9 +3165,9 @@
       "catalysts": [
         {
           "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
+          "theme_id": "equity_risk_appetite",
+          "theme_label": "Equity Risk Appetite",
+          "category": "growth_macro",
           "title": "美股三连涨｜广度修复与美光分化",
           "evidence": "标普收于7301.33点，纳指24888.18点，道指49574.63点；标普11行业均上涨，但美光跌6.2%，费城半导体指数仅微涨。",
           "market_bias": "mixed",
@@ -3156,9 +3180,9 @@
         },
         {
           "rank": 2,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
+          "theme_id": "global_duration",
+          "theme_label": "Global Duration / Term Premium",
+          "category": "inflation_rates",
           "title": "日本央行加息25bp｜全球融资条件再定价",
           "evidence": "日本央行12月18日以7比2通过将隔夜利率目标提高至1.5%的决定，12月21日生效。Reuters称日元一度升至160.75兑一美元，随后回至161.68。",
           "market_bias": "mixed",
@@ -3171,9 +3195,9 @@
         },
         {
           "rank": 3,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
+          "theme_id": "growth_macro",
+          "theme_label": "Growth / Macro",
+          "category": "growth_macro",
           "title": "美国消费信心终值上修｜通胀预期回落",
           "evidence": "密歇根大学12月消费者信心终值为56.4，高于初值55.7及11月51.5；一年期通胀预期从3.7%降至3.5%，五年期由3.3%降至3.2%。",
           "market_bias": "mixed",
@@ -3223,7 +3247,7 @@
       "source_mode": "native_daily",
       "regime_code": "neutral",
       "regime_label": "Neutral / 周末待验证风险修复",
-      "dominant_theme_id": "market_structure",
+      "dominant_theme_id": "geopolitics_energy",
       "signals": {
         "growth": "→",
         "inflation": "↕",
@@ -3235,9 +3259,9 @@
       "catalysts": [
         {
           "rank": 1,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
           "title": "俄南部炼厂火灾报道｜成品油供应风险",
           "evidence": "12月19日乌克兰军方称打击俄南部Ilsky炼厂；俄地方政府确认当地一处企业火灾但未指名，Reuters称无法独立核实双方报告。实际装置停运程度、库存及供应中断期限尚无可靠确认。",
           "market_bias": "mixed",
@@ -3265,9 +3289,9 @@
         },
         {
           "rank": 3,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
+          "theme_id": "inflation_rates",
+          "theme_label": "Inflation / Rates",
+          "category": "inflation_rates",
           "title": "假期前PCE与GDP｜折现率检验窗口",
           "evidence": "BEA最新12月19日更新的日程列明，12月23日美国将同时公布11月个人收入与支出以及三季度GDP第三次估计。Reuters报道核心PCE同比预期为3.3%，明显高于2%的政策目标；结果尚未公布。",
           "market_bias": "mixed",
@@ -3408,7 +3432,7 @@
       "date": "2026-12-20",
       "from": "Risk-On / 广度改善，紧缩未解除",
       "to": "Neutral / 周末待验证风险修复",
-      "dominant_theme_id": "market_structure"
+      "dominant_theme_id": "geopolitics_energy"
     }
   ],
   "persistent_themes": [
@@ -3419,10 +3443,10 @@
       "days_in_top3": 23,
       "best_rank": 1,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "latest_rank": null,
       "state": "Persistent",
-      "latest_transmission": "无风险利率上行压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
+      "latest_transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3448,13 +3472,13 @@
       "theme_id": "market_structure",
       "theme_label": "Market Structure",
       "category": "market_structure",
-      "days_in_top3": 15,
+      "days_in_top3": 14,
       "best_rank": 1,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-20",
-      "latest_rank": 1,
+      "latest_rank": 2,
       "state": "Persistent",
-      "latest_transmission": "炼化供应风险→成品油相对价格及运输成本→通胀预期→长端收益率和成本敏感股",
+      "latest_transmission": "日银政策→日元及全球久期；指数调整→被动持仓调整→相关股票成交和相对表现",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3464,13 +3488,13 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 8,
+      "days_in_top3": 7,
       "best_rank": 1,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-18",
       "latest_rank": null,
       "state": "Escalating",
-      "latest_transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
+      "latest_transmission": "算力预期改善推升芯片权重。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3483,10 +3507,10 @@
       "days_in_top3": 4,
       "best_rank": 1,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-10",
       "latest_rank": null,
-      "state": "Persistent",
-      "latest_transmission": "日银加息→日元融资成本与利差变化→套息收益及全球债券配置调整→风险资产折现率。",
+      "state": "Resolved",
+      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3496,14 +3520,15 @@
       "theme_id": "geopolitics_energy",
       "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
-      "days_in_top3": 3,
+      "days_in_top3": 4,
       "best_rank": 1,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-16",
-      "latest_rank": null,
+      "last_seen": "2026-12-20",
+      "latest_rank": 1,
       "state": "Persistent",
-      "latest_transmission": "供给风险改变燃料成本与运输利润。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "latest_transmission": "炼化供应风险→成品油相对价格及运输成本→通胀预期→长端收益率和成本敏感股",
       "source_modes": [
+        "native_daily",
         "reconstructed_daily"
       ]
     },
@@ -3536,39 +3561,93 @@
       "source_modes": [
         "reconstructed_daily"
       ]
+    },
+    {
+      "theme_id": "equity_risk_appetite",
+      "theme_label": "Equity Risk Appetite",
+      "category": "growth_macro",
+      "days_in_top3": 1,
+      "best_rank": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "latest_rank": null,
+      "state": "New",
+      "latest_transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
+      "source_modes": [
+        "native_daily"
+      ]
+    },
+    {
+      "theme_id": "growth_macro",
+      "theme_label": "Growth / Macro",
+      "category": "growth_macro",
+      "days_in_top3": 1,
+      "best_rank": 3,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "latest_rank": null,
+      "state": "New",
+      "latest_transmission": "信心改善→潜在消费支出及盈利支撑；通胀预期下降→通胀风险溢价可能缓和→估值。",
+      "source_modes": [
+        "native_daily"
+      ]
+    },
+    {
+      "theme_id": "inflation_rates",
+      "theme_label": "Inflation / Rates",
+      "category": "inflation_rates",
+      "days_in_top3": 1,
+      "best_rank": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "latest_rank": 3,
+      "state": "New",
+      "latest_transmission": "PCE与GDP意外→美联储政策路径→美国2Y及长端收益率→科技和周期估值",
+      "source_modes": [
+        "native_daily"
+      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "market_structure",
-    "theme_label": "Market Structure",
+    "theme_id": "geopolitics_energy",
+    "theme_label": "Geopolitics / Energy",
     "as_of": "2026-12-20",
-    "confirming": [
+    "confirming": [],
+    "diverging": [],
+    "unavailable": [
       {
-        "series_id": "NASDAQCOM",
-        "label": "Nasdaq Composite",
-        "as_of": "2026-12-18",
-        "source_mode": "native_daily",
-        "change": "+1.92%"
-      },
-      {
-        "series_id": "SP500",
-        "label": "S&P 500",
-        "as_of": "2026-12-18",
-        "source_mode": "native_daily",
-        "change": "+1.46%"
+        "series_id": "DCOILBRENTEU",
+        "label": "Brent",
+        "as_of": null,
+        "reason": "观测日期无法核实"
       },
       {
         "series_id": "VIXCLS",
         "label": "VIX",
         "as_of": "2026-12-18",
-        "source_mode": "native_daily",
-        "change": "-14.67%"
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "DGS10",
+        "label": "US 10Y Treasury Yield",
+        "as_of": "2026-12-18",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "NASDAQCOM",
+        "label": "Nasdaq Composite",
+        "as_of": "2026-12-18",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "DTWEXBGS",
+        "label": "Broad Trade-Weighted USD",
+        "as_of": null,
+        "reason": "观测日期无法核实"
       }
     ],
-    "diverging": [],
-    "unavailable": [],
     "expectation_basis": "Explicit leading catalyst: 混合",
-    "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
+    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 5 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
     "what_would_flip_it": "若运营方确认产能正常、成品油价差没有扩张且运费稳定，则下调供应风险推升通胀的判断。"
   },
   "series": {
