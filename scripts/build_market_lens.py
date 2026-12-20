@@ -97,6 +97,11 @@ CATEGORY_LABELS = {
     'market_structure':'Market Structure / Index / Options',
 }
 
+# Published category IDs are valid broad themes when the editor uses them.
+# Preserve the category's meaning rather than guessing a more specific theme.
+for category_id, category_label in CATEGORY_LABELS.items():
+    THEMES.setdefault(category_id, (category_label, category_id))
+
 def read_csv(path: Path, series_id: str):
     out = []
     with path.open(encoding='utf-8-sig', newline='') as f:
@@ -140,6 +145,39 @@ def theme_from_text(text: str):
     if '美债' in t or '利率与融资条件' in t: return 'global_duration'
     if any(k in t for k in ['credit','spread','融资','liquidity']): return 'credit_conditions'
     return 'market_structure'
+
+def catalyst_theme(catalyst, report_mode):
+    explicit = catalyst.get('theme_id')
+    if report_mode == 'native_daily' and isinstance(explicit, str) and explicit in THEMES:
+        return explicit
+    # Keep legacy reconstruction classification stable; unknown IDs fall back to
+    # the existing text classifier rather than inventing a registry entry.
+    return theme_from_text(catalyst.get('event','')+' '+catalyst.get('what_happened',''))
+
+def iso_observation_date(value):
+    match = re.search(r'(?<!\d)\d{4}-\d{2}-\d{2}(?!\d)', str(value or ''))
+    if not match:
+        return None
+    try:
+        return date.fromisoformat(match.group(0))
+    except ValueError:
+        return None
+
+def observation_timing_issue(lead, observed_as_of):
+    status = str(lead.get('status','')).lower()
+    if any(token in status for token in ('upcoming','待公布','待发布','尚未发生','即将')):
+        return '催化剂尚未发生'
+    # Compare the documented ET event date with the observation date. Do not
+    # reinterpret SGT date-only strings as US dates. Same-date co-movement is
+    # not an intraday reaction or proof of causation.
+    event_day = iso_observation_date(lead.get('event_time_et'))
+    if event_day is not None:
+        observed_day = iso_observation_date(observed_as_of)
+        if observed_day is None:
+            return '观测日期无法核实'
+        if observed_day < event_day:
+            return '观测早于事件'
+    return None
 
 def importance_to_level(x):
     s=str(x or '')
@@ -296,7 +334,7 @@ def build(refresh=True):
             code=regime_code_from_label(regime_label)
             catalysts=[]
             for i,c in enumerate(r.get('top_catalysts') or []):
-                tid=theme_from_text(c.get('event','')+' '+c.get('what_happened',''))
+                tid=catalyst_theme(c, report_mode)
                 catalysts.append({
                     'rank':c.get('rank',i+1),'theme_id':tid,'theme_label':THEMES[tid][0],'category':THEMES[tid][1],
                     'title':c.get('event',''),'evidence':c.get('what_happened',''),'market_bias':market_bias_from_direction(c.get('direction')),
@@ -525,6 +563,7 @@ def build(refresh=True):
     tape={item.get('asset'):item for item in current_report.get('market_tape',[]) if isinstance(item,dict)}
     aliases={'NASDAQCOM':'Nasdaq Composite','SP500':'S&P 500','VIXCLS':'VIX','DGS2':'UST 2Y','DGS10':'UST 10Y','DCOILBRENTEU':'Europe Brent Spot','DTWEXBGS':'Broad Trade-Weighted USD','BAMLH0A0HYM2':'US High Yield OAS'}
     confirms=[]; diverges=[]; unavailable=[]
+    timing_excluded=0
     for sid,sgn in expected.items():
         # Editorial snapshots must never borrow later same-day US closing data.
         delta=None if current_report else v(sid,current['date'],'change')
@@ -548,15 +587,26 @@ def build(refresh=True):
         if delta is None and sid=='VIXCLS' and session and v(sid,session,'change') is not None:
             delta=v(sid,session,'change')
             asset={'as_of':session,'supplemental':True}
+        observed_as_of=asset.get('as_of') if asset else (current['date'] if not current_report else None)
+        timing_issue=observation_timing_issue(lead, observed_as_of) if current_report else None
+        if timing_issue:
+            timing_excluded+=1
+            unavailable.append({'series_id':sid,'label':SERIES[sid]['label'],'as_of':observed_as_of,'reason':timing_issue})
+            continue
         if delta is None:
             unavailable.append({'series_id':sid,'label':SERIES[sid]['label']}); continue
         actual=1 if delta>0 else -1 if delta<0 else 0
-        item={'series_id':sid,'label':SERIES[sid]['label'],'as_of':asset.get('as_of') if asset else current['date'],'source_mode':current.get('source_mode'),'change':display_delta or (f'{delta:+.1f}bp' if SERIES[sid]['kind']=='yield' else f'{delta:+.2f}%')}
+        item={'series_id':sid,'label':SERIES[sid]['label'],'as_of':observed_as_of,'source_mode':current.get('source_mode'),'change':display_delta or (f'{delta:+.1f}bp' if SERIES[sid]['kind']=='yield' else f'{delta:+.2f}%')}
         if asset and asset.get('supplemental'):
             item.update(source_mode='observed_close',source='VIXCLS',label='VIX · 收盘补充')
         (confirms if actual==sgn else diverges).append(item)
+    interpretation_note=f"{len(confirms)} 项资产方向与当前主线一致，{len(diverges)} 项出现背离；不是因果证明。"
+    if timing_excluded:
+        interpretation_note+=f" {timing_excluded} 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。"
+        if not confirms and not diverges:
+            interpretation_note="事件尚无符合时间条件的可核实市场反应。"+interpretation_note
     confirmation={'theme_id':tid,'theme_label':THEMES.get(tid,(tid,''))[0],'as_of':current['date'],'confirming':confirms,'diverging':diverges,'unavailable':unavailable,
-                  'expectation_basis':expectation_note,'interpretation_note':f"{len(confirms)} 项资产方向与当前主线一致，{len(diverges)} 项出现背离；不是因果证明。",
+                  'expectation_basis':expectation_note,'interpretation_note':interpretation_note,
                   'what_would_flip_it':current['catalysts'][0].get('invalidation','A material reversal in the key confirming assets.') if current['catalysts'] else ''}
 
     rolling={

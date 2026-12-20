@@ -84,6 +84,34 @@ with tempfile.TemporaryDirectory() as tmp:
     with contextlib.redirect_stdout(io.StringIO()):builder.build(refresh=False)
     confirmation=json.loads((builder.OUT_DIR/'rolling-30d.json').read_text())['cross_asset_confirmation']
     assert not confirmation['confirming'] and not confirmation['diverging']
+    # Explicit native themes outrank keyword heuristics; a weekend event cannot
+    # be confirmed by the preceding cash session.
+    lead_day=dates[-1]
+    previous_day=dates[-2]
+    latest_report=report(lead_day)
+    latest_report['top_catalysts']=[
+        {'rank':1,'event':'Refinery incident','what_happened':'Fixture only','theme_id':'geopolitics_energy',
+         'status':'Market Reporting','event_time_et':lead_day,'direction':'混合'},
+        {'rank':2,'event':'Index reconstitution','theme_id':'market_structure'},
+        {'rank':3,'event':'PCE and GDP','theme_id':'inflation_rates'}]
+    latest_report['market_tape']=[
+        {'asset':'Nasdaq Composite','as_of':previous_day,'change_1d':'+1.92%','sources':['S01']},
+        {'asset':'VIX','as_of':previous_day,'change_1d':'-14.67%','sources':['S01']},
+        {'asset':'UST 10Y','as_of':previous_day,'change_1d':'-1bp','sources':['S01']}]
+    (builder.DAILY_DIR/f'{lead_day}.json').write_text(json.dumps(latest_report))
+    with contextlib.redirect_stdout(io.StringIO()):builder.build(refresh=False)
+    updated=json.loads((builder.OUT_DIR/'rolling-30d.json').read_text())
+    assert [c['theme_id'] for c in updated['days'][-1]['catalysts']]==['geopolitics_energy','market_structure','inflation_rates']
+    assert updated['days'][-1]['dominant_theme_id']=='geopolitics_energy'
+    confirmation=updated['cross_asset_confirmation']
+    assert not confirmation['confirming'] and not confirmation['diverging'],confirmation
+    assert any(x.get('reason')=='观测早于事件' for x in confirmation['unavailable']),confirmation
+    assert '仅作观察基线' in confirmation['interpretation_note']
+    assert builder.observation_timing_issue({'status':'Confirmed Upcoming','event_time_et':lead_day},lead_day)=='催化剂尚未发生'
+    assert builder.observation_timing_issue({'status':'Released/Occurred','event_time_et':previous_day},lead_day) is None
+    assert builder.observation_timing_issue({'event_time_et':lead_day},None)=='观测日期无法核实'
+    assert builder.catalyst_theme({'theme_id':'not_registered','event':'FOMC decision'},'native_daily')=='fed_policy_path'
+    assert builder.catalyst_theme({'theme_id':'geopolitics_energy','event':'FOMC decision'},'reconstructed_daily')=='fed_policy_path'
 print('MARKET LENS REGRESSION PASSED — native accumulation, provisional exclusion, historical provenance, delayed releases')
 
 # Explicit proxy evidence, native exclusion, future-session rejection and cache isolation.
