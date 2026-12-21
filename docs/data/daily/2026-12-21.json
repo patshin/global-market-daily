@@ -1,0 +1,1076 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-21",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-21T08:58:07+08:00",
+  "data_cutoff_sgt": "2026-12-21 08:58 SGT",
+  "data_cutoff_et": "2026-12-20 19:58 EST",
+  "sources_path": "data/sources/2026-12-21.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-21T09:00:00+08:00",
+    "started_at_sgt": "2026-12-21T08:56:03+08:00",
+    "research_cutoff_sgt": "2026-12-21T08:58:07+08:00",
+    "mode": "morning",
+    "note": "周一亚洲开市前独立研究。未核实新一交易日盘中报价，使用有日期的周五现金盘及独立统计观测。"
+  },
+  "comparison_basis": "现金盘为12月18日相对17日及11日；期货为对应结算及报道周度涨幅。高收益债利差独立观测17日，对16日及10日。DXY历史收盘表与页头报价不一致，采用历史行；不与广义美元指数混用。",
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7301.33",
+      "change_1d": "+1.46%",
+      "change_5d": "+3.33%",
+      "signal": "上涨",
+      "driver": "广泛反弹仍需利润及利率确认",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "24888.18",
+      "change_1d": "+1.92%",
+      "change_5d": "+5.51%",
+      "signal": "上涨",
+      "driver": "科技反弹但芯片内部存在分化",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "49574.63",
+      "change_1d": "+1.23%",
+      "change_5d": "+1.19%",
+      "signal": "上涨",
+      "driver": "蓝筹同步修复",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2687.17",
+      "change_1d": "+0.72%",
+      "change_5d": "+1.55%",
+      "signal": "上涨",
+      "driver": "小盘涨幅落后于科技大盘",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "asset": "Nasdaq 100",
+      "level": "27826.76",
+      "change_1d": "+1.53%",
+      "change_5d": "+5.75%",
+      "signal": "上涨",
+      "driver": "年度调样前最后一个完整现金盘",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S10",
+        "S23"
+      ]
+    },
+    {
+      "asset": "SOX",
+      "level": "10194.41",
+      "change_1d": "+0.14%",
+      "change_5d": "+11.20%",
+      "signal": "微涨",
+      "driver": "美光需求警告制约周五行业表现",
+      "status": "12月18日美股现金盘收盘；周一新收盘未形成",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S11",
+        "S02"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "17.39",
+      "change_1d": "-14.67%",
+      "change_5d": "-25.20%",
+      "signal": "下降",
+      "driver": "隐含波动率下降，不是资金流数据",
+      "status": "Cboe历史日终，两家数据商一致",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.81%",
+      "change_1d": "0bp",
+      "change_5d": "+7bp",
+      "signal": "持平",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "asset": "US 3Y",
+      "level": "4.82%",
+      "change_1d": "+1bp",
+      "change_5d": "+10bp",
+      "signal": "收益率上升",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.82%",
+      "change_1d": "0bp",
+      "change_5d": "+9bp",
+      "signal": "持平",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S07"
+      ]
+    },
+    {
+      "asset": "US 7Y",
+      "level": "4.88%",
+      "change_1d": "-1bp",
+      "change_5d": "+8bp",
+      "signal": "收益率下降",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S08"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "4.98%",
+      "change_1d": "-1bp",
+      "change_5d": "+10bp",
+      "signal": "收益率下降",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S05"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.37%",
+      "change_1d": "-1bp",
+      "change_5d": "+11bp",
+      "signal": "收益率下降",
+      "driver": "周度融资基准上移，周五变动较小",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S09"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "$90.02",
+      "change_1d": "+0.40%",
+      "change_5d": "+6.2%",
+      "signal": "上涨",
+      "driver": "海运供应风险与供应过剩预期相互制约",
+      "status": "ICE 2月期货结算；WSJ及新华社一致",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "$81.25",
+      "change_1d": "-0.32%",
+      "change_5d": "+5.2%",
+      "signal": "小跌",
+      "driver": "周五与布油分化，周度仍上行",
+      "status": "NYMEX 1月期货结算",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "asset": "US HY OAS",
+      "level": "3.71%",
+      "change_1d": "-18bp",
+      "change_5d": "-5bp",
+      "signal": "收窄",
+      "driver": "信用风险溢价改善，发布时间滞后",
+      "status": "ICE BofA经FRED独立观测",
+      "as_of": "2026-12-17",
+      "sources": [
+        "S16"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "17bp",
+      "change_1d": "-1bp",
+      "change_5d": "+3bp",
+      "signal": "收窄",
+      "driver": "短端持平而长端小幅回落",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "US 10s30s",
+      "level": "39bp",
+      "change_1d": "0bp",
+      "change_5d": "+1bp",
+      "signal": "持平",
+      "driver": "长端绝对融资成本依然偏高",
+      "status": "财政部固定期限收益率估计；非个券成交",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S03",
+        "S05",
+        "S09"
+      ]
+    },
+    {
+      "asset": "DXY",
+      "level": "106.29",
+      "change_1d": "+0.23%",
+      "change_5d": "+0.74%",
+      "signal": "上涨",
+      "driver": "美元持续偏强；注意与贸易加权指数不同",
+      "status": "Yahoo历史日终行；页头即时106.44不作同口径比较",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S32",
+        "S30"
+      ]
+    },
+    {
+      "asset": "USDJPY",
+      "level": "161.68",
+      "change_1d": "尚无法可靠确认",
+      "change_5d": "尚无法可靠确认",
+      "signal": "日元承压",
+      "driver": "日银决议后日元曾升至160.75后回落",
+      "status": "Reuters 12月18日报道时点，非定盘价",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S30",
+        "S20"
+      ]
+    }
+  ],
+  "thesis": "本周首个定价窗口由亚洲货币政策分化主导：中国LPR仍待公布，日本新利率指引今日生效；在假期缩短交易周内，能否承受高折现率仍需美国PCE与GDP验证。黑海运输风险与节日停火承诺并存，不能提前确认供应缓解。",
+  "dominant_narrative": "12月18日标普收7301.33、纳指收24888.18，VIX降至17.39；但财政部10Y仍为4.98%，较11日高10bp。12月20日公开报道显示克里米亚大桥交通暂停，同时圣诞停火承诺获得公开回应，实际执行尚待观察。今日中国LPR调查预期一年期3.0%、五年以上3.5%不变，日银1.5%新指引今日起生效；美国盘前纳指100调样，23日PCE与GDP同日公布。24日纽交所提前收市，25日休市。假期低成交是风险假设，不是已经观测的资金流。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "→ 调查改善、实际需求待验证",
+      "yesterday": "→ 消费信心改善待验证",
+      "change_reason": "12月21日未取得新实际需求统计，LPR预期维持不代表贷款需求回升。",
+      "evidence": "密歇根12月终值56.4、11月51.5；12月18日Reuters调查26人均预计LPR不变，均为调查代理。",
+      "sources": [
+        "S17",
+        "S18",
+        "S21"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↕ 油价上行与预期回落",
+      "yesterday": "↕ 能源风险与预期分化",
+      "change_reason": "周度油价上涨可能增加成本压力，但消费者通胀预期下降，方向尚分化。",
+      "evidence": "12月18日Brent 90.02美元、周涨6.2%；密歇根一年期通胀预期12月3.5%对11月3.7%。",
+      "sources": [
+        "S14",
+        "S15",
+        "S18"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↑ 日银新利率指引生效",
+      "yesterday": "→ 高位等待日银生效",
+      "change_reason": "日本新操作指引今日生效，政策层面的融资基准上移不等于市场已重新定价。",
+      "evidence": "日银12月18日决议25bp至1.5%，21日生效；美国2Y 4.81%、10Y 4.98%，后者较11日高10bp。",
+      "sources": [
+        "S19",
+        "S20",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "→ 芯片盈利修正待验证",
+      "yesterday": "→ 芯片分化待财报验证",
+      "change_reason": "没有新的全市场盈利一致预期数据，以最近芯片相对表现作为行业代理，不能推断盈利上修。",
+      "evidence": "12月18日美光跌6.2%、SOX涨0.14%，17日SOX收10180.03；公司担忧需求与出口限制。",
+      "sources": [
+        "S02",
+        "S11"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "→ 风险溢价修复、假期待检验",
+      "yesterday": "→ 既有风险偏好修复",
+      "change_reason": "信用与波动率是金融条件代理；假期成交可能缩减，未观察到新净资金流。",
+      "evidence": "12月17日HY OAS 3.71%对16日3.89%，18日VIX 17.39对17日20.38；24日NYSE提前收市。",
+      "sources": [
+        "S16",
+        "S12",
+        "S13",
+        "S25",
+        "S31"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↕ 交通中断与停火承诺并存",
+      "yesterday": "↑ 成品油供应风险增加",
+      "change_reason": "黑海运输不确定性与节日停火承诺方向相反，实际执行及出口影响未确认。",
+      "evidence": "12月20日Reuters与AFP报道大桥交通暂停；同日Reuters和AP报道节日停火承诺获公开回应，执行尚未来临。",
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "→ 调查改善、实际需求待验证",
+      "evidence": "密歇根12月终值56.4、11月51.5；12月18日Reuters调查26人均预计LPR不变，均为调查代理。",
+      "sources": [
+        "S17",
+        "S18",
+        "S21"
+      ]
+    },
+    "inflation": {
+      "state": "↕ 油价上行与预期回落",
+      "evidence": "12月18日Brent 90.02美元、周涨6.2%；密歇根一年期通胀预期12月3.5%对11月3.7%。",
+      "sources": [
+        "S14",
+        "S15",
+        "S18"
+      ]
+    },
+    "rates": {
+      "state": "↑ 日银新利率指引生效",
+      "evidence": "日银12月18日决议25bp至1.5%，21日生效；美国2Y 4.81%、10Y 4.98%，后者较11日高10bp。",
+      "sources": [
+        "S19",
+        "S20",
+        "S03",
+        "S04",
+        "S05"
+      ]
+    },
+    "earnings": {
+      "state": "→ 芯片盈利修正待验证",
+      "evidence": "12月18日美光跌6.2%、SOX涨0.14%，17日SOX收10180.03；公司担忧需求与出口限制。",
+      "sources": [
+        "S02",
+        "S11"
+      ]
+    },
+    "liquidity": {
+      "state": "→ 风险溢价修复、假期待检验",
+      "evidence": "12月17日HY OAS 3.71%对16日3.89%，18日VIX 17.39对17日20.38；24日NYSE提前收市。",
+      "sources": [
+        "S16",
+        "S12",
+        "S13",
+        "S25",
+        "S31"
+      ]
+    },
+    "geopolitics": {
+      "state": "↕ 交通中断与停火承诺并存",
+      "evidence": "12月20日Reuters与AFP报道大桥交通暂停；同日Reuters和AP报道节日停火承诺获公开回应，执行尚未来临。",
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    "overall": {
+      "state": "Neutral / 假期前政策与供应风险待定价",
+      "evidence": "周五标普和纳指上涨而VIX下跌，但10Y周升10bp；周日交通风险与停火承诺未经新现金盘验证，亚洲政策分化正进入执行窗口。",
+      "sources": [
+        "S01",
+        "S03",
+        "S05",
+        "S12",
+        "S19",
+        "S21",
+        "S26",
+        "S28"
+      ]
+    }
+  },
+  "what_changed": [
+    {
+      "yesterday": "昨日重点是炼化供应风险。",
+      "today": "12月20日俄乌交通中断报道与节日停火承诺同时出现；俄方官员确认暂停交通，影响范围仍待核实。",
+      "why": "物流风险可能增加运输溢价，但停火能否降低风险需等实际执行，不能提前写成供应恢复。",
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    {
+      "yesterday": "昨日主要观察日银与纳指调样。",
+      "today": "今天新增亚洲政策观察：中国12月LPR即将公布，Reuters调查26人均预计维持3.0%与3.5%；日银新指引今日生效。",
+      "why": "利率分化可能通过汇率和银行净息差影响区域资产，不是已经出现的信贷刺激。",
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "yesterday": "昨日关注PCE及GDP。",
+      "today": "NYSE官方日历明确24日13:00 EST提前收市、25日休市；23日BEA两项数据落在缩短交易周内。",
+      "why": "成交深度可能变化，需用收益率持续性而非首笔股价验证数据冲击。",
+      "sources": [
+        "S24",
+        "S25",
+        "S31"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "中日政策分化｜LPR待公布与日银新指引生效",
+      "status": "Ongoing",
+      "event_time_et": "2026-12-20/21 EST（亚洲日期，具体时刻未确认）",
+      "event_time_sgt": "2026-12-21（亚洲政策日）",
+      "importance": "★★★★★",
+      "direction": "混合",
+      "what_happened": "日本央行18日以7比2通过利率新指引，21日开始执行1.5%目标。Reuters调查26名参与者均预计中国12月一年期LPR为3.0%、五年以上3.5%，本轮结果截至研究截止尚未可靠确认。",
+      "what_changed": "与昨日相比，两地政策进入执行与公布窗口；LPR的市场调查不是央行已公布结果，不能提前写作持平。",
+      "why_it_matters": "日本融资成本抬高与中国内需偏弱对应不同政策约束；汇率变化及银行净息差可影响区域风险资产。",
+      "transmission": "货币政策分化→日元与人民币融资条件→跨境配置与银行盈利→区域股票估值",
+      "affected_assets": [
+        "USDJPY",
+        "USDCNH",
+        "中国银行股",
+        "日本国债"
+      ],
+      "confirmation": "先核对LPR正式公告，再观察人民币与银行股；日元和日债联动才提供跨境融资变化的线索。",
+      "invalidation": "若LPR符合预期且汇率与债券反应温和，则不将政策日解释成新增系统性压力。",
+      "theme_id": "central_banks_fiscal",
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S30"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "黑海交通风险｜停火承诺尚待执行",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-20 EST（报道日）",
+      "event_time_sgt": "2026-12-20 SGT（报道日）",
+      "importance": "★★★★★",
+      "direction": "混合",
+      "what_happened": "12月20日乌方称克里米亚大桥交通中断，AFP引述俄方官员确认交通暂停；Reuters和AP同日报道节日停火承诺获得公开欢迎，尚未进入约定执行时段。供应与出口量影响没有可靠量化。",
+      "what_changed": "相较昨日炼厂报道，今日出现运输中断与外交信号并存；不能把陆路交通暂停等同原油出口下降。",
+      "why_it_matters": "运输风险可能提高保险与物流成本，但有效停火可能压缩风险溢价，必须区分承诺和执行。",
+      "transmission": "交通及安全风险→运输与保险成本→能源价格与通胀预期→利率及成本敏感股票",
+      "affected_assets": [
+        "Brent",
+        "WTI",
+        "US 10Y",
+        "能源股"
+      ],
+      "confirmation": "观察独立确认的运输恢复、油品相对价格与实际出口；避免以周五行情证实周日事件。",
+      "invalidation": "若交通恢复且能源风险溢价不升，应下调供应冲击判断；停火承诺本身不足以验证。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S14"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "PCE与GDP｜缩短交易周的折现率检验",
+      "status": "Confirmed Upcoming",
+      "event_time_et": "2026-12-23 08:30 EST",
+      "event_time_sgt": "2026-12-23 21:30 SGT",
+      "importance": "★★★★",
+      "direction": "混合",
+      "what_happened": "BEA日程确认23日公布11月个人收入与支出及三季度GDP第三次估计。NYSE 24日13:00 EST提前收市，25日休市；数据实际值与可靠一致预期尚未确认。",
+      "what_changed": "昨日已知的数据日程今天结合交易所假期安排重新评估；没有将即将发布的数据当作已发生。",
+      "why_it_matters": "周度10Y上升10bp与股市反弹并存，价格数据意外可改变政策预期；假期深度下降可能放大初始波动。",
+      "transmission": "核心PCE与实际支出→短端政策路径及增长预期→全球久期与股票盈利估值",
+      "affected_assets": [
+        "US 2Y",
+        "US 10Y",
+        "Nasdaq Composite",
+        "Russell 2000"
+      ],
+      "confirmation": "公布后先看核心价格、实际消费及2Y，再检查10Y和股指相对表现能否持续。",
+      "invalidation": "若收益率快速回撤且数据不支持初始交易方向，则不把假期第一轮价格变动视作持续趋势。",
+      "theme_id": "inflation_rates",
+      "sources": [
+        "S24",
+        "S25",
+        "S31",
+        "S03",
+        "S05"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "事实与观察",
+      "summary": "今日主要催化剂是中日政策分化、黑海运输风险与23日美国宏观数据，分别作用于融资、成本和折现率。",
+      "paragraphs": [
+        "先验证公布与执行状态，随后检查汇率、油品与收益率；不能用上周价格替代今日冲击的验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S19",
+        "S21",
+        "S26",
+        "S28",
+        "S24"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。最近的美光需求警告仍说明行业指数反弹不能直接视为盈利一致预期上修。",
+      "paragraphs": [
+        "12月18日美光跌6.2%，SOX仅涨0.14%；需看后续收入和利润预测是否被调整，尚未取得可靠全市场修正数据。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S11"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "事实与观察",
+      "summary": "BEA确认12月23日公布11月个人收入与支出及三季度GDP第三次估计，尚无新实际值。",
+      "paragraphs": [
+        "密歇根12月信心56.4较11月51.5改善，属于调查而非实物需求；数据公布后要区分核心价格与实际支出。"
+      ],
+      "tables": [],
+      "sources": [
+        "S17",
+        "S18",
+        "S24"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "事实与观察",
+      "summary": "日本央行1.5%新隔夜目标今日生效；12月中国LPR报价尚待可靠确认，政策分化仍是区域观察重点。",
+      "paragraphs": [
+        "日银18日决议与21日执行属于不同状态，不能提前确认套息交易平仓；用日元及债市相对价格交叉验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S30"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "事实与观察",
+      "summary": "12月20日黑海交通暂停与节日停火承诺并存，实际海运出口影响及执行情况尚未独立量化。",
+      "paragraphs": [
+        "关注交通恢复和供应实际变化，避免把局部陆路运输中断或节日承诺直接转换为全球原油供给数据。"
+      ],
+      "tables": [],
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "事实与观察",
+      "summary": "中国12月LPR调查预期两档均维持；日本新利率指引今日生效，未核实欧洲、加拿大周末新增重大政策。",
+      "paragraphs": [
+        "Reuters调查26人均预计一年期3.0%、五年以上3.5%；这是预期而非正式报价，银行息差和汇率约束值得分开判断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S19",
+        "S21",
+        "S22",
+        "S31"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "事实与观察",
+      "summary": "纳指100年度调样将在今日美股开盘前生效，指数提供商已公布新增和剔除各五家公司。",
+      "paragraphs": [
+        "新增ANT、GM、HLT、KMB、MDLN，剔除ALNY、CRWV、DXCM、MCHP、ODFL；实际被动换仓规模和成交价格尚未核实。"
+      ],
+      "tables": [],
+      "sources": [
+        "S23",
+        "S10"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "事实与观察",
+      "summary": "假期缩短交易周可能降低交易深度；未取得新的可验证主动资金净流量，不能使用股价替代资金流。",
+      "paragraphs": [
+        "周五股指上涨只反映价格；在调样执行时应分开跟踪基金申赎和股票成交，不将二者直接等同。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S23",
+        "S25",
+        "S31"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "事实与观察",
+      "summary": "纳指100规则调整可能带来跟踪基金的持仓调整，但未核实本轮ETF实际申赎规模与执行日期。",
+      "paragraphs": [
+        "净申赎与成分权重变化并非相同指标；需等待基金披露或可验证资金流统计后再判断方向。"
+      ],
+      "tables": [],
+      "sources": [
+        "S23",
+        "S31"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "事实与观察",
+      "summary": "12月18日VIX日终17.39，较17日20.38下降，仍不能据此确认周日事件已被期权市场消化。",
+      "paragraphs": [
+        "两家历史数据商日终一致；未获得可靠Gamma、做市商净敞口或周一新期权交易数据，不作推断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S12",
+        "S13",
+        "S25"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "事实与观察",
+      "summary": "12月18日美国财政部2Y为4.81%、10Y为4.98%、30Y为5.37%；利率仍明显高于一周前。",
+      "paragraphs": [
+        "固定期限收益率不是个券成交；2s10s为17bp较17日窄1bp，10Y周升10bp；未核实新增完整拍卖结果。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S04",
+        "S05",
+        "S09"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "事实与观察",
+      "summary": "Brent二月期货18日结算90.02美元、WTI一月期货81.25美元；周涨6.2%和5.2%，与现货不可混用。",
+      "paragraphs": [
+        "供应风险可能通过燃油及运输成本影响通胀与折现率；FRED布油现货仍为15日83.33美元，不用期货填充现货空缺。"
+      ],
+      "tables": [],
+      "sources": [
+        "S14",
+        "S15",
+        "S34",
+        "S28"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "事实与观察",
+      "summary": "ICE BofA高收益债OAS最新为17日3.71%，较16日3.89%收窄18bp，但基准利率一周内抬高。",
+      "paragraphs": [
+        "OAS是信用风险溢价而非全部融资成本或资金流；未核实新的重大融资承诺或实际投放，不编造资本金额。"
+      ],
+      "tables": [],
+      "sources": [
+        "S16",
+        "S03",
+        "S07"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "事实与观察",
+      "summary": "12月20日新增公开报道集中于黑海交通暂停及节日停火承诺，实际出口与执行结果均未确认。",
+      "paragraphs": [
+        "两类信号方向相反，不能把此前周五的风险偏好回升视为新事件的验证，也不将待执行安排写作实际结果。"
+      ],
+      "tables": [],
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "事实与观察",
+      "summary": "周五现金盘股指反弹且VIX回落，今日亚洲政策与周三宏观数据尚待新的市场价格验证。",
+      "paragraphs": [
+        "按人民币与日元、油品相对价格、指数调样成交、短端利率的顺序检验不同传导机制，注意假期低成交的可能性。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S12",
+        "S19",
+        "S21",
+        "S23",
+        "S24",
+        "S31"
+      ]
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "中国12月贷款市场报价利率（LPR）",
+      "date": "2026-12-21",
+      "et": "2026-12-20/21 EST（亚洲公布日）",
+      "sgt": "2026-12-21（具体时刻未独立确认）",
+      "consensus": "Reuters调查26人均预计1Y 3.0%、5Y以上3.5%",
+      "previous": "11月20日1Y 3.0%、5Y以上3.5%",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "检验国内信用定价是否调整，而非直接代表新增贷款。",
+      "first_market": "USDCNH",
+      "bull_interpretation": "若融资成本下降且信用需求改善，可能支持内需。",
+      "bear_interpretation": "若利率不变且需求偏弱，刺激预期或降温。",
+      "watch_first": [
+        "核对官方1Y及5Y以上两档利率与调查预期。",
+        "对照人民币与银行、地产股相对变化，区分需求与息差因素。"
+      ],
+      "sources": [
+        "S21",
+        "S22"
+      ]
+    },
+    {
+      "event": "Nasdaq-100年度调样生效",
+      "date": "2026-12-21",
+      "et": "2026-12-21 09:30 EST前",
+      "sgt": "2026-12-21 22:30 SGT前",
+      "consensus": "不适用，名单已公布",
+      "previous": "原有指数成分",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "跟踪资金可能按规则调整权重，但成交不代表主动流入。",
+      "first_market": "Nasdaq 100",
+      "bull_interpretation": "换仓平稳且广度稳定。",
+      "bear_interpretation": "异常波动若扩散至非调样成分则需核对系统风险。",
+      "watch_first": [
+        "观察新增和剔除股票成交与相对表现。",
+        "用非调样股票及标普表现验证是否超出机械换仓。"
+      ],
+      "sources": [
+        "S23",
+        "S10"
+      ]
+    },
+    {
+      "event": "美国11月PCE及三季度GDP第三次估计",
+      "date": "2026-12-23",
+      "et": "2026-12-23 08:30 EST",
+      "sgt": "2026-12-23 21:30 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "前值尚无法可靠确认",
+      "actual": "待公布",
+      "importance": "★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "实际支出和核心价格分别影响盈利预期与政策路径。",
+      "first_market": "US 2Y",
+      "bull_interpretation": "价格低于预期且实际支出有韧性，可降低折现率压力。",
+      "bear_interpretation": "核心价格偏高或增长偏弱可能分别压制估值与盈利。",
+      "watch_first": [
+        "先检查核心价格和2Y收益率是否同向调整。",
+        "核对实际消费与GDP，不将名义支出增长当作实际增长。",
+        "对照纳指、小盘及信用利差，验证价格反应是否持续。"
+      ],
+      "sources": [
+        "S24",
+        "S25",
+        "S31"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "中国12月贷款市场报价利率（LPR）",
+    "date": "2026-12-21",
+    "et": "2026-12-20/21 EST（亚洲公布日）",
+    "sgt": "2026-12-21（具体时刻未独立确认）",
+    "consensus": "Reuters调查26人均预计1Y 3.0%、5Y以上3.5%",
+    "previous": "11月20日1Y 3.0%、5Y以上3.5%",
+    "actual": "待公布",
+    "importance": "★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "检验国内信用定价是否调整，而非直接代表新增贷款。",
+    "first_market": "USDCNH",
+    "bull_interpretation": "若融资成本下降且信用需求改善，可能支持内需。",
+    "bear_interpretation": "若利率不变且需求偏弱，刺激预期或降温。",
+    "watch_first": [
+      "核对官方1Y及5Y以上两档利率与调查预期。",
+      "对照人民币与银行、地产股相对变化，区分需求与息差因素。"
+    ],
+    "sources": [
+      "S21",
+      "S22"
+    ]
+  },
+  "top_risks": [
+    {
+      "risk": "亚洲融资条件重新定价",
+      "why_not_fully_priced": "日银新指引生效与中国LPR正式结果尚待市场验证，周五价格不能反映今日执行。",
+      "trigger": "日元急升并伴随全球久期资产承压，或LPR偏离市场调查预期。",
+      "transmission": "利率分化→跨境融资→汇率与风险资产估值",
+      "first_asset": "USDJPY",
+      "theme_id": "global_duration",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "S19",
+        "S21",
+        "S30"
+      ]
+    },
+    {
+      "risk": "黑海运输风险与停火执行落差",
+      "why_not_fully_priced": "交通受阻程度和节日停火实际执行均无完整证据。",
+      "trigger": "运输持续中断、油品价格及保险成本同步上升。",
+      "transmission": "物流成本→能源与通胀→利率及企业利润",
+      "first_asset": "Brent",
+      "theme_id": "energy_inflation",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S14"
+      ]
+    },
+    {
+      "risk": "假期通胀意外放大价格波动",
+      "why_not_fully_priced": "23日宏观数据在缩短交易周内公布，周五反弹未消除周度利率上行。",
+      "trigger": "核心PCE超预期且短端收益率持续走高。",
+      "transmission": "价格意外→政策路径→折现率→高久期资产",
+      "first_asset": "US 2Y",
+      "theme_id": "fed_policy_path",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "sources": [
+        "S24",
+        "S25",
+        "S31",
+        "S03",
+        "S04"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "LPR符合调查、日银执行及指数换仓有序，运输风险未扩大",
+      "expected_market_reaction": "区域资产分化，指数延续震荡，长端仍受高折现率约束",
+      "assets_most_sensitive": [
+        "USDCNH",
+        "USDJPY",
+        "US 10Y"
+      ],
+      "what_confirms_it": "汇率与长债未出现持续共振，油品风险溢价稳定。",
+      "what_invalidates_it": "油品价格和长端收益率同时急升且风险资产广度恶化。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "亚洲市场平稳，运输风险缓解且消费数据有韧性",
+      "expected_market_reaction": "风险偏好有望扩散至小盘，波动率回落",
+      "assets_most_sensitive": [
+        "Russell 2000",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "what_confirms_it": "油品与收益率稳定且非调样成分股同步改善。",
+      "what_invalidates_it": "核心价格意外上升或风险偏好仅集中在少数调样成分。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "融资重新定价或能源风险增加，核心价格数据高于预期",
+      "expected_market_reaction": "收益率上行或信用利差扩大，高久期股票承压",
+      "assets_most_sensitive": [
+        "US 2Y",
+        "Brent",
+        "Nasdaq Composite"
+      ],
+      "what_confirms_it": "短端与能源或信用风险代理同步恶化，股指广度收窄。",
+      "what_invalidates_it": "收益率迅速回撤，运输恢复且信用市场保持稳定。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S35"
+  ]
+}
