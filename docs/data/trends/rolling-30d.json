@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-20",
-  "window_start": "2026-11-21",
-  "window_end": "2026-12-20",
+  "as_of": "2026-12-21",
+  "window_start": "2026-11-22",
+  "window_end": "2026-12-21",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 4,
-    "reconstructed_daily_days": 26,
+    "native_daily_days": 5,
+    "reconstructed_daily_days": 25,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -112,100 +112,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-21",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "event_risk",
-      "regime_label": "Event Risk / AI去杠杆与美债避险",
-      "dominant_theme_id": "fed_policy_path",
-      "signals": {
-        "growth": "↓",
-        "inflation": "→",
-        "rates": "→",
-        "earnings": "↓",
-        "liquidity": "↓",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "美股11月20日标普500跌3.70%、纳指跌5.28%，VIX升至35.89：全球风险资产去杠杆加速",
-          "evidence": "11月20日标普500报6,910.39、单日跌3.70%，纳指22,617.73、跌5.28%，道指48,147.33、跌1.93%；半导体指数跌幅约10.7%。VIX收35.89、单日上升7.45点；美国官方10年期par yield降至4.92%，下降12bp。股债反向变化印证避险需求，但不能自动等同于美联储已经转向降息。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "fed_policy_path",
-          "theme_label": "Fed Policy Path",
-          "category": "central_banks_fiscal",
-          "title": "美国10年期财政部par yield降至4.92%，单日-12bp；从通胀担忧转向增长与流动性避险",
-          "evidence": "11月18日公布的FOMC纪要是已知政策背景，周五避险买债引发10年收益率跌12bp并不代表Fed立即改变紧缩倾向；密歇根消费者信心终值51.5为11月20日已公布调查，不能代替官方PCE。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "11月20日布伦特原油逆势上涨0.64%，地缘供给风险与AI股票下跌形成不同资产方向",
-          "evidence": "11月20日January Brent结算92.57美元/桶、涨0.64%，WTI December结算83.98美元/桶、涨0.93%；油价供应担忧与股市大跌同时发生，油→通胀→利率的方向须结合未来数据验证。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "已有事实→跨资产风险偏好与美债收益率→资金成本与信用利差→科技指数和大宗商品价格",
-          "confirmation": "对比下一个真实现金盘的纳指、VIX、美国2Y/10Y曲线和融资条款，若多项共同变化才提升结论置信度。",
-          "invalidation": "若现金盘恢复、VIX回落且信用或融资条件同步改善，风险扩散叙事将减弱；不能仅看短暂盘前反弹。",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "↓ 股市与需求预期走弱",
-          "basis": "日报原文",
-          "evidence": "11月20日标普500报6,910.39、单日跌3.70%，纳指22,617.73、跌5.28%，道指48,147.33、跌1.93%；半导体指数跌幅约10.7%。VIX收35.89、单日上升7.45点；美国官方10年期par yield降至4.92%，下降12bp。股债反向变化印证避险需求，但不能自动等同于美联储已经转向降息。"
-        },
-        "inflation": {
-          "text": "→ 通胀与能源分化",
-          "basis": "日报原文",
-          "evidence": "11月20日January Brent结算92.57美元/桶、涨0.64%，WTI December结算83.98美元/桶、涨0.93%；油价供应担忧与股市大跌同时发生，油→通胀→利率的方向须结合未来数据验证。"
-        },
-        "rates": {
-          "text": "→ 名义利率与避险重定价",
-          "basis": "日报原文",
-          "evidence": "11月18日公布的FOMC纪要是已知政策背景，周五避险买债引发10年收益率跌12bp并不代表Fed立即改变紧缩倾向；密歇根消费者信心终值51.5为11月20日已公布调查，不能代替官方PCE。"
-        },
-        "earnings": {
-          "text": "↓ 算力收入与估值分化",
-          "basis": "日报原文",
-          "evidence": "风险资产下跌同时信用与流动性偏好收缩，AI算力企业的未落实融资和高资本开支在估值回撤阶段更脆弱；NVIDIA财报营收增长已公布，不等于所有云平台现金流获证。"
-        },
-        "liquidity": {
-          "text": "↓ 风险资产去杠杆",
-          "basis": "日报原文",
-          "evidence": "11月20日标普500报6,910.39、单日跌3.70%，纳指22,617.73、跌5.28%，道指48,147.33、跌1.93%；半导体指数跌幅约10.7%。VIX收35.89、单日上升7.45点；美国官方10年期par yield降至4.92%，下降12bp。股债反向变化印证避险需求，但不能自动等同于美联储已经转向降息。"
-        },
-        "geopolitics": {
-          "text": "↑ 供应风险未明",
-          "basis": "日报原文",
-          "evidence": "11月20日January Brent结算92.57美元/桶、涨0.64%，WTI December结算83.98美元/桶、涨0.93%；油价供应担忧与股市大跌同时发生，油→通胀→利率的方向须结合未来数据验证。"
-        }
-      }
-    },
     {
       "date": "2026-11-22",
       "source_mode": "reconstructed_daily",
@@ -3335,6 +3241,100 @@
           "evidence": "12月19日乌方声明与俄地方火灾消息见Reuters及Ukrinform，实际炼厂停产、出口损失和持续期未独立证实。"
         }
       }
+    },
+    {
+      "date": "2026-12-21",
+      "source_mode": "native_daily",
+      "regime_code": "neutral",
+      "regime_label": "Neutral / 假期前政策与供应风险待定价",
+      "dominant_theme_id": "central_banks_fiscal",
+      "signals": {
+        "growth": "→",
+        "inflation": "↕",
+        "rates": "↑",
+        "earnings": "→",
+        "liquidity": "→",
+        "geopolitics": "↕"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "central_banks_fiscal",
+          "theme_label": "Central Banks / Fiscal",
+          "category": "central_banks_fiscal",
+          "title": "中日政策分化｜LPR待公布与日银新指引生效",
+          "evidence": "日本央行18日以7比2通过利率新指引，21日开始执行1.5%目标。Reuters调查26名参与者均预计中国12月一年期LPR为3.0%、五年以上3.5%，本轮结果截至研究截止尚未可靠确认。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "货币政策分化→日元与人民币融资条件→跨境配置与银行盈利→区域股票估值",
+          "confirmation": "先核对LPR正式公告，再观察人民币与银行股；日元和日债联动才提供跨境融资变化的线索。",
+          "invalidation": "若LPR符合预期且汇率与债券反应温和，则不将政策日解释成新增系统性压力。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "黑海交通风险｜停火承诺尚待执行",
+          "evidence": "12月20日乌方称克里米亚大桥交通中断，AFP引述俄方官员确认交通暂停；Reuters和AP同日报道节日停火承诺获得公开欢迎，尚未进入约定执行时段。供应与出口量影响没有可靠量化。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "交通及安全风险→运输与保险成本→能源价格与通胀预期→利率及成本敏感股票",
+          "confirmation": "观察独立确认的运输恢复、油品相对价格与实际出口；避免以周五行情证实周日事件。",
+          "invalidation": "若交通恢复且能源风险溢价不升，应下调供应冲击判断；停火承诺本身不足以验证。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "inflation_rates",
+          "theme_label": "Inflation / Rates",
+          "category": "inflation_rates",
+          "title": "PCE与GDP｜缩短交易周的折现率检验",
+          "evidence": "BEA日程确认23日公布11月个人收入与支出及三季度GDP第三次估计。NYSE 24日13:00 EST提前收市，25日休市；数据实际值与可靠一致预期尚未确认。",
+          "market_bias": "mixed",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "核心PCE与实际支出→短端政策路径及增长预期→全球久期与股票盈利估值",
+          "confirmation": "公布后先看核心价格、实际消费及2Y，再检查10Y和股指相对表现能否持续。",
+          "invalidation": "若收益率快速回撤且数据不支持初始交易方向，则不把假期第一轮价格变动视作持续趋势。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "→ 调查改善、实际需求待验证",
+          "basis": "日报原文",
+          "evidence": "密歇根12月终值56.4、11月51.5；12月18日Reuters调查26人均预计LPR不变，均为调查代理。"
+        },
+        "inflation": {
+          "text": "↕ 油价上行与预期回落",
+          "basis": "日报原文",
+          "evidence": "12月18日Brent 90.02美元、周涨6.2%；密歇根一年期通胀预期12月3.5%对11月3.7%。"
+        },
+        "rates": {
+          "text": "↑ 日银新利率指引生效",
+          "basis": "日报原文",
+          "evidence": "日银12月18日决议25bp至1.5%，21日生效；美国2Y 4.81%、10Y 4.98%，后者较11日高10bp。"
+        },
+        "earnings": {
+          "text": "→ 芯片盈利修正待验证",
+          "basis": "日报原文",
+          "evidence": "12月18日美光跌6.2%、SOX涨0.14%，17日SOX收10180.03；公司担忧需求与出口限制。"
+        },
+        "liquidity": {
+          "text": "→ 风险溢价修复、假期待检验",
+          "basis": "日报原文",
+          "evidence": "12月17日HY OAS 3.71%对16日3.89%，18日VIX 17.39对17日20.38；24日NYSE提前收市。"
+        },
+        "geopolitics": {
+          "text": "↕ 交通中断与停火承诺并存",
+          "basis": "日报原文",
+          "evidence": "12月20日Reuters与AFP报道大桥交通暂停；同日Reuters和AP报道节日停火承诺获公开回应，执行尚未来临。"
+        }
+      }
     }
   ],
   "regime_transitions": [
@@ -3476,7 +3476,7 @@
       "best_rank": 1,
       "first_seen": "2026-11-23",
       "last_seen": "2026-12-20",
-      "latest_rank": 2,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "日银政策→日元及全球久期；指数调整→被动持仓调整→相关股票成交和相对表现",
       "source_modes": [
@@ -3488,29 +3488,13 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 7,
+      "days_in_top3": 6,
       "best_rank": 1,
-      "first_seen": "2026-11-21",
+      "first_seen": "2026-11-25",
       "last_seen": "2026-12-18",
       "latest_rank": null,
-      "state": "Escalating",
+      "state": "Persistent",
       "latest_transmission": "算力预期改善推升芯片权重。市值权重放大龙头波动，进而影响被动组合的净值。",
-      "source_modes": [
-        "native_daily",
-        "reconstructed_daily"
-      ]
-    },
-    {
-      "theme_id": "fed_policy_path",
-      "theme_label": "Fed Policy Path",
-      "category": "central_banks_fiscal",
-      "days_in_top3": 4,
-      "best_rank": 1,
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-12-10",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3520,13 +3504,29 @@
       "theme_id": "geopolitics_energy",
       "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
-      "days_in_top3": 4,
+      "days_in_top3": 5,
       "best_rank": 1,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20",
-      "latest_rank": 1,
-      "state": "Persistent",
-      "latest_transmission": "炼化供应风险→成品油相对价格及运输成本→通胀预期→长端收益率和成本敏感股",
+      "last_seen": "2026-12-21",
+      "latest_rank": 2,
+      "state": "Escalating",
+      "latest_transmission": "交通及安全风险→运输与保险成本→能源价格与通胀预期→利率及成本敏感股票",
+      "source_modes": [
+        "native_daily",
+        "reconstructed_daily"
+      ]
+    },
+    {
+      "theme_id": "fed_policy_path",
+      "theme_label": "Fed Policy Path",
+      "category": "central_banks_fiscal",
+      "days_in_top3": 3,
+      "best_rank": 1,
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-12-10",
+      "latest_rank": null,
+      "state": "Resolved",
+      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3563,6 +3563,21 @@
       ]
     },
     {
+      "theme_id": "inflation_rates",
+      "theme_label": "Inflation / Rates",
+      "category": "inflation_rates",
+      "days_in_top3": 2,
+      "best_rank": 3,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
+      "latest_rank": 3,
+      "state": "New",
+      "latest_transmission": "核心PCE与实际支出→短端政策路径及增长预期→全球久期与股票盈利估值",
+      "source_modes": [
+        "native_daily"
+      ]
+    },
+    {
       "theme_id": "equity_risk_appetite",
       "theme_label": "Equity Risk Appetite",
       "category": "growth_macro",
@@ -3573,6 +3588,21 @@
       "latest_rank": null,
       "state": "New",
       "latest_transmission": "消费及周期股加入反弹→指数收益分布改善→风险偏好扩散；美光需求警告则限制存储链估值。",
+      "source_modes": [
+        "native_daily"
+      ]
+    },
+    {
+      "theme_id": "central_banks_fiscal",
+      "theme_label": "Central Banks / Fiscal",
+      "category": "central_banks_fiscal",
+      "days_in_top3": 1,
+      "best_rank": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "latest_rank": 1,
+      "state": "New",
+      "latest_transmission": "货币政策分化→日元与人民币融资条件→跨境配置与银行盈利→区域股票估值",
       "source_modes": [
         "native_daily"
       ]
@@ -3591,48 +3621,15 @@
       "source_modes": [
         "native_daily"
       ]
-    },
-    {
-      "theme_id": "inflation_rates",
-      "theme_label": "Inflation / Rates",
-      "category": "inflation_rates",
-      "days_in_top3": 1,
-      "best_rank": 3,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "latest_rank": 3,
-      "state": "New",
-      "latest_transmission": "PCE与GDP意外→美联储政策路径→美国2Y及长端收益率→科技和周期估值",
-      "source_modes": [
-        "native_daily"
-      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "geopolitics_energy",
-    "theme_label": "Geopolitics / Energy",
-    "as_of": "2026-12-20",
+    "theme_id": "central_banks_fiscal",
+    "theme_label": "Central Banks / Fiscal",
+    "as_of": "2026-12-21",
     "confirming": [],
     "diverging": [],
     "unavailable": [
-      {
-        "series_id": "DCOILBRENTEU",
-        "label": "Brent",
-        "as_of": null,
-        "reason": "观测日期无法核实"
-      },
-      {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-18",
-        "reason": "观测早于事件"
-      },
-      {
-        "series_id": "DGS10",
-        "label": "US 10Y Treasury Yield",
-        "as_of": "2026-12-18",
-        "reason": "观测早于事件"
-      },
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
@@ -3640,15 +3637,21 @@
         "reason": "观测早于事件"
       },
       {
-        "series_id": "DTWEXBGS",
-        "label": "Broad Trade-Weighted USD",
-        "as_of": null,
-        "reason": "观测日期无法核实"
+        "series_id": "SP500",
+        "label": "S&P 500",
+        "as_of": "2026-12-18",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "VIXCLS",
+        "label": "VIX",
+        "as_of": "2026-12-18",
+        "reason": "观测早于事件"
       }
     ],
     "expectation_basis": "Explicit leading catalyst: 混合",
-    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 5 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
-    "what_would_flip_it": "若运营方确认产能正常、成品油价差没有扩张且运费稳定，则下调供应风险推升通胀的判断。"
+    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 3 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
+    "what_would_flip_it": "若LPR符合预期且汇率与债券反应温和，则不将政策日解释成新增系统性压力。"
   },
   "series": {
     "NASDAQCOM": {
@@ -4341,9 +4344,9 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-20",
-    "expected_days": 20,
-    "present_days": 20,
+    "through": "2026-12-21",
+    "expected_days": 21,
+    "present_days": 21,
     "missing_dates": [],
     "unclassified_dates": [
       "2026-12-03",
