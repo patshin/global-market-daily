@@ -1,7 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-21T08:58:07+08:00",
+  "updated_at": "2026-12-22T08:57:27+08:00",
   "entries": [
+    {
+      "date": "2026-12-22",
+      "thesis": "美股连续第四日反弹，但美国10年期固定期限收益率重返5.02%，油价也继续上行。当前约束不是单纯的风险偏好，而是科技盈利兑现能否抵消能源与融资成本；今晚消费者信心、明晚核心PCE及实际支出将提供下一轮检验。",
+      "dominant_narrative": "12月21日标普收7349.16、纳指收25017.28，SOX约跌0.7%，反弹并非芯片普涨；财政部2Y升至4.86%、10Y升至5.02%，Brent期货结算90.61美元。中国两档LPR维持3.0%与3.5%，符合调查预期。纳指100调样已生效，Anthropic首日承压；Vistra与Amazon、X-energy推进拟建960MW核电项目，但仍处可行性阶段。22日美国消费者信心与23日PCE、GDP尚未公布，不能用现有股价替代宏观数据。",
+      "sources_path": "data/sources/2026-12-22.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-22T08:57:27+08:00",
+      "overall_regime": "Neutral / 股市修复与高利率并存",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-22.md",
+      "daily_json_path": "data/daily/2026-12-22.json"
+    },
     {
       "date": "2026-12-21",
       "thesis": "本周首个定价窗口由亚洲货币政策分化主导：中国LPR仍待公布，日本新利率指引今日生效；在假期缩短交易周内，能否承受高折现率仍需美国PCE与GDP验证。黑海运输风险与节日停火承诺并存，不能提前确认供应缓解。",
