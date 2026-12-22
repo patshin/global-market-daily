@@ -3836,7 +3836,7 @@
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED",
+      "source": "CBOE via FRED · 最新 Cboe 16:15 ET / Yahoo daily close",
       "kind": "price",
       "points": [
         {
@@ -3918,6 +3918,13 @@
         {
           "date": "2026-12-18",
           "value": 17.39
+        },
+        {
+          "date": "2026-12-21",
+          "value": 17,
+          "source_url": "https://www.cboe.com/data/quotes/vix/options",
+          "verified_on": "2026-12-22",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ]
     },
@@ -4402,8 +4409,8 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-18",
-      "source": "CBOE via FRED",
+      "last_observation": "2026-12-21",
+      "source": "CBOE via FRED · 最新 Cboe 16:15 ET / Yahoo daily close",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
