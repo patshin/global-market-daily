@@ -4532,6 +4532,13 @@
           "source_url": "https://sg.finance.yahoo.com/quote/%255EVIX/history/",
           "verified_on": "2026-12-19",
           "provider": "Yahoo Finance / Cboe close"
+        },
+        {
+          "date": "2026-12-21",
+          "value": 17,
+          "source_url": "https://www.cboe.com/data/quotes/vix/options",
+          "verified_on": "2026-12-22",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ],
       "last_verified_observation": "2026-10-16"
