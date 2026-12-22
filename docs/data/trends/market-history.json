@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "retrieved_for": "Global Market Daily 30D Lens",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
@@ -226,11 +226,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 23204.87
+          "value": 23204.87,
+          "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM"
         },
         {
           "date": "2025-10-27",
-          "value": 23637.46
+          "value": 23637.46,
+          "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM"
         },
         {
           "date": "2025-10-28",
@@ -1378,17 +1380,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 24420.18,
-          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
-          "verified_on": "2026-12-18",
-          "provider": "AP"
+          "value": 24420.18
         },
         {
           "date": "2026-12-18",
-          "value": 24888.18,
-          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
-          "verified_on": "2026-12-19",
-          "provider": "AP"
+          "value": 24888.18
         }
       ]
     },
@@ -1615,11 +1611,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 6791.69
+          "value": 6791.69,
+          "source_url": "https://fred.stlouisfed.org/series/SP500"
         },
         {
           "date": "2025-10-27",
-          "value": 6875.16
+          "value": 6875.16,
+          "source_url": "https://fred.stlouisfed.org/series/SP500"
         },
         {
           "date": "2025-10-28",
@@ -2767,17 +2765,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 7196.6,
-          "source_url": "https://www.washingtonpost.com/business/2026/12/17/wall-street-stocks-dow-nasdaq/9075e4b0-fa62-11f1-bec4-04625276562d_story.html",
-          "verified_on": "2026-12-18",
-          "provider": "AP"
+          "value": 7196.6
         },
         {
           "date": "2026-12-18",
-          "value": 7301.33,
-          "source_url": "https://apnews.com/article/d4b680a5fa081093dd08a4b022ae55ac",
-          "verified_on": "2026-12-19",
-          "provider": "AP"
+          "value": 7301.33
         }
       ]
     },
@@ -3089,11 +3081,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 16.37
+          "value": 16.37,
+          "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
         },
         {
           "date": "2025-10-27",
-          "value": 15.79
+          "value": 15.79,
+          "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
         },
         {
           "date": "2025-10-28",
@@ -4273,17 +4267,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 20.38,
-          "source_url": "https://www.reuters.com/business/wall-st-futures-rise-chips-extend-rally-micron-results-awaited-2026-12-17/",
-          "verified_on": "2026-12-18",
-          "provider": "Reuters"
+          "value": 20.38
         },
         {
           "date": "2026-12-18",
-          "value": 17.39,
-          "source_url": "https://sg.finance.yahoo.com/quote/%255EVIX/history/",
-          "verified_on": "2026-12-19",
-          "provider": "Yahoo Finance / Cboe close"
+          "value": 17.39
         }
       ]
     },
@@ -4505,11 +4493,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 3.48
+          "value": 3.48,
+          "source_url": "https://fred.stlouisfed.org/series/DGS2"
         },
         {
           "date": "2025-10-27",
-          "value": 3.48
+          "value": 3.48,
+          "source_url": "https://fred.stlouisfed.org/series/DGS2"
         },
         {
           "date": "2025-10-28",
@@ -5649,17 +5639,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 4.81,
-          "source_url": "https://www.ustreas.gov/",
-          "verified_on": "2026-12-18",
-          "provider": "US Treasury"
+          "value": 4.81
         },
         {
           "date": "2026-12-18",
-          "value": 4.81,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-          "verified_on": "2026-12-19",
-          "provider": "US Treasury"
+          "value": 4.81
         }
       ]
     },
@@ -5881,11 +5865,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 4.02
+          "value": 4.02,
+          "source_url": "https://fred.stlouisfed.org/series/DGS10"
         },
         {
           "date": "2025-10-27",
-          "value": 4.01
+          "value": 4.01,
+          "source_url": "https://fred.stlouisfed.org/series/DGS10"
         },
         {
           "date": "2025-10-28",
@@ -7025,17 +7011,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 4.99,
-          "source_url": "https://www.ustreas.gov/",
-          "verified_on": "2026-12-18",
-          "provider": "US Treasury"
+          "value": 4.99
         },
         {
           "date": "2026-12-18",
-          "value": 4.98,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_=&type=daily_treasury_yield_curve",
-          "verified_on": "2026-12-19",
-          "provider": "US Treasury"
+          "value": 4.98
         }
       ]
     },
@@ -7262,11 +7242,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 65.8
+          "value": 65.8,
+          "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
           "date": "2025-10-27",
-          "value": 65.52
+          "value": 65.52,
+          "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
           "date": "2025-10-28",
@@ -8640,11 +8622,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 120.9345
+          "value": 120.9345,
+          "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
         },
         {
           "date": "2025-10-27",
-          "value": 120.7988
+          "value": 120.7988,
+          "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
         },
         {
           "date": "2025-10-28",
@@ -9769,6 +9753,26 @@
         {
           "date": "2026-12-11",
           "value": 125.1602
+        },
+        {
+          "date": "2026-12-14",
+          "value": 125.5745
+        },
+        {
+          "date": "2026-12-15",
+          "value": 125.573
+        },
+        {
+          "date": "2026-12-16",
+          "value": 126.1337
+        },
+        {
+          "date": "2026-12-17",
+          "value": 125.7824
+        },
+        {
+          "date": "2026-12-18",
+          "value": 125.8799
         }
       ]
     },
@@ -10005,11 +10009,13 @@
         },
         {
           "date": "2025-10-24",
-          "value": 2.88
+          "value": 2.88,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "date": "2025-10-27",
-          "value": 2.8
+          "value": 2.8,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "date": "2025-10-28",
@@ -11209,10 +11215,11 @@
         },
         {
           "date": "2026-12-17",
-          "value": 3.71,
-          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-          "verified_on": "2026-12-19",
-          "provider": "ICE BofA via FRED"
+          "value": 3.71
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3.65
         }
       ]
     }
