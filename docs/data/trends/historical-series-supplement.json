@@ -4553,6 +4553,13 @@
           "source_url": "https://www.cboe.com/data/quotes/vix/options",
           "verified_on": "2026-12-22",
           "provider": "Cboe 16:15 ET / Yahoo daily close"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.35,
+          "source_url": "https://www.cboe.com/data/quotes/vix/metrics/",
+          "verified_on": "2026-12-23",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ],
       "last_verified_observation": "2026-10-16"
