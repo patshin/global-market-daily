@@ -3654,7 +3654,7 @@
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
       "unit": "Index",
-      "source": "Nasdaq, Inc. via FRED",
+      "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "kind": "price",
       "points": [
         {
@@ -3745,7 +3745,7 @@
     "SP500": {
       "label": "S&P 500",
       "unit": "Index",
-      "source": "S&P Dow Jones Indices via FRED",
+      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
       "kind": "price",
       "points": [
         {
@@ -3836,7 +3836,7 @@
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED",
+      "source": "CBOE via FRED · 最新 Cboe 16:15 ET / Yahoo daily close",
       "kind": "price",
       "points": [
         {
@@ -3917,7 +3917,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17
+          "value": 17.0
         },
         {
           "date": "2026-12-22",
@@ -3931,7 +3931,7 @@
     "DGS2": {
       "label": "US 2Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
         {
@@ -4022,7 +4022,7 @@
     "DGS10": {
       "label": "US 10Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
         {
@@ -4392,28 +4392,28 @@
   "series_freshness": {
     "NASDAQCOM": {
       "last_observation": "2026-12-22",
-      "source": "Nasdaq, Inc. via FRED",
-      "note": "Independent provider as_of; verified AP observation for 2026-12-22; no forward-fill or cross-instrument substitution."
+      "source": "Nasdaq, Inc. via FRED · 最新 AP",
+      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
       "last_observation": "2026-12-22",
-      "source": "S&P Dow Jones Indices via FRED",
-      "note": "Independent provider as_of; verified AP observation for 2026-12-22; no forward-fill or cross-instrument substitution."
+      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
+      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
       "last_observation": "2026-12-22",
-      "source": "CBOE via FRED",
-      "note": "Independent provider as_of; verified Cboe 16:15 ET / Yahoo daily close for 2026-12-22; no forward-fill or cross-instrument substitution."
+      "source": "CBOE via FRED · 最新 Cboe 16:15 ET / Yahoo daily close",
+      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
       "last_observation": "2026-12-22",
-      "source": "Federal Reserve H.15 via FRED",
-      "note": "Independent provider as_of; verified US Treasury observation for 2026-12-22; no forward-fill or cross-instrument substitution."
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
       "last_observation": "2026-12-22",
-      "source": "Federal Reserve H.15 via FRED",
-      "note": "Independent provider as_of; verified US Treasury observation for 2026-12-22; no forward-fill or cross-instrument substitution."
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DCOILBRENTEU": {
       "last_observation": "2026-12-15",
