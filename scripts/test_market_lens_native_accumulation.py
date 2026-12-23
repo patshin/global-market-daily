@@ -112,6 +112,28 @@ with tempfile.TemporaryDirectory() as tmp:
     assert builder.observation_timing_issue({'event_time_et':lead_day},None)=='观测日期无法核实'
     assert builder.catalyst_theme({'theme_id':'not_registered','event':'FOMC decision'},'native_daily')=='fed_policy_path'
     assert builder.catalyst_theme({'theme_id':'geopolitics_energy','event':'FOMC decision'},'reconstructed_daily')=='fed_policy_path'
+    # A bearish trade-policy catalyst must agree with falling equities and rising VIX.
+    latest_report['top_catalysts'][0].update(theme_id='china_trade_policy',direction='偏空',event_time_et=lead_day)
+    latest_report['market_tape']=[
+        {'asset':'Nasdaq Composite','as_of':lead_day,'change_1d':'-1.08%'},
+        {'asset':'S&P 500','as_of':lead_day,'change_1d':'-0.42%'},
+        {'asset':'VIX','as_of':lead_day,'change_1d':'+2.06%'},
+        {'asset':'US 2Y','as_of':lead_day,'change_1d':'+5bp'},
+        {'asset':'US 10Y','as_of':lead_day,'change_1d':'+4bp'}]
+    (builder.DAILY_DIR/f'{lead_day}.json').write_text(json.dumps(latest_report))
+    with contextlib.redirect_stdout(io.StringIO()):builder.build(refresh=False)
+    confirmation=json.loads((builder.OUT_DIR/'rolling-30d.json').read_text())['cross_asset_confirmation']
+    assert {x['series_id'] for x in confirmation['confirming']}=={'NASDAQCOM','SP500','VIXCLS'},confirmation
+    assert not confirmation['diverging'],confirmation
+    # Mixed inflation/rates does not inherit a bullish equity template; retain
+    # both observable yield legs without claiming a directional prediction.
+    latest_report['top_catalysts'][0].update(theme_id='inflation_rates',direction='混合')
+    (builder.DAILY_DIR/f'{lead_day}.json').write_text(json.dumps(latest_report))
+    with contextlib.redirect_stdout(io.StringIO()):builder.build(refresh=False)
+    confirmation=json.loads((builder.OUT_DIR/'rolling-30d.json').read_text())['cross_asset_confirmation']
+    assert not confirmation['confirming'] and not confirmation['diverging'],confirmation
+    assert 'US 2Y Treasury Yield +5bp' in confirmation['interpretation_note'],confirmation
+    assert 'US 10Y Treasury Yield +4bp' in confirmation['interpretation_note'],confirmation
 print('MARKET LENS REGRESSION PASSED — native accumulation, provisional exclusion, historical provenance, delayed releases')
 
 # Explicit proxy evidence, native exclusion, future-session rejection and cache isolation.

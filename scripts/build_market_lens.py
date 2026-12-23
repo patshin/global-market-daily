@@ -557,12 +557,23 @@ def build(refresh=True):
     lead_direction=str(lead.get('direction',''))
     negative_ai=(tid=='ai_earnings' and (re.search(r'^\s*↓[^/]*(?:AI|semiconductor|科技|半导体)',lead_direction,re.I) or re.search(r'\brisk[- ]off\b|bearish',lead_direction,re.I)))
     if negative_ai: expected={'NASDAQCOM':-1,'SP500':-1,'VIXCLS':1}
+    # Native editorial equity bias is authoritative for equity-facing themes.
+    # A trade restriction explicitly judged bearish must not inherit risk-on.
+    equity_bias = -1 if lead_direction.strip().startswith('偏空') else 1 if lead_direction.strip().startswith('偏多') else None
+    equity_themes = {'china_trade_policy','us_china_trade_controls','china_industrial_policy','china_semiconductor_policy','ai_earnings','earnings_ai_semis','growth_macro','equity_risk_appetite','market_structure'}
+    if tid in equity_themes and equity_bias is not None:
+        expected={'NASDAQCOM':equity_bias,'SP500':equity_bias,'VIXCLS':-equity_bias}
+    if tid=='inflation_rates':
+        # A broad inflation/rates theme is not a directional call on duration.
+        # Always expose the two yield observations; a mixed call is context,
+        # not an assumed bullish-equity or rising-yield forecast.
+        expected={'DGS2':None,'DGS10':None,'NASDAQCOM':equity_bias,'SP500':equity_bias,'VIXCLS':-equity_bias if equity_bias is not None else None}
     expectation_note='Explicit leading catalyst: '+lead_direction if lead_direction else 'Thematic conditional comparison; not a verified causal attribution.'
     # use native tape if present for current day; otherwise historical changes
     current_report=native.get(current['date'],{})
     tape={item.get('asset'):item for item in current_report.get('market_tape',[]) if isinstance(item,dict)}
     aliases={'NASDAQCOM':'Nasdaq Composite','SP500':'S&P 500','VIXCLS':'VIX','DGS2':'UST 2Y','DGS10':'UST 10Y','DCOILBRENTEU':'Europe Brent Spot','DTWEXBGS':'Broad Trade-Weighted USD','BAMLH0A0HYM2':'US High Yield OAS'}
-    confirms=[]; diverges=[]; unavailable=[]
+    confirms=[]; diverges=[]; unavailable=[]; context_only=[]
     timing_excluded=0
     for sid,sgn in expected.items():
         # Editorial snapshots must never borrow later same-day US closing data.
@@ -599,8 +610,14 @@ def build(refresh=True):
         item={'series_id':sid,'label':SERIES[sid]['label'],'as_of':observed_as_of,'source_mode':current.get('source_mode'),'change':display_delta or (f'{delta:+.1f}bp' if SERIES[sid]['kind']=='yield' else f'{delta:+.2f}%')}
         if asset and asset.get('supplemental'):
             item.update(source_mode='observed_close',source='VIXCLS',label='VIX · 收盘补充')
+        if sgn is None:
+            context_only.append(f"{item['label']} {item['change']} ({observed_as_of or '日期未核实'})")
+            unavailable.append({**item,'reason':'未预设资产方向，仅作观察'})
+            continue
         (confirms if actual==sgn else diverges).append(item)
     interpretation_note=f"{len(confirms)} 项资产方向与当前主线一致，{len(diverges)} 项出现背离；不是因果证明。"
+    if context_only:
+        interpretation_note+=" 未预设方向、仅作观察（不计印证或背离）："+"；".join(context_only)+"。"
     if timing_excluded:
         interpretation_note+=f" {timing_excluded} 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。"
         if not confirms and not diverges:
