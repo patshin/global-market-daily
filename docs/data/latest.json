@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
-  "date": "2026-12-22",
-  "thesis": "美股连续第四日反弹，但美国10年期固定期限收益率重返5.02%，油价也继续上行。当前约束不是单纯的风险偏好，而是科技盈利兑现能否抵消能源与融资成本；今晚消费者信心、明晚核心PCE及实际支出将提供下一轮检验。",
-  "dominant_narrative": "12月21日标普收7349.16、纳指收25017.28，SOX约跌0.7%，反弹并非芯片普涨；财政部2Y升至4.86%、10Y升至5.02%，Brent期货结算90.61美元。中国两档LPR维持3.0%与3.5%，符合调查预期。纳指100调样已生效，Anthropic首日承压；Vistra与Amazon、X-energy推进拟建960MW核电项目，但仍处可行性阶段。22日美国消费者信心与23日PCE、GDP尚未公布，不能用现有股价替代宏观数据。",
-  "sources_path": "data/sources/2026-12-22.json",
+  "date": "2026-12-23",
+  "thesis": "美国半导体出口管制法案推进、12月消费者信心骤降与原油风险溢价上升同时出现，压缩盈利预期和降息空间。今晚核心PCE及实际支出将检验增长放缓能否抵消能源通胀与高折现率。",
+  "dominant_narrative": "12月22日标普收7318.07、纳指收24745.98，半导体指数约跌4.6%；两院已通过新的芯片出口管制法案，仍待总统签署。美国12月消费者信心降至92.2（11月修订102.4），Brent期货结算93.90美元，而10Y固定期限收益率仍为5.02%。股票集中度与能源通胀形成双重约束；23日21:30 SGT公布11月PCE与三季度GDP第三次估计，尚不能以信心调查替代实际支出。",
+  "sources_path": "data/sources/2026-12-23.json",
   "edition": "Morning Official",
   "edition_status": "official",
   "source_mode": "native_daily",
-  "last_updated": "2026-12-22T08:57:27+08:00",
-  "overall_regime": "Neutral / 股市修复与高利率并存",
+  "last_updated": "2026-12-23T09:06:40+08:00",
+  "overall_regime": "Event Risk / 芯片政策与能源风险叠加",
   "publication_cycle": "morning",
-  "report_path": "reports/2026/12/2026-12-22.md",
-  "daily_json_path": "data/daily/2026-12-22.json"
+  "report_path": "reports/2026/12/2026-12-23.md",
+  "daily_json_path": "data/daily/2026-12-23.json"
 }
