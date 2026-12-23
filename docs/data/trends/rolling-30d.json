@@ -3732,6 +3732,13 @@
         {
           "date": "2026-12-21",
           "value": 25017.28
+        },
+        {
+          "date": "2026-12-22",
+          "value": 24745.98,
+          "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+          "verified_on": "2026-12-23",
+          "provider": "AP"
         }
       ]
     },
@@ -3816,6 +3823,13 @@
         {
           "date": "2026-12-21",
           "value": 7349.16
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7318.07,
+          "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+          "verified_on": "2026-12-23",
+          "provider": "AP"
         }
       ]
     },
@@ -3903,7 +3917,14 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17.0
+          "value": 17
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.35,
+          "source_url": "https://www.cboe.com/data/quotes/vix/metrics/",
+          "verified_on": "2026-12-23",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ]
     },
@@ -3988,6 +4009,13 @@
         {
           "date": "2026-12-21",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-22",
+          "value": 4.85,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-23",
+          "provider": "US Treasury"
         }
       ]
     },
@@ -4072,6 +4100,13 @@
         {
           "date": "2026-12-21",
           "value": 5.02
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.02,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-23",
+          "provider": "US Treasury"
         }
       ]
     },
@@ -4356,29 +4391,29 @@
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-21",
+      "last_observation": "2026-12-22",
       "source": "Nasdaq, Inc. via FRED",
-      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
+      "note": "Independent provider as_of; verified AP observation for 2026-12-22; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
-      "last_observation": "2026-12-21",
+      "last_observation": "2026-12-22",
       "source": "S&P Dow Jones Indices via FRED",
-      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
+      "note": "Independent provider as_of; verified AP observation for 2026-12-22; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-21",
+      "last_observation": "2026-12-22",
       "source": "CBOE via FRED",
-      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
+      "note": "Independent provider as_of; verified Cboe 16:15 ET / Yahoo daily close for 2026-12-22; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-21",
+      "last_observation": "2026-12-22",
       "source": "Federal Reserve H.15 via FRED",
-      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
+      "note": "Independent provider as_of; verified US Treasury observation for 2026-12-22; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-21",
+      "last_observation": "2026-12-22",
       "source": "Federal Reserve H.15 via FRED",
-      "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
+      "note": "Independent provider as_of; verified US Treasury observation for 2026-12-22; no forward-fill or cross-instrument substitution."
     },
     "DCOILBRENTEU": {
       "last_observation": "2026-12-15",

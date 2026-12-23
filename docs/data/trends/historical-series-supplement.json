@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "supplement_verified_on": "2026-12-22",
+  "supplement_verified_on": "2026-12-23",
   "retrieved_at": "2026-10-19T11:49:45+08:00",
   "methodology": "Verified provider-history cache. Available live-provider values have priority; cached records only supply absent observations. No forward-fill, no spot/futures or broad-USD/DXY splicing.",
   "series": {
@@ -1473,9 +1473,16 @@
           "source_url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18",
           "verified_on": "2026-12-22",
           "provider": "AP"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 24745.98,
+          "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+          "verified_on": "2026-12-23",
+          "provider": "AP"
         }
       ],
-      "last_verified_observation": "2026-12-21"
+      "last_verified_observation": "2026-12-22"
     },
     "SP500": {
       "source_url": "https://fred.stlouisfed.org/series/SP500",
@@ -2946,9 +2953,16 @@
           "source_url": "https://apnews.com/article/716b4025c51d5d07e58a6dbe9dd2dd18",
           "verified_on": "2026-12-22",
           "provider": "AP"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 7318.07,
+          "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+          "verified_on": "2026-12-23",
+          "provider": "AP"
         }
       ],
-      "last_verified_observation": "2026-12-21"
+      "last_verified_observation": "2026-12-22"
     },
     "VIXCLS": {
       "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
@@ -4539,6 +4553,13 @@
           "source_url": "https://www.cboe.com/data/quotes/vix/options",
           "verified_on": "2026-12-22",
           "provider": "Cboe 16:15 ET / Yahoo daily close"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 17.35,
+          "source_url": "https://www.cboe.com/data/quotes/vix/metrics/",
+          "verified_on": "2026-12-23",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ],
       "last_verified_observation": "2026-10-16"
@@ -6002,9 +6023,16 @@
           "source_url": "https://home.treasury.gov/",
           "verified_on": "2026-12-22",
           "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 4.85,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-23",
+          "provider": "US Treasury"
         }
       ],
-      "last_verified_observation": "2026-12-21"
+      "last_verified_observation": "2026-12-22"
     },
     "DGS10": {
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -7465,9 +7493,16 @@
           "source_url": "https://home.treasury.gov/",
           "verified_on": "2026-12-22",
           "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.02,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2026-12-23",
+          "provider": "US Treasury"
         }
       ],
-      "last_verified_observation": "2026-12-21"
+      "last_verified_observation": "2026-12-22"
     },
     "DCOILBRENTEU": {
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
