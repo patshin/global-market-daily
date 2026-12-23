@@ -3621,8 +3621,7 @@
     "theme_id": "china_trade_policy",
     "theme_label": "China / Trade / Industrial Policy",
     "as_of": "2026-12-23",
-    "confirming": [],
-    "diverging": [
+    "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
@@ -3645,9 +3644,10 @@
         "change": "+2.06%"
       }
     ],
+    "diverging": [],
     "unavailable": [],
     "expectation_basis": "Explicit leading catalyst: 偏空",
-    "interpretation_note": "0 项资产方向与当前主线一致，3 项出现背离；不是因果证明。",
+    "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
     "what_would_flip_it": "若法案未生效或执行范围显著收窄，且实际企业订单及盈利预期改善，则需下调当前风险判断。"
   },
   "series": {
