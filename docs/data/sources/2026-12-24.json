@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-24",
+  "retrieved_at": "2026-12-24T08:58:47+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "AP",
+      "source_title": "23 December US index closes",
+      "source_url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "四股指收盘",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "Reuters",
+      "source_title": "Global market close 23 December",
+      "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "股债油汇交叉验证",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "AP",
+      "source_title": "16 December US index closes",
+      "source_url": "https://apnews.com/article/06c2cab741b294aee574c10ebe5e6073",
+      "published_at": "2026-12-16",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "五交易日前股指基准",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "BEA",
+      "source_title": "Personal Income and Outlays, November 2026",
+      "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "收入、实际支出、PCE原始发布",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "BEA",
+      "source_title": "GDP third estimate, Q3 2026",
+      "source_url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "GDP及构成第三次估计",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "Reuters",
+      "source_title": "US China trade truce extension",
+      "source_url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "贸易休战期限、芯片争议",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S07",
+      "source_name": "AP",
+      "source_title": "US stocks rise in last full session",
+      "source_url": "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "贸易消息、芯片及宏观交叉验证",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S08",
+      "source_name": "US Treasury",
+      "source_title": "Treasury Par Yield Curve CMT 23 December",
+      "source_url": "https://home.treasury.gov/?from=explinks.com",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "23日固定期限曲线",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S09",
+      "source_name": "Federal Reserve",
+      "source_title": "H.15 Selected Interest Rates",
+      "source_url": "https://www.federalreserve.gov/releases/h15/?aff_id=1313",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "16日及22日固定期限基准",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S10",
+      "source_name": "Reuters",
+      "source_title": "Oil settlements 23 December",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-2026-12-23/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "油价、库存和地缘声明",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S11",
+      "source_name": "WSJ",
+      "source_title": "Oil futures retreat",
+      "source_url": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "结算与库存交叉验证",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S12",
+      "source_name": "Reuters",
+      "source_title": "Oil settlements 16 December",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
+      "published_at": "2026-12-16",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "Brent五交易日前基准",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S13",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "VIX historical close 16:15 ET",
+      "source_url": "https://sg.finance.yahoo.com/quote/%255EVIX/history/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "23日16:15快照与16日值",
+      "tier": "Secondary",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S14",
+      "source_name": "FRED / Cboe",
+      "source_title": "VIX official observations",
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1270744",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "22日正式值及16日基准",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S15",
+      "source_name": "ICE BofA via FRED",
+      "source_title": "High yield OAS 22 December",
+      "source_url": "https://fred.stlouisfed.org/graph/?g=mHgi",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "22日信用利差及历史值",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S16",
+      "source_name": "ICE / NYSE",
+      "source_title": "2026 holiday and early closing calendar",
+      "source_url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/",
+      "published_at": "2025-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "24日提前收市、25日休市",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S17",
+      "source_name": "Barron's",
+      "source_title": "Broad rally before Christmas",
+      "source_url": "https://www.barrons.com/livecoverage/stock-market-news-today-122326/card/a-very-weird-rally-brings-the-s-p-to-its-highest-close-in-nearly-3-weeks-DtvDNWOddRR24rO5mVPr",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "市场广度及利率预期",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S18",
+      "source_name": "MarketWatch",
+      "source_title": "Christmas Eve market hours",
+      "source_url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "美债及股票假期交易安排",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S19",
+      "source_name": "Kiplinger",
+      "source_title": "Economic and earnings calendar",
+      "source_url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "本周数据安排与预测参考",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S20",
+      "source_name": "Financial Express",
+      "source_title": "22 December chip selloff",
+      "source_url": "https://www.financialexpress.com/market/global-markets/us-stocks-end-lower-as-nvidia-sinks-4-6-chip-curbs-and-oil-price-rattle-markets-asia-market-open-low/4417293/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "昨日对比及待签法案",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S21",
+      "source_name": "Kiplinger",
+      "source_title": "Earnings calendar 21–25 December",
+      "source_url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+      "published_at": "2026-12-19",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "假期财报日历",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S22",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "VIX earlier snapshot",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-24T08:58:47+08:00",
+      "used_for": "15:06 CST报价15.72与时点差异",
+      "tier": "Secondary",
+      "confidence": "Medium"
+    }
+  ]
+}
