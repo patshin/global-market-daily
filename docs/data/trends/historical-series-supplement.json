@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "supplement_verified_on": "2026-12-23",
+  "supplement_verified_on": "2026-12-24",
   "retrieved_at": "2026-10-19T11:49:45+08:00",
   "methodology": "Verified provider-history cache. Available live-provider values have priority; cached records only supply absent observations. No forward-fill, no spot/futures or broad-USD/DXY splicing.",
   "series": {
@@ -1480,9 +1480,16 @@
           "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
           "verified_on": "2026-12-23",
           "provider": "AP"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 25028.96,
+          "source_url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+          "verified_on": "2026-12-24",
+          "provider": "AP"
         }
       ],
-      "last_verified_observation": "2026-12-22"
+      "last_verified_observation": "2026-12-23"
     },
     "SP500": {
       "source_url": "https://fred.stlouisfed.org/series/SP500",
@@ -4560,9 +4567,16 @@
           "source_url": "https://www.cboe.com/data/quotes/vix/metrics/",
           "verified_on": "2026-12-23",
           "provider": "Cboe 16:15 ET / Yahoo daily close"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 15.68,
+          "source_url": "https://sg.finance.yahoo.com/quote/%255EVIX/history/",
+          "verified_on": "2026-12-24",
+          "provider": "Cboe 16:15 ET / Yahoo daily close"
         }
       ],
-      "last_verified_observation": "2026-10-16"
+      "last_verified_observation": "2026-12-23"
     },
     "DGS2": {
       "source_url": "https://fred.stlouisfed.org/series/DGS2",
@@ -6030,9 +6044,16 @@
           "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
           "verified_on": "2026-12-23",
           "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4.86,
+          "source_url": "https://home.treasury.gov/?from=explinks.com",
+          "verified_on": "2026-12-24",
+          "provider": "US Treasury"
         }
       ],
-      "last_verified_observation": "2026-12-22"
+      "last_verified_observation": "2026-12-23"
     },
     "DGS10": {
       "source_url": "https://fred.stlouisfed.org/series/DGS10",
@@ -7500,9 +7521,16 @@
           "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
           "verified_on": "2026-12-23",
           "provider": "US Treasury"
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.03,
+          "source_url": "https://home.treasury.gov/?from=explinks.com",
+          "verified_on": "2026-12-24",
+          "provider": "US Treasury"
         }
       ],
-      "last_verified_observation": "2026-12-22"
+      "last_verified_observation": "2026-12-23"
     },
     "DCOILBRENTEU": {
       "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
