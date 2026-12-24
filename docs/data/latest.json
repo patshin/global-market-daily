@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
-  "date": "2026-12-23",
-  "thesis": "美国半导体出口管制法案推进、12月消费者信心骤降与原油风险溢价上升同时出现，压缩盈利预期和降息空间。今晚核心PCE及实际支出将检验增长放缓能否抵消能源通胀与高折现率。",
-  "dominant_narrative": "12月22日标普收7318.07、纳指收24745.98，半导体指数约跌4.6%；两院已通过新的芯片出口管制法案，仍待总统签署。美国12月消费者信心降至92.2（11月修订102.4），Brent期货结算93.90美元，而10Y固定期限收益率仍为5.02%。股票集中度与能源通胀形成双重约束；23日21:30 SGT公布11月PCE与三季度GDP第三次估计，尚不能以信心调查替代实际支出。",
-  "sources_path": "data/sources/2026-12-23.json",
+  "date": "2026-12-24",
+  "thesis": "贸易休战延长与油价回落修复风险溢价，但11月核心PCE同比3.4%、美国10年期固定期限收益率5.03%仍限制估值扩张。圣诞短交易日最需要区分真实盈利改善与低深度下的价格反弹。",
+  "dominant_narrative": "12月23日标普上涨0.82%至7378.44，纳指上涨1.14%至25028.96；中美贸易休战延长六个月的报道缓解关税尾部风险，但先进芯片出口法案仍未签署。BEA公布11月实际个人支出环比+0.3%、核心PCE环比+0.2%、同比+3.4%，三季度GDP年化增长4.3%未修订。Brent期货结算90.65美元（-3.46%），美国10年期固定期限收益率却升至5.03%。风险溢价缓和并未消除高折现率约束，24日提前收市可能削弱价格发现。",
+  "sources_path": "data/sources/2026-12-24.json",
   "edition": "Morning Official",
   "edition_status": "official",
   "source_mode": "native_daily",
-  "last_updated": "2026-12-23T09:06:40+08:00",
-  "overall_regime": "Event Risk / 芯片政策与能源风险叠加",
+  "last_updated": "2026-12-24T08:58:47+08:00",
+  "overall_regime": "Risk-On / 风险溢价修复与高利率并存",
   "publication_cycle": "morning",
-  "report_path": "reports/2026/12/2026-12-23.md",
-  "daily_json_path": "data/daily/2026-12-23.json"
+  "report_path": "reports/2026/12/2026-12-24.md",
+  "daily_json_path": "data/daily/2026-12-24.json"
 }
