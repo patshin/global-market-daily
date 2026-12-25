@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-25",
+  "retrieved_at": "2026-12-25T08:59:35+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "AP",
+      "source_title": "24 December index closes",
+      "source_url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "美股四指数收盘",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "Reuters",
+      "source_title": "Wall Street shortened session",
+      "source_url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "股指、广度、成交、半导体与利率预期",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "AP",
+      "source_title": "17 December index closes",
+      "source_url": "https://apnews.com/article/b2472dc7c7411c261a8b7c7834f58d33",
+      "published_at": "2026-12-17",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "五交易日前股指",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "US Treasury",
+      "source_title": "December 2026 par yield curve",
+      "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "24、23及17日固定期限曲线",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "Cboe via Yahoo Finance",
+      "source_title": "VIX historical closing observations",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "24、23、17日VIX收盘",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "Cboe via FRED",
+      "source_title": "VIXCLS official observation",
+      "source_url": "https://fred.stlouisfed.org/graph/?graph_id=1270744",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "23日正式VIX及下次发布日",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S07",
+      "source_name": "ICE BofA via FRED",
+      "source_title": "High yield option adjusted spread",
+      "source_url": "https://fredaccount.stlouisfed.org/public/dashboard/30917",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "23、22、16日信用利差",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S08",
+      "source_name": "Reuters",
+      "source_title": "Oil settlement 24 December",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "期货结算与供应风险报道",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S09",
+      "source_name": "China MOFCOM",
+      "source_title": "24 December regular press conference",
+      "source_url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n12y24r/index.html",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "休战正式确认与期限",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S10",
+      "source_name": "SCMP",
+      "source_title": "China confirms trade truce extension",
+      "source_url": "https://www.scmp.com/economy/article/3379213/china-confirms-6-month-us-trade-truce-extension-despite-tensions-over-chip-bill",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "中方确认交叉验证",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S11",
+      "source_name": "Reuters",
+      "source_title": "President says he will sign chip bill",
+      "source_url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "签署意向与反制风险",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S12",
+      "source_name": "AP",
+      "source_title": "President says he will sign chip bill",
+      "source_url": "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "独立验证法案状态",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S13",
+      "source_name": "ICE / NYSE",
+      "source_title": "2026 holiday calendar",
+      "source_url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "published_at": "2025",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "提前收盘和休市安排",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S14",
+      "source_name": "BEA",
+      "source_title": "Personal income and outlays November 2026",
+      "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "最新实际支出与PCE",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S15",
+      "source_name": "European Council",
+      "source_title": "Joint statement on holiday ceasefires",
+      "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "假期停火及核验要求",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S16",
+      "source_name": "Reuters",
+      "source_title": "Ukraine Russia holiday ceasefire",
+      "source_url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "停火执行与争议",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S17",
+      "source_name": "Statistics Canada",
+      "source_title": "GDP by industry October 2026",
+      "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+      "published_at": "2026-12-23",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "加拿大增长结构",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S18",
+      "source_name": "Reuters",
+      "source_title": "Japan cabinet approves fiscal 2027 budget",
+      "source_url": "https://www.reuters.com/world/japans-cabinet-approves-record-budget-raising-sustainability-questions-2026-12-25/",
+      "published_at": "2026-12-25",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "北京时间08:19报道内阁批准",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S19",
+      "source_name": "Japan PM office",
+      "source_title": "24 December government ruling party meeting",
+      "source_url": "https://www.kantei.go.jp/jp/105/actions/202612/24yotou_kondankai.html",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "预算案计划与政策背景",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S20",
+      "source_name": "Reuters",
+      "source_title": "Global markets Christmas Eve",
+      "source_url": "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "跨资产行情与交易背景",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S21",
+      "source_name": "Investing.com",
+      "source_title": "VIX historical data",
+      "source_url": "https://www.investing.com/indices/volatility-s-p-500-historical-data",
+      "published_at": "2026-12-24",
+      "retrieved_at": "2026-12-25T08:59:35+08:00",
+      "used_for": "VIX收盘交叉核对",
+      "tier": "Press",
+      "confidence": "High"
+    }
+  ]
+}

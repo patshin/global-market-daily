@@ -1,0 +1,934 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-25",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-25T08:59:35+08:00",
+  "data_cutoff_sgt": "2026-12-25 08:59 SGT",
+  "data_cutoff_et": "2026-12-24 19:59 EST",
+  "sources_path": "data/sources/2026-12-25.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-25T09:00:00+08:00",
+    "started_at_sgt": "2026-12-25T08:57:54+08:00",
+    "research_cutoff_sgt": "2026-12-25T08:59:35+08:00",
+    "mode": "morning",
+    "note": "独立研究覆盖24日美国缩短现金盘和25日08:19 SGT日本预算报道；25日美国圣诞休市，不生成当日收盘。"
+  },
+  "comparison_basis": "美国股指24日相对23日和17日，AP收盘口径；标普Reuters低0.01点，采用AP。美国国债24日财政部固定期限数据对23日和17日；VIX为24日13:15 EST行情，FRED正式值截至23日。原油为期货结算，未核实同合约五日前基准。信用利差23日对22日和16日，非24日观测。",
+  "thesis": "中美贸易休战正式确认带来风险溢价修复，但总统表态将签署先进芯片限制法案，长端利率仍在5%以上。圣诞休市前的上涨不能替代下一完整交易日对政策冲击及盈利预期的验证。",
+  "dominant_narrative": "12月24日缩短交易时段标普收7430.93（+0.71%）、纳指25187.15（+0.63%），VIX行情14.82（-5.48%）；商务部确认经贸安排延至2027年7月10日，而美国总统表示将签署芯片出口管制法案，尚未确认签署。美国10年期固定期限收益率升至5.04%，2Y降至4.85%，曲线陡化2bp。股市上涨体现贸易尾部风险缓和和大盘股走强，并不证明芯片盈利上修；当日SOX全周仍跌4.4%，25日美国休市，下一完整现金盘才有更可靠的重新定价窗口。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "→ 实际消费韧性延续",
+      "yesterday": "↑ 实际消费回升",
+      "change_reason": "未出现新的美国实际消费数据，贸易期限延长降低订单尾部风险而非当期产出增长。",
+      "evidence": "BEA 23日公布11月实际个人消费环比+0.3%；24日商务部确认经贸安排延期至2027年7月10日；统计期不同。",
+      "sources": [
+        "S14",
+        "S09",
+        "S10"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↕ 油价分化、核心仍高",
+      "yesterday": "↕ 环比降温、同比仍高",
+      "change_reason": "能源价格没有延续全面下跌，年度核心通胀约束尚未解除。",
+      "evidence": "24日Brent结算90.80美元（+0.17%），WTI 80.93美元（-0.44%）；23日公布11月核心PCE同比3.4%。",
+      "sources": [
+        "S08",
+        "S14"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↕ 短降长升、曲线陡化",
+      "yesterday": "↑ 固定期限收益率微升",
+      "change_reason": "政策敏感短端微降，长端融资成本却进一步上升，不将其归为宽松。",
+      "evidence": "财政部24日2Y 4.85%（-1bp）、10Y 5.04%（+1bp），2s10s 19bp对23日17bp。",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↕ 芯片分化与政策风险",
+      "yesterday": "↑ 芯片预期修复代理",
+      "change_reason": "关税尾部风险下降却未解除先进芯片收入限制，市场价格代理不等于分析师EPS修订。",
+      "evidence": "24日Nvidia约+0.7%、Marvell -2.4%；SOX全周-4.4%；总统表态将签署法案，尚未核实生效。",
+      "sources": [
+        "S02",
+        "S11",
+        "S12"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↕ 波动下降、假期缩量",
+      "yesterday": "↕ 波动下降、信用微宽",
+      "change_reason": "风险溢价代理改善，但缩短交易时段的绝对成交量不能直接与完整日比较，也不能证明净流入。",
+      "evidence": "24日VIX行情14.82对23日15.68；美股成交104.2亿股对20日均值186亿股；23日HY OAS 3.55%对22日3.58%。",
+      "sources": [
+        "S02",
+        "S05",
+        "S06",
+        "S07",
+        "S13"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↕ 局部停火、运输风险仍存",
+      "yesterday": "↓ 即时升级溢价缓和",
+      "change_reason": "欧洲假期停火降低部分即时冲突风险，但执行争议和海湾运输事件尚未消失。",
+      "evidence": "24日欧洲联合声明支持阶段性停火；Reuters报道双方互指违反；原油报道仍提及海湾运输风险，Brent结算微升。",
+      "sources": [
+        "S08",
+        "S15",
+        "S16"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "→ 实际消费韧性延续",
+      "evidence": "BEA 23日公布11月实际个人消费环比+0.3%；24日商务部确认经贸安排延期至2027年7月10日；统计期不同。",
+      "sources": [
+        "S14",
+        "S09",
+        "S10"
+      ]
+    },
+    "inflation": {
+      "state": "↕ 油价分化、核心仍高",
+      "evidence": "24日Brent结算90.80美元（+0.17%），WTI 80.93美元（-0.44%）；23日公布11月核心PCE同比3.4%。",
+      "sources": [
+        "S08",
+        "S14"
+      ]
+    },
+    "rates": {
+      "state": "↕ 短降长升、曲线陡化",
+      "evidence": "财政部24日2Y 4.85%（-1bp）、10Y 5.04%（+1bp），2s10s 19bp对23日17bp。",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    "earnings": {
+      "state": "↕ 芯片分化与政策风险",
+      "evidence": "24日Nvidia约+0.7%、Marvell -2.4%；SOX全周-4.4%；总统表态将签署法案，尚未核实生效。",
+      "sources": [
+        "S02",
+        "S11",
+        "S12"
+      ]
+    },
+    "liquidity": {
+      "state": "↕ 波动下降、假期缩量",
+      "evidence": "24日VIX行情14.82对23日15.68；美股成交104.2亿股对20日均值186亿股；23日HY OAS 3.55%对22日3.58%。",
+      "sources": [
+        "S02",
+        "S05",
+        "S06",
+        "S07",
+        "S13"
+      ]
+    },
+    "geopolitics": {
+      "state": "↕ 局部停火、运输风险仍存",
+      "evidence": "24日欧洲联合声明支持阶段性停火；Reuters报道双方互指违反；原油报道仍提及海湾运输风险，Brent结算微升。",
+      "sources": [
+        "S08",
+        "S15",
+        "S16"
+      ]
+    },
+    "overall": {
+      "state": "Risk-On / 假期前风险溢价修复、政策与长端约束",
+      "evidence": "24日四大美国股指上涨、VIX回落，NYSE上涨家数约为下跌家数3.97倍；长端收益率上升及芯片法案表态限制外推。",
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S11",
+        "S12"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7430.93",
+      "change_1d": "+0.71%",
+      "change_5d": "+3.26%",
+      "signal": "上涨",
+      "driver": "经贸休战确认与风险偏好改善，缩短交易时段限制外推",
+      "status": "24日13:00 EST现金盘收盘，AP口径；17日为五交易日前",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S09"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "25187.15",
+      "change_1d": "+0.63%",
+      "change_5d": "+3.14%",
+      "signal": "上涨",
+      "driver": "经贸休战确认与风险偏好改善，缩短交易时段限制外推",
+      "status": "24日13:00 EST现金盘收盘，AP口径；17日为五交易日前",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S09"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50539.15",
+      "change_1d": "+0.86%",
+      "change_5d": "+3.20%",
+      "signal": "上涨",
+      "driver": "经贸休战确认与风险偏好改善，缩短交易时段限制外推",
+      "status": "24日13:00 EST现金盘收盘，AP口径；17日为五交易日前",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S09"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2701.40",
+      "change_1d": "+0.47%",
+      "change_5d": "+1.26%",
+      "signal": "上涨",
+      "driver": "经贸休战确认与风险偏好改善，缩短交易时段限制外推",
+      "status": "24日13:00 EST现金盘收盘，AP口径；17日为五交易日前",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S09"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "14.82",
+      "change_1d": "-5.48%",
+      "change_5d": "-27.28%",
+      "signal": "下降",
+      "driver": "股票隐含波动率降低，不代表实际净资金流量",
+      "status": "24日13:15 EST Cboe行情；FRED正式日值截至23日",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S05",
+        "S06",
+        "S21"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "微降",
+      "driver": "短端与长端分化，融资成本和期限溢价仍需独立观察",
+      "status": "24日财政部固定期限曲线，非个券收盘",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.86%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "微降",
+      "driver": "短端与长端分化，融资成本和期限溢价仍需独立观察",
+      "status": "24日财政部固定期限曲线，非个券收盘",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.04%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "微升",
+      "driver": "短端与长端分化，融资成本和期限溢价仍需独立观察",
+      "status": "24日财政部固定期限曲线，非个券收盘",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.43%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "微升",
+      "driver": "短端与长端分化，融资成本和期限溢价仍需独立观察",
+      "status": "24日财政部固定期限曲线，非个券收盘",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S20"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "19bp",
+      "change_1d": "+2bp",
+      "change_5d": "+1bp",
+      "signal": "陡化",
+      "driver": "短端降而长端升，长期折现率未随风险偏好改善",
+      "status": "24日固定期限同口径差值",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "US 10s30s",
+      "level": "39bp",
+      "change_1d": "0bp",
+      "change_5d": "0bp",
+      "signal": "持平",
+      "driver": "长端两期限同步上升，长端内部斜率持平",
+      "status": "24日固定期限同口径差值",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "$90.80",
+      "change_1d": "+0.17%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "微升",
+      "driver": "供应风险仍存，前日大跌后结算小幅回升",
+      "status": "24日期货结算，非现货；未核实同合约五日前值",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "$80.93",
+      "change_1d": "-0.44%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "微降",
+      "driver": "供应溢价与需求预期互相牵制",
+      "status": "24日期货结算；不跨换月估算五日变化",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "US HY OAS",
+      "level": "3.55%",
+      "change_1d": "-3bp",
+      "change_5d": "-34bp",
+      "signal": "收窄",
+      "driver": "风险溢价代理修复，信用数据较现金盘滞后一日",
+      "status": "23日ICE BofA正式观测，相对22及16日",
+      "as_of": "2026-12-23",
+      "sources": [
+        "S07"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "23日经贸休战延长主要来自媒体报道。",
+      "today": "24日商务部正式确认相关安排延至2027年7月10日。",
+      "why": "短期关税到期风险下降，但出口管制不一定受同一安排保护。",
+      "sources": [
+        "S09",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "yesterday": "23日先进芯片法案仍待签署。",
+      "today": "24日总统明确表示将签署，实际签署和实施细则仍未确认。",
+      "why": "科技公司市场准入风险上升，需分开评估关税与芯片盈利。",
+      "sources": [
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "yesterday": "23日2Y和10Y均升1bp，24日缩短交易尚未开始。",
+      "today": "24日四大股指上涨，2Y降1bp而10Y升1bp，成交104.2亿股。",
+      "why": "短交易日广度改善但长期融资成本仍高，完整交易日验证更重要。",
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S13"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "中美经贸安排正式延期｜关税风险下降",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-24 EST（中方发布对应日期跨日）",
+      "event_time_sgt": "2026-12-24 SGT（商务部发布日）",
+      "importance": "★★★★★",
+      "direction": "偏多",
+      "what_happened": "商务部24日确认双方同意将相关经贸安排从2027年1月10日延至2027年7月10日；SCMP同步报道，降低近期关税到期风险。",
+      "what_changed": "昨日主要是媒体报道，今天中方原始发布确认期限；美国24日股指收高，但同日芯片法案表态说明出口限制并未一并解决。",
+      "why_it_matters": "确定的期限有助于企业规划订单、库存和关键原料供应，降低风险折价；但市场准入仍由其他政策决定，不能据此断言全面贸易正常化。",
+      "transmission": "协议期限延长→关税尾部风险下降→现金流可见性→股票风险溢价",
+      "affected_assets": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "confirmation": "核实后续执行文本、关键原材料许可及节后首次完整交易的市场广度，区分一次性政策缓和和实际盈利修复。",
+      "invalidation": "若出现新的关税措施或出口限制实质阻断供应，且科技相对表现及波动率恶化，则当前风险溢价修复逻辑需要调整。",
+      "theme_id": "china_trade_policy",
+      "sources": [
+        "S01",
+        "S02",
+        "S09",
+        "S10",
+        "S11"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国总统表态将签芯片管制法案｜盈利尾部风险",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-24 12:57 EST（Reuters报道）",
+      "event_time_sgt": "2026-12-25 01:57 SGT（报道）",
+      "importance": "★★★★★",
+      "direction": "偏空",
+      "what_happened": "Reuters与AP独立报道总统表示将签署先进计算芯片及设备出口管制法案；中方表示反对。尚未核实正式签署日期或具体反制措施。",
+      "what_changed": "昨日是国会通过后待签的不确定状态；24日签署意向明确。SOX全周仍下跌4.4%，科技股并非全面反弹。",
+      "why_it_matters": "政策可能限制芯片企业可服务市场、增加合规成本并扰动设备和材料供应，真实盈利影响取决于许可、产品规格与实施细则。",
+      "transmission": "出口规则→市场准入及材料成本→营收和利润预期→科技估值与信用",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "SOX",
+        "VIX"
+      ],
+      "confirmation": "观察正式签署文件及生效日期、出口许可、企业披露和节后芯片相对大盘表现，不能以签署意向代替生效。",
+      "invalidation": "若最终规则保留充分许可且没有实际材料供应限制，同时公司确认订单不受实质影响，则应降低盈利下修风险权重。",
+      "theme_id": "china_trade_policy",
+      "sources": [
+        "S02",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "日本预算扩张与美债曲线陡化｜长端约束",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-24 19:19 EST（日本内阁批准报道）",
+      "event_time_sgt": "2026-12-25 08:19 SGT（报道）",
+      "importance": "★★★★★",
+      "direction": "混合",
+      "what_happened": "Reuters北京时间08:19报道日本内阁批准2027财年151.7万亿日元预算案，拟新增国债39.5万亿日元；日本首相官邸24日已发布预算讨论记录。美国24日10Y固定期限5.04%、2Y 4.85%。",
+      "what_changed": "美国24日曲线从17bp陡化至19bp；日本预算从拟议转为媒体报道内阁批准，尚非国会最终通过，25日日本市场反应待观测。",
+      "why_it_matters": "财政支出支持部分真实需求，但利息成本及税收预测风险可能提高长期债券期限溢价；跨国债市联动须以独立市场观察确认。",
+      "transmission": "财政供给及利息负担→期限溢价→长端融资成本→高久期股票估值",
+      "affected_assets": [
+        "US 2Y",
+        "US 10Y",
+        "Nasdaq Composite"
+      ],
+      "confirmation": "检查日本财政正式文件、日债长端和日元反应，并在美国节后完整现金盘观察2Y、10Y与科技股相对变化。",
+      "invalidation": "若新增债务控制可信且长期收益率持续下降，或增长改善足以抵消折现率压力，则降低财政期限溢价约束判断。",
+      "theme_id": "inflation_rates",
+      "sources": [
+        "S04",
+        "S18",
+        "S19"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "事实与观察",
+      "summary": "经贸休战获正式确认，但芯片法案签署意向及长端收益率上升限制估值扩张。",
+      "paragraphs": [
+        "24日股指全面上涨；25日美国休市，日本预算报道需与后续本地价格独立核验。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S04",
+        "S09",
+        "S11",
+        "S18"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。芯片股分化属于市场预期代理，并非新的财报或EPS一致预期更新。",
+      "paragraphs": [
+        "Reuters报道24日Nvidia约涨0.7%、Marvell跌2.4%；SOX全周跌4.4%，实际业绩变化仍需公司公告核实。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S11",
+        "S12"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "事实与观察",
+      "summary": "最新美国11月个人消费实际环比增长0.3%，核心PCE同比3.4%；24日没有核实新的同类统计。",
+      "paragraphs": [
+        "BEA数据为23日发布、11月统计；贸易政策确认不是新的实际产出，不能从股市上涨推导实体增长加速。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S14"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "事实与观察",
+      "summary": "24日美国财政部2Y下降1bp、10Y上升1bp，市场对紧缩风险的定价仍需与央行决定区分。",
+      "paragraphs": [
+        "Reuters报道市场倾向预期1月加息，但未获得独立核实的精确概率；期限曲线分化不代表央行已调整政策。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S04",
+        "S14"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "事实与观察",
+      "summary": "欧洲支持假期阶段性停火，俄乌双方对执行情况仍有争议；海湾供应风险尚存。",
+      "paragraphs": [
+        "24日联合声明要求核验执行情况；Reuters报道停火争议与运输风险，未获得足以确认永久停火或实际供应全面恢复的证据。"
+      ],
+      "tables": [],
+      "sources": [
+        "S08",
+        "S15",
+        "S16"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "事实与观察",
+      "summary": "中国确认经贸延期，日本内阁预算批准获报道，欧洲呼吁延长停火；加拿大10月实际GDP增长0.2%。",
+      "paragraphs": [
+        "日本2027财年预算案151.7万亿日元、新债39.5万亿日元，国会尚未最终通过；加拿大商品行业增1.2%、服务业降0.2%，不能把资源反弹等同广泛需求改善。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S10",
+        "S15",
+        "S17",
+        "S18",
+        "S19"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实24日新的主要指数调样正式公告，不把股票上涨归因于被动调仓。",
+      "paragraphs": [
+        "需要指数供应商正式通知与基金份额、实际调仓记录才能判断规则资金，现有现金盘数据只支持价格表现。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "事实与观察",
+      "summary": "24日美国交易量104.2亿股，20日均值186亿股；23日高收益信用利差收窄至3.55%。",
+      "paragraphs": [
+        "交易时长缩短，成交总量不等同市场深度；信用利差是风险定价代理，不能作为跨境或基金净流入统计。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S07",
+        "S13"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实24日ETF一级市场净申赎，不将指数价格上升直接认作ETF净流入。",
+      "paragraphs": [
+        "假期前的ETF成交和净值偏离需独立观察；没有可靠份额数据时不能把二级市场价格解释为实际资金方向。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S13"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "事实与观察",
+      "summary": "24日VIX行情14.82，较23日15.68下降5.48%；FRED最新正式日值仍为23日。",
+      "paragraphs": [
+        "24日13:15 EST行情与其他来源一致，假期后正式日值待更新；未核实Gamma、0DTE持仓或做市商对冲，不能推断价格必然路径。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S13",
+        "S21"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "事实与观察",
+      "summary": "24日2Y 4.85%、5Y 4.86%、10Y 5.04%、30Y 5.43%，2s10s陡化2bp至19bp。",
+      "paragraphs": [
+        "财政部固定期限数据并非个券收盘。未核实新的拍卖全套结果，不估算投标倍数或尾差；长期融资成本仍受约束。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "事实与观察",
+      "summary": "24日Brent期货结算90.80美元（+0.17%），WTI 80.93美元（-0.44%），方向分化。",
+      "paragraphs": [
+        "原油风险溢价未全面消失；运输及库存影响实际投入成本，再经通胀预期与利率传导至非能源企业利润和股市估值。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S08"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。尚未获得新AI融资实际交割或提款的可靠披露，不能用科技价格反弹代替融资事件。",
+      "paragraphs": [
+        "23日信用利差为3.55%，属于信用定价代理；需核实发行人正式文件及承诺、拨付、融资成本的区别。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S07",
+        "S11"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "事实与观察",
+      "summary": "24日中方正式确认贸易延期，随后美国总统签署意向获报道，25日08:19 SGT日本预算批准获报道。",
+      "paragraphs": [
+        "分别保留公告日、报道时点及尚未确认的实施日期；不把意向、内阁批准与最终生效混同。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S11",
+        "S12",
+        "S18",
+        "S19"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "事实与观察",
+      "summary": "24日股市与VIX支持风险溢价修复，但长端利率升至5.04%、芯片限制风险仍在。",
+      "paragraphs": [
+        "25日美国休市；节后需观察成交时长可比的市场广度、科技相对收益及利率变化，避免把假期前价格当作新消息的因果验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S11",
+        "S13"
+      ]
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "NYSE圣诞节休市",
+      "date": "2026-12-25",
+      "et": "2026-12-25 EST（全天）",
+      "sgt": "2026-12-25/26 SGT（美国常规交易时段）",
+      "consensus": "不适用",
+      "previous": "24日提前收盘",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "美国现金市场关闭，假期政策或能源消息无法由当日现金盘直接验证，可能积累到下一交易日。",
+      "first_market": "S&P 500",
+      "bull_interpretation": "外部风险缓和且节后广度延续，风险溢价修复更可信。",
+      "bear_interpretation": "实际政策升级或供应扰动，节后可能出现集中重新定价。",
+      "watch_first": [
+        "保留24日收盘与实际观测时点，不生成25日美国现金盘行情。",
+        "观察假期正式政策披露与可交易市场，节后对照科技相对表现和VIX验证。"
+      ],
+      "sources": [
+        "S13",
+        "S11",
+        "S08"
+      ]
+    },
+    {
+      "event": "NYSE节后完整现金盘恢复",
+      "date": "2026-12-28",
+      "et": "2026-12-28 09:30 EST",
+      "sgt": "2026-12-28 22:30 SGT",
+      "consensus": "不适用",
+      "previous": "24日提前收盘",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "下一完整现金盘用于验证休战、芯片政策和长端利率传导，避免把短交易日成交直接外推。",
+      "first_market": "Nasdaq Composite",
+      "bull_interpretation": "广度改善且长端收益率不继续上升，风险溢价下降可能持续。",
+      "bear_interpretation": "科技相对大盘走弱且VIX上升，提示政策风险重新定价。",
+      "watch_first": [
+        "比较纳指、SOX与标普相对变化，配合正常时长成交判断是否为行业集中冲击。",
+        "检查2Y、10Y及VIX方向；若长端与波动率同步走高则削弱风险修复判断。"
+      ],
+      "sources": [
+        "S13",
+        "S02",
+        "S04",
+        "S11"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "NYSE圣诞节休市",
+    "date": "2026-12-25",
+    "et": "2026-12-25 EST（全天）",
+    "sgt": "2026-12-25/26 SGT（美国常规交易时段）",
+    "consensus": "不适用",
+    "previous": "24日提前收盘",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "美国现金市场关闭，假期政策或能源消息无法由当日现金盘直接验证，可能积累到下一交易日。",
+    "first_market": "S&P 500",
+    "bull_interpretation": "外部风险缓和且节后广度延续，风险溢价修复更可信。",
+    "bear_interpretation": "实际政策升级或供应扰动，节后可能出现集中重新定价。",
+    "watch_first": [
+      "保留24日收盘与实际观测时点，不生成25日美国现金盘行情。",
+      "观察假期正式政策披露与可交易市场，节后对照科技相对表现和VIX验证。"
+    ],
+    "sources": [
+      "S13",
+      "S11",
+      "S08"
+    ]
+  },
+  "top_risks": [
+    {
+      "risk": "芯片限制与关键材料反制",
+      "why_not_fully_priced": "休战正式确认并不保证独立芯片出口规则不变；实际签署、许可条件及反制仍有待核实。",
+      "trigger": "正式签署或出现可核实的出口许可、材料供应限制。",
+      "transmission": "市场准入与成本→现金流预期→科技估值和信用",
+      "first_asset": "SOX",
+      "theme_id": "china_trade_policy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "S09",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "risk": "长端高利率与财政可持续性",
+      "why_not_fully_priced": "美国10Y已达5.04%，日本新预算可能进一步影响期限溢价；股市上涨不能消除长期融资约束。",
+      "trigger": "后续真实利率和财政供给超出市场预期，长端持续上升。",
+      "transmission": "期限溢价→折现率→高久期资产和再融资成本",
+      "first_asset": "US 10Y",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "S04",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "risk": "假期风险累积与能源供应不确定性",
+      "why_not_fully_priced": "美国25日休市，海湾运输风险仍存在；低成交时段风险溢价未必充分反映实际供给。",
+      "trigger": "假期出现经独立核实的运输中断或政策冲击，节后价差扩大。",
+      "transmission": "交易深度下降及供给冲击→风险溢价与通胀→股票及信用价格",
+      "first_asset": "Brent",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
+      "sources": [
+        "S08",
+        "S13",
+        "S15",
+        "S16"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "休战执行保持，芯片签署细节未出现实质供应冲击，假期价格发现受限。",
+      "expected_market_reaction": "美国休市期间无法验证现金盘；节后股市可能震荡，长端高位压制高久期估值。",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "US 10Y"
+      ],
+      "what_confirms_it": "节后成交广度及信用利差没有明显恶化，政策实施维持可预测性。",
+      "what_invalidates_it": "新出口限制或供应冲击引起科技与信用风险溢价同步扩大。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "实际贸易执行平稳，芯片许可保留足够空间，能源价格没有重新上冲。",
+      "expected_market_reaction": "节后风险资产可能继续修复，长端若回落有助于科技及小盘估值。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "VIX"
+      ],
+      "what_confirms_it": "正常交易时长下广度改善且信用利差继续收窄，芯片相对表现不恶化。",
+      "what_invalidates_it": "实际材料限制升级或长端收益率持续上行，令融资成本进一步扩大。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "25%（主观情景权重）",
+      "trigger": "假期出现实际芯片限制升级或能源供应中断，财政利率压力上升。",
+      "expected_market_reaction": "节后科技与信用风险溢价可能走高，VIX及长端收益率同步上升。",
+      "assets_most_sensitive": [
+        "SOX",
+        "VIX",
+        "US 10Y"
+      ],
+      "what_confirms_it": "实际政策或供应冲击获可靠证据，并在节后正常现金盘中体现为相对价格恶化。",
+      "what_invalidates_it": "实际供应稳定，正式规则冲击低于预期且市场广度恢复。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21"
+  ]
+}
