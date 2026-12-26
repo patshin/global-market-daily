@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-25T08:59:35+08:00",
+  "updated_at": "2026-12-26T09:05:00+08:00",
   "entries": [
+    {
+      "schema_version": "1.1.0",
+      "date": "2026-12-26",
+      "thesis": "圣诞休市令跨市场价格发现错位：东京通胀加速与日中股市走弱显示政策及折现率约束仍在，俄乌停火结束又抬升事件风险。节后完整美国现金盘才是检验风险溢价能否持续下降的关键。",
+      "dominant_narrative": "12月25日东京核心CPI同比3.1%，低于3.2%预期但较11月加速；日经收60245.04、上证收3557.74，分别下跌0.61%与0.73%。美国现金盘休市，24日标普7430.93、纳指25187.15及VIX 14.82不是25日新行情；10Y固定期限仍为5.04%。芯片法案签署意向与贸易延期并存，25日晚首轮俄乌停火结束后基辅市长通报再遭袭击。市场主线转为假期后政策、能源和利率风险是否被重新定价，而非用上一交易日美股上涨确认新事件。",
+      "sources_path": "data/sources/2026-12-26.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-26T09:05:00+08:00",
+      "overall_regime": "Event Risk / 假期错位与政策风险",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-26.md",
+      "daily_json_path": "data/daily/2026-12-26.json"
+    },
     {
       "schema_version": "1.1.0",
       "date": "2026-12-25",

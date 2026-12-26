@@ -1,0 +1,1017 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-26",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-26T09:05:00+08:00",
+  "data_cutoff_sgt": "2026-12-26 09:05 SGT",
+  "data_cutoff_et": "2026-12-25 20:05 EST",
+  "sources_path": "data/sources/2026-12-26.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-26T09:00:00+08:00",
+    "started_at_sgt": "2026-12-26T09:03:16+08:00",
+    "research_cutoff_sgt": "2026-12-26T09:05:00+08:00",
+    "mode": "morning",
+    "note": "独立复核12月25日亚洲现金盘、东京通胀、停火结束及25日美国休市。"
+  },
+  "comparison_basis": "美国股票及VIX、国债均为24日对23日和17日；日本、中国现金盘为25日对24日和18日；信用利差为23日对22日和16日。期货24日结算，五日前同合约未可靠核实；不填造25日美国收盘。",
+  "thesis": "圣诞休市令跨市场价格发现错位：东京通胀加速与日中股市走弱显示政策及折现率约束仍在，俄乌停火结束又抬升事件风险。节后完整美国现金盘才是检验风险溢价能否持续下降的关键。",
+  "dominant_narrative": "12月25日东京核心CPI同比3.1%，低于3.2%预期但较11月加速；日经收60245.04、上证收3557.74，分别下跌0.61%与0.73%。美国现金盘休市，24日标普7430.93、纳指25187.15及VIX 14.82不是25日新行情；10Y固定期限仍为5.04%。芯片法案签署意向与贸易延期并存，25日晚首轮俄乌停火结束后基辅市长通报再遭袭击。市场主线转为假期后政策、能源和利率风险是否被重新定价，而非用上一交易日美股上涨确认新事件。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "→ 美国消费韧性延续",
+      "yesterday": "→ 实际消费韧性延续",
+      "change_reason": "没有新的美国实际消费发布，亚洲股价回落不构成实体需求统计。",
+      "evidence": "BEA 23日发布11月实际PCE环比+0.3%，10月修订为-0.1%；加拿大10月GDP环比+0.2%。",
+      "sources": [
+        "S23",
+        "S24",
+        "S27"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↑ 东京基础通胀加速",
+      "yesterday": "↕ 油价分化、核心仍高",
+      "change_reason": "东京价格加速提高日银持续紧缩的依据，虽低于预期但仍超过目标。",
+      "evidence": "12月东京核心CPI同比3.1%（预期3.2%）；前值Reuters为2.9%、Bloomberg修订口径2.8%；剔除生鲜及能源为2.6%。",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↑ 日银紧缩约束增强",
+      "yesterday": "↕ 短降长升、曲线陡化",
+      "change_reason": "东京通胀使日银进一步加息风险保持高位；美国假期无新曲线，方向仅指政策压力。",
+      "evidence": "25日东京核心CPI 3.1%；Reuters报道日银政策利率1.5%；24日美国2Y 4.85%、10Y 5.04%，25日休市。",
+      "sources": [
+        "S03",
+        "S09",
+        "S10",
+        "S26"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↓ 亚洲科技政策代理走弱",
+      "yesterday": "↕ 芯片分化与政策风险",
+      "change_reason": "芯片限制签署意向未解除，亚洲股市回落提供风险偏好代理而非实际EPS下调。",
+      "evidence": "25日日经60245.04（-0.61%）、上证3557.74（-0.73%）；Reuters与AP仍描述签署意向，未确认生效。",
+      "sources": [
+        "S06",
+        "S07",
+        "S14",
+        "S15",
+        "S27"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↕ 假期流动性与信用分化",
+      "yesterday": "↕ 波动下降、假期缩量",
+      "change_reason": "美国休市导致无法验证当日风险溢价，信用此前收窄不等于实际资金流。",
+      "evidence": "24日VIX 14.82对23日15.68；23日高收益OAS 3.55%对22日3.58%；25日美国休市。",
+      "sources": [
+        "S04",
+        "S05",
+        "S25",
+        "S26",
+        "S30"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↑ 停火结束、执行风险上升",
+      "yesterday": "↕ 局部停火、运输风险仍存",
+      "change_reason": "阶段性停火并未延续为连续协议；俄方炼厂新产能声明不能抵消冲突升级的不确定性。",
+      "evidence": "Reuters报道25日21:01 UTC首轮停火结束后基辅市长通报再遭袭击；AP此前证实停火结束安排和相互指责。",
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "→ 美国消费韧性延续",
+      "evidence": "BEA 23日发布11月实际PCE环比+0.3%，10月修订为-0.1%；加拿大10月GDP环比+0.2%。",
+      "sources": [
+        "S23",
+        "S24",
+        "S27"
+      ]
+    },
+    "inflation": {
+      "state": "↑ 东京基础通胀加速",
+      "evidence": "12月东京核心CPI同比3.1%（预期3.2%）；前值Reuters为2.9%、Bloomberg修订口径2.8%；剔除生鲜及能源为2.6%。",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "rates": {
+      "state": "↑ 日银紧缩约束增强",
+      "evidence": "25日东京核心CPI 3.1%；Reuters报道日银政策利率1.5%；24日美国2Y 4.85%、10Y 5.04%，25日休市。",
+      "sources": [
+        "S03",
+        "S09",
+        "S10",
+        "S26"
+      ]
+    },
+    "earnings": {
+      "state": "↓ 亚洲科技政策代理走弱",
+      "evidence": "25日日经60245.04（-0.61%）、上证3557.74（-0.73%）；Reuters与AP仍描述签署意向，未确认生效。",
+      "sources": [
+        "S06",
+        "S07",
+        "S14",
+        "S15",
+        "S27"
+      ]
+    },
+    "liquidity": {
+      "state": "↕ 假期流动性与信用分化",
+      "evidence": "24日VIX 14.82对23日15.68；23日高收益OAS 3.55%对22日3.58%；25日美国休市。",
+      "sources": [
+        "S04",
+        "S05",
+        "S25",
+        "S26",
+        "S30"
+      ]
+    },
+    "geopolitics": {
+      "state": "↑ 停火结束、执行风险上升",
+      "evidence": "Reuters报道25日21:01 UTC首轮停火结束后基辅市长通报再遭袭击；AP此前证实停火结束安排和相互指责。",
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    "overall": {
+      "state": "Event Risk / 假期错位与政策风险",
+      "evidence": "25日日经、上证收跌，欧美美国现金盘休市，停火结束后冲突通报尚未获美国现金盘验证；不以24日风险偏好代替当前状态。",
+      "sources": [
+        "S06",
+        "S07",
+        "S17",
+        "S26",
+        "S27"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7430.93",
+      "change_1d": "+0.71%",
+      "change_5d": "+3.26%",
+      "signal": "前一交易日上涨",
+      "driver": "贸易期限确认与假期前风险偏好修复；不能验证25日新增政策事件",
+      "status": "24日13:00 EST现金盘收盘；25日圣诞休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S16",
+        "S26"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "25187.15",
+      "change_1d": "+0.63%",
+      "change_5d": "+3.14%",
+      "signal": "前一交易日上涨",
+      "driver": "贸易期限确认与假期前风险偏好修复；不能验证25日新增政策事件",
+      "status": "24日13:00 EST现金盘收盘；25日圣诞休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S16",
+        "S26"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50539.15",
+      "change_1d": "+0.86%",
+      "change_5d": "+3.20%",
+      "signal": "前一交易日上涨",
+      "driver": "贸易期限确认与假期前风险偏好修复；不能验证25日新增政策事件",
+      "status": "24日13:00 EST现金盘收盘；25日圣诞休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S16",
+        "S26"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2701.40",
+      "change_1d": "+0.47%",
+      "change_5d": "+1.26%",
+      "signal": "前一交易日上涨",
+      "driver": "贸易期限确认与假期前风险偏好修复；不能验证25日新增政策事件",
+      "status": "24日13:00 EST现金盘收盘；25日圣诞休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S16",
+        "S26"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "14.82",
+      "change_1d": "-5.48%",
+      "change_5d": "-27.28%",
+      "signal": "前一交易日回落",
+      "driver": "期权隐含波动下降，假期新事件尚无美国交易验证",
+      "status": "24日13:15 EST行情收盘，非FRED更新时刻",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S05",
+        "S26"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "固定期限曲线",
+      "driver": "长端资金成本仍高；短端与长端方向不完全一致",
+      "status": "美国财政部24日固定期限估计，非个券成交；25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S30"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.86%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "固定期限曲线",
+      "driver": "长端资金成本仍高；短端与长端方向不完全一致",
+      "status": "美国财政部24日固定期限估计，非个券成交；25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S30"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.04%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "固定期限曲线",
+      "driver": "长端资金成本仍高；短端与长端方向不完全一致",
+      "status": "美国财政部24日固定期限估计，非个券成交；25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S30"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.43%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "固定期限曲线",
+      "driver": "长端资金成本仍高；短端与长端方向不完全一致",
+      "status": "美国财政部24日固定期限估计，非个券成交；25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S30"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "+19bp",
+      "change_1d": "+2bp",
+      "change_5d": "+1bp",
+      "signal": "曲线陡化",
+      "driver": "长端微升、短端微降，期限溢价仍需独立测量",
+      "status": "24日10Y减2Y固定期限，同口径23日17bp、17日18bp",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 10s30s",
+      "level": "+39bp",
+      "change_1d": "0bp",
+      "change_5d": "0bp",
+      "signal": "长端利差持平",
+      "driver": "远端利率仍高，利差未扩大不等于融资成本下降",
+      "status": "24日30Y减10Y固定期限，同口径23日及17日39bp",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "Nikkei 225",
+      "level": "60245.04",
+      "change_1d": "-0.61%",
+      "change_5d": "-0.39%",
+      "signal": "下跌",
+      "driver": "科技及政策风险与东京通胀压力并存，非单一因果",
+      "status": "25日15:30 JST官方指数收盘",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S06",
+        "S09",
+        "S27"
+      ]
+    },
+    {
+      "asset": "Shanghai Composite",
+      "level": "3557.74",
+      "change_1d": "-0.72%",
+      "change_5d": "-1.71%",
+      "signal": "下跌",
+      "driver": "假期亚洲风险偏好偏弱，出口政策不确定性仍在",
+      "status": "25日15:00 SGT现金盘收盘；采用两位小数历史行情",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S07",
+        "S08",
+        "S27"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "90.80 USD/bbl",
+      "change_1d": "+0.17%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "前一交易日微升",
+      "driver": "供应风险与需求担忧相互制衡；俄方新装置尚无产量确认",
+      "status": "24日期货结算，25日休市；未确认同合约五日前基准",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S22",
+        "S30"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "80.93 USD/bbl",
+      "change_1d": "-0.44%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "前一交易日微降",
+      "driver": "美国库存与供应担忧共同影响期货风险溢价",
+      "status": "24日期货结算，25日休市；未确认同合约五日前基准",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S22",
+        "S30"
+      ]
+    },
+    {
+      "asset": "US HY OAS",
+      "level": "3.55%",
+      "change_1d": "-3bp",
+      "change_5d": "-34bp",
+      "signal": "信用利差收窄",
+      "driver": "信用风险定价代理改善，不能代表25日融资流量",
+      "status": "ICE BofA/FRED 23日观察，22日3.58%、16日3.89%",
+      "as_of": "2026-12-23",
+      "sources": [
+        "S25"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "日本预算获内阁批准报道，但25日现金盘反应待确认。",
+      "today": "东京核心CPI同比3.1%，日经收跌0.61%，财务省公布国债费用预算。",
+      "why": "通胀和融资成本同时构成约束，财政扩张不宜直接解释为风险资产利好。",
+      "sources": [
+        "S06",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "yesterday": "贸易延期已确认，芯片签署意向尚未形成正式规则。",
+      "today": "25日上证收跌0.73%，Reuters进一步确认总统意向及决定期限；未核实正式签署。",
+      "why": "市场准入风险仍存在，亚洲实际收盘与上一日美国上涨不可直接拼接为同日确认。",
+      "sources": [
+        "S07",
+        "S08",
+        "S14",
+        "S15",
+        "S16",
+        "S27"
+      ]
+    },
+    {
+      "yesterday": "首轮假期停火仍在，执行争议未解除。",
+      "today": "首轮停火于25日21:01 UTC结束后，基辅市长通报再遭袭击，后续停火仍为计划。",
+      "why": "事件风险在美国休市中累积，能源与欧洲风险资产需节后交易验证。",
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S26"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "东京通胀再加速｜日银政策与全球折现率",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-24 EST（东京25日公布）",
+      "event_time_sgt": "2026-12-25 SGT（统计发布日）",
+      "importance": "★★★★★",
+      "direction": "偏空",
+      "what_happened": "东京12月核心CPI同比3.1%，低于3.2%预期，但较11月加速；Reuters列前值2.9%，Bloomberg报道修订为2.8%，两者口径存在差异。剔除生鲜及能源价格涨幅2.6%。",
+      "what_changed": "昨日关注日本财政预算，此次东京通胀提供新的货币政策约束，25日日经实际收盘下跌0.61%，不能单独归因于通胀。",
+      "why_it_matters": "通胀持续高于目标令日银继续正常化的风险维持，日元融资与日债期限溢价可能传导至跨境高久期资产，但弱于预期限制单向推断。",
+      "transmission": "东京通胀→日银政策路径→日元融资及日债期限溢价→全球高久期估值",
+      "affected_assets": [
+        "Nikkei 225",
+        "USDJPY",
+        "US 10Y"
+      ],
+      "confirmation": "28日核查日银意见摘要并比较日元、日债及科技相对价格，确认市场是否实际提高紧缩预期。",
+      "invalidation": "若意见摘要显示政策更依赖数据且日债收益率未上升，或后续通胀连续降温，则降低进一步紧缩的情景权重。",
+      "theme_id": "inflation_rates",
+      "sources": [
+        "S06",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "日中圣诞现金盘走弱｜芯片限制仍待落地",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-25 EST（亚洲收盘对应当日凌晨）",
+      "event_time_sgt": "2026-12-25 15:00 SGT（上证收盘）",
+      "importance": "★★★★★",
+      "direction": "偏空",
+      "what_happened": "日经收60245.04，下跌0.61%；上证收3557.74，下跌0.73%。Reuters与AP确认美国总统表示将签署芯片管制法案，但截至本次检索未确认正式签署和实施规则。",
+      "what_changed": "上一日美国股市上涨主要反映已知贸易安排和风险偏好；25日亚洲现金盘转弱提供新的区域市场观察，欧美休市造成验证断点。",
+      "why_it_matters": "若限制提高实际合规成本或缩小可服务市场，科技盈利及设备供应链估值可能承压；贸易延期虽缓解关税风险，却不保证出口许可不变。",
+      "transmission": "市场准入与合规→订单及供应链成本→盈利风险溢价→区域科技与美股估值",
+      "affected_assets": [
+        "Shanghai Composite",
+        "Nikkei 225",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "confirmation": "核查正式法律文本、许可及公司披露，再比较28日纳指相对标普表现与VIX，判断是否发生集中重新定价。",
+      "invalidation": "若签署后的许可空间充分、企业明确订单无实质冲击且节后科技相对收益及信用改善，则削弱政策下行判断。",
+      "theme_id": "china_trade_policy",
+      "sources": [
+        "S06",
+        "S07",
+        "S08",
+        "S14",
+        "S15",
+        "S16",
+        "S27"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "首轮俄乌停火结束｜假期地缘风险回升",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-25 EST（停火结束后报道）",
+      "event_time_sgt": "2026-12-26 05:01 SGT（停火结束）",
+      "importance": "★★★★★",
+      "direction": "偏空",
+      "what_happened": "Reuters报道首轮48小时圣诞停火于25日21:01 UTC结束，随后基辅市长通报再遭袭击；AP此前确认停火执行争议及另外两次阶段性停火计划。尚不能确认持续停火达成。",
+      "what_changed": "昨日停火尚在执行阶段，今日首轮已经结束且出现恢复冲突的通报。俄方另称炼厂新设备投运，未披露可核实新增供应量。",
+      "why_it_matters": "欧洲能源与保险风险可能重新计价；是否传导至油价和美国长端利率取决于实际运输和库存，而不是单凭冲突新闻推定供应减少。",
+      "transmission": "冲突与运输风险→能源保险及交付成本→通胀预期→债券与股票风险溢价",
+      "affected_assets": [
+        "Brent",
+        "US 10Y",
+        "VIX"
+      ],
+      "confirmation": "跟踪官方停火执行与实际能源装运，再用下一同合约结算、欧洲风险资产及信用价格核对传导是否出现。",
+      "invalidation": "若后续出现可核实连续停火、实际运输稳定且能源风险溢价未扩大，则下调冲突向全球资产传导的判断。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S26"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "事实与观察",
+      "summary": "东京通胀、日中股价及停火结束是本轮三项主要催化，欧美假期休市造成跨市场验证错位。",
+      "paragraphs": [
+        "日本及中国已完成25日现金交易，美国仍保留24日观测；任何新增地缘或政策消息不能由旧美国价格证明。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S07",
+        "S09",
+        "S14",
+        "S17",
+        "S26"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实25日大型公司正式业绩发布或未来72小时重大财报具体时间。",
+      "paragraphs": [
+        "芯片政策和亚洲股价只是盈利风险代理，不是公司指引或一致预期EPS修正；待正式财报及公司披露验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S14",
+        "S15",
+        "S27"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "事实与观察",
+      "summary": "美国最新BEA数据仍为23日发布11月实际PCE环比+0.3%，核心PCE同比3.4%。",
+      "paragraphs": [
+        "名义支出环比0.4%、实际支出0.3%，物价环比0.1%；25日无新的美国现金盘或可核实同口径消费数据。"
+      ],
+      "tables": [],
+      "sources": [
+        "S23",
+        "S26"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "事实与观察",
+      "summary": "东京核心CPI同比3.1%，剔除生鲜和能源为2.6%，日银28日将发布12月会议意见摘要。",
+      "paragraphs": [
+        "预期3.2%与实际3.1%形成负预期差，但较前期加速，需区分加息方向与单次数据惊喜；日本政策利率据Reuters为1.5%。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S10",
+        "S13"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "事实与观察",
+      "summary": "首轮圣诞停火结束后再有冲突通报，欧洲此前要求持续停火和核验安排，尚未证实达成。",
+      "paragraphs": [
+        "AP和Reuters的报道支持停火执行不稳，双方指责不能全部独立确认；俄罗斯炼厂投运声明未提供新增产量。"
+      ],
+      "tables": [],
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "事实与观察",
+      "summary": "中国贸易延期与芯片摩擦并存，日本内阁预算批准；欧洲倡议持续停火，加拿大10月GDP环比+0.2%。",
+      "paragraphs": [
+        "日本预算案151.7万亿日元、新债39.5万亿，尚非国会通过；加拿大商品行业+1.2%、服务业-0.2%，不是全面需求修复。商务部明确延期至2027年7月10日。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S12",
+        "S14",
+        "S16",
+        "S19",
+        "S24"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。没有核实25日新增主要指数供应商正式调样公告或被动资金执行记录。",
+      "paragraphs": [
+        "节后若有调仓，必须将指数公告、执行时点与实际基金数据分开，不用节日期间股价代替被动资金证明。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S07",
+        "S26"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "事实与观察",
+      "summary": "美国25日休市，23日高收益OAS为3.55%；亚洲25日现金盘实际下跌，不能据此量化资金流向。",
+      "paragraphs": [
+        "信用利差仅为风险定价代理，假期和不同市场的成交时点不一致；未核实真实跨境资金净流。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07",
+        "S25",
+        "S26",
+        "S30"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实25日主要美国ETF一级市场申赎或亚洲基金份额变化。",
+      "paragraphs": [
+        "美国休市不产生常规交易日ETF收盘，无法由24日价格反推25日净流入；需等基金份额独立披露。"
+      ],
+      "tables": [],
+      "sources": [
+        "S26",
+        "S27"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "事实与观察",
+      "summary": "VIX 24日行情收14.82，25日美国期权市场休市，较23日15.68下降5.48%。",
+      "paragraphs": [
+        "上一观测反映当时风险溢价，而不是周末地缘事件的实时反应；没有证据支持Gamma、0DTE或做市商对冲推断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S05",
+        "S26"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "事实与观察",
+      "summary": "24日美国2Y 4.85%、5Y 4.86%、10Y 5.04%、30Y 5.43%；25日无新现金交易。",
+      "paragraphs": [
+        "固定期限曲线2s10s为19bp，较23日陡化2bp。未核实新的完整拍卖结果，不填WI、尾差、投标倍数及分配。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S26",
+        "S30"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "事实与观察",
+      "summary": "24日Brent期货90.80美元、WTI 80.93美元；25日主要交易所休市。俄罗斯称部分炼厂新装置投运。",
+      "paragraphs": [
+        "FRED Brent现货最新22日93.05美元，不能与期货混用。炼厂声明需要实际加工和出口验证，能源成本经通胀预期及折现率传导。"
+      ],
+      "tables": [],
+      "sources": [
+        "S20",
+        "S21",
+        "S22",
+        "S28",
+        "S30"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。没有核实25日AI数据中心融资实际交割或大型发行人新融资承诺。",
+      "paragraphs": [
+        "信用利差23日3.55%为融资定价代理，不是承诺额、实付金额或新增发债；需以发行人或监管正式文件确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S25",
+        "S26"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "事实与观察",
+      "summary": "过去24小时内日中现金盘收跌、俄罗斯炼厂装置投运声明以及首轮俄乌停火结束后冲突通报。",
+      "paragraphs": [
+        "分别记录25日亚洲收盘、俄方25日政府会议报道、26日05:01 SGT停火结束；芯片签署意向来自24日，不作新签署。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S07",
+        "S14",
+        "S17",
+        "S18",
+        "S20",
+        "S21"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "事实与观察",
+      "summary": "日中股市转弱与东京通胀加速、政策风险和假期交易错位并存，当前整体定义为Event Risk。",
+      "paragraphs": [
+        "28日先看日银意见摘要及日元、日债，再检查美国完整现金盘的科技相对收益、波动与信用；不能用24日行情证明之后事件的因果。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S07",
+        "S09",
+        "S13",
+        "S17",
+        "S26",
+        "S30"
+      ]
+    }
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "日银12月会议意见摘要",
+      "date": "2026-12-28",
+      "et": "2026-12-27 18:50 EST",
+      "sgt": "2026-12-28 07:50 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "12月政策利率据Reuters为1.5%",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "东京通胀加速后，摘要可说明委员对实际利率与政策正常化的看法，不是新利率决定。",
+      "first_market": "USDJPY",
+      "bull_interpretation": "若紧缩措辞温和且日债收益率不升，高久期估值压力可能缓和。",
+      "bear_interpretation": "若委员更关注通胀持续性，日元融资成本和全球债券配置风险可能重新计价。",
+      "watch_first": [
+        "观察日元及日本国债长端是否同向重定价，区分政策措辞与假期流动性。",
+        "比较日经科技与宽基指数表现，若利率上行且科技相对落后才支持估值传导。"
+      ],
+      "sources": [
+        "S09",
+        "S10",
+        "S13"
+      ]
+    },
+    {
+      "event": "NYSE节后完整现金盘恢复",
+      "date": "2026-12-28",
+      "et": "2026-12-28 09:30 EST",
+      "sgt": "2026-12-28 22:30 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "24日提前收盘、25日休市",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "完整交易时段恢复后才能验证假期积累的政策、能源与风险溢价信息。",
+      "first_market": "Nasdaq Composite",
+      "bull_interpretation": "若市场广度改善且VIX不升，政策冲击可能有限。",
+      "bear_interpretation": "若科技相对走弱且VIX和信用利差扩大，市场或重估盈利尾部风险。",
+      "watch_first": [
+        "比较纳指与标普及芯片板块相对收益，结合正常时长的市场广度。",
+        "观察VIX、2Y和10Y同步变化，不能将旧曲线误作节后价格。"
+      ],
+      "sources": [
+        "S14",
+        "S17",
+        "S26",
+        "S30"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "日银12月会议意见摘要",
+    "date": "2026-12-28",
+    "et": "2026-12-27 18:50 EST",
+    "sgt": "2026-12-28 07:50 SGT",
+    "consensus": "尚无法可靠确认",
+    "previous": "12月政策利率据Reuters为1.5%",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "东京通胀加速后，摘要可说明委员对实际利率与政策正常化的看法，不是新利率决定。",
+    "first_market": "USDJPY",
+    "bull_interpretation": "若紧缩措辞温和且日债收益率不升，高久期估值压力可能缓和。",
+    "bear_interpretation": "若委员更关注通胀持续性，日元融资成本和全球债券配置风险可能重新计价。",
+    "watch_first": [
+      "观察日元及日本国债长端是否同向重定价，区分政策措辞与假期流动性。",
+      "比较日经科技与宽基指数表现，若利率上行且科技相对落后才支持估值传导。"
+    ],
+    "sources": [
+      "S09",
+      "S10",
+      "S13"
+    ]
+  },
+  "top_risks": [
+    {
+      "risk": "日银紧缩与全球高久期估值",
+      "why_not_fully_priced": "东京通胀超过目标，日银摘要尚未公布；美国长端在假期无新交易确认。",
+      "trigger": "28日摘要措辞更鹰派且日债及日元明显重新定价。",
+      "transmission": "融资利率→期限溢价及折现率→高久期股票",
+      "first_asset": "Nikkei 225",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-26",
+      "sources": [
+        "S03",
+        "S09",
+        "S10",
+        "S13"
+      ]
+    },
+    {
+      "risk": "芯片限制签署与反制风险",
+      "why_not_fully_priced": "中美经贸延期没有排除独立芯片出口规则，正式签署和许可条件仍未确认。",
+      "trigger": "出现正式签署文本、许可收紧或可核实反制。",
+      "transmission": "市场准入→营收及成本→盈利与信用风险溢价",
+      "first_asset": "Nasdaq Composite",
+      "theme_id": "china_trade_policy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-26",
+      "sources": [
+        "S14",
+        "S15",
+        "S16",
+        "S27"
+      ]
+    },
+    {
+      "risk": "停火结束与能源供应尾部风险",
+      "why_not_fully_priced": "首轮停火结束且存在恢复冲突的通报，欧美休市未完整反映新增消息。",
+      "trigger": "实际运输、炼厂或出口受阻，且同合约油价出现风险溢价。",
+      "transmission": "供应及保险成本→能源通胀→利率及风险资产",
+      "first_asset": "Brent",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "sources": [
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S26"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "周末政策无实际升级，停火结束风险未转化为能源供应中断。",
+      "expected_market_reaction": "节后价格发现恢复，股市可能分化，长端利率约束科技估值。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "US 10Y",
+        "Nikkei 225"
+      ],
+      "what_confirms_it": "日银摘要无明显新紧缩冲击，科技及信用未同步恶化。",
+      "what_invalidates_it": "实际出口限制或能源交付中断引发集中重新定价。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "20%（主观情景权重）",
+      "trigger": "政策措辞温和、贸易执行平稳，能源运输保持稳定。",
+      "expected_market_reaction": "风险溢价可能回落，科技相对收益改善且波动回落。",
+      "assets_most_sensitive": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "what_confirms_it": "完整现金盘广度和信用同时改善，长端利率没有显著上升。",
+      "what_invalidates_it": "日银紧缩或正式芯片限制导致科技相对走弱。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "30%（主观情景权重）",
+      "trigger": "芯片限制实质升级或冲突影响供应，日银利率预期同时走高。",
+      "expected_market_reaction": "高久期股票及信用可能承压，波动率与能源风险溢价可能扩大。",
+      "assets_most_sensitive": [
+        "VIX",
+        "Brent",
+        "US 10Y"
+      ],
+      "what_confirms_it": "实际政策或运输变化获可靠确认，随后风险资产与信用同步走弱。",
+      "what_invalidates_it": "实际供应稳定、政策许可冲击较低且节后广度恢复。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30"
+  ]
+}
