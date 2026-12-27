@@ -1,0 +1,1008 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-27",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-27T09:03:45+08:00",
+  "data_cutoff_sgt": "2026-12-27 09:03 SGT",
+  "data_cutoff_et": "2026-12-26 20:03 EST",
+  "sources_path": "data/sources/2026-12-27.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-27T09:00:00+08:00",
+    "started_at_sgt": "2026-12-27T09:01:41+08:00",
+    "research_cutoff_sgt": "2026-12-27T09:03:45+08:00",
+    "mode": "morning",
+    "note": "北京时间周日早晨独立复核；9:30工业经济效益尚未公布；欧美现金盘没有新收盘。"
+  },
+  "comparison_basis": "与12月26日正式晨报对比；美国股指、VIX与固定期限国债为24日对23日及17日，日本和中国股指为25日对24日及18日。广义美元指数、信用利差及Brent现货保留真实最新观测日；没有周末现金盘价格。Brent现货五日前未充分复核，不使用期货代替。",
+  "thesis": "周末的新增信息集中在能源供应尾部风险，而不是已经发生的价格上涨。伊拉克警戒升级与欧洲俄气过渡期结束可能改变能源风险溢价，中国工业利润和日银意见摘要将先后检验盈利与折现率约束。",
+  "dominant_narrative": "伊拉克26日宣布全国安全力量提高警戒，尚未确认石油出口中断；Bloomberg报道俄罗斯LNG船货争取在2027年1月1日禁令适用前抵欧，欧盟法规确认既有长期合同的过渡期届满。俄乌首轮假日停火结束后公共设施受损已获交叉报道。美国25日休市，24日标普7430.93、纳指25187.15、VIX 14.82仅为事件前基线；25日日经及上证分别跌0.61%和0.73%。北京时间27日9:30工业经济效益、28日7:50日银意见摘要尚未公布，节后须区分真实盈利变化、能源交付和高利率约束。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "→ 消费基线未变、工业利润待公布",
+      "yesterday": "→ 美国消费韧性延续",
+      "change_reason": "今日没有已核实的新增实体需求读数，工业利润属于稍后发布的统计，不能提前推断其方向。",
+      "evidence": "BEA 23日公布11月名义个人消费支出环比+0.4%、储蓄率4.2%；国家统计局27日9:30计划发布工业经济效益。",
+      "sources": [
+        "S19",
+        "S20",
+        "S25"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "→ 已公布通胀仍偏高",
+      "yesterday": "↑ 东京基础通胀加速",
+      "change_reason": "周末能源供应风险加大，但未出现新的实际成交价格或消费者价格指数，不能将情景风险当作通胀实绩。",
+      "evidence": "东京12月核心CPI同比3.1%，修订前值2.8%、预期3.2%；欧洲俄LNG长期合同过渡期于2027年1月1日结束。",
+      "sources": [
+        "S15",
+        "S16",
+        "S23",
+        "S24"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "→ 高折现率约束未解除",
+      "yesterday": "↑ 日银紧缩约束增强",
+      "change_reason": "没有新增美国固定期限收益率；日银意见摘要将在周一公布，日债与汇率的实际反应仍待观察。",
+      "evidence": "美国财政部24日2Y 4.85%、10Y 5.04%；日银28日8:50 JST发布12月会议意见摘要，尚非新利率决议。",
+      "sources": [
+        "S03",
+        "S22",
+        "S23"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "→ 盈利修正暂未获新证据",
+      "yesterday": "↓ 亚洲科技政策代理走弱",
+      "change_reason": "工业利润尚未发布，芯片法案仍需正式文本；股价和政策只是盈利风险代理，不是分析师EPS修订。",
+      "evidence": "国家统计局11月27日公布1—10月规上工业利润同比+16.0%；上证25日-0.73%；未核实新的公司业绩或一致预期。",
+      "sources": [
+        "S06",
+        "S19",
+        "S21",
+        "S28"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "→ 最新信用与波动基线未变",
+      "yesterday": "↕ 假期流动性与信用分化",
+      "change_reason": "周末没有新的美国现金盘或正式信用价差，不能把节前风险偏好当作当前资金流。",
+      "evidence": "24日VIX 14.82（23日15.68）；23日HY OAS 3.55%（22日3.58%）；25日美国现金盘休市。",
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↑ 伊拉克警戒及能源交付风险",
+      "yesterday": "↑ 停火结束、执行风险上升",
+      "change_reason": "伊拉克安全警戒增加中东能源供给风险，欧洲LNG过渡期临近及乌克兰设施受损使事件风险分布扩大，但供应中断尚无证据。",
+      "evidence": "Reuters与Anadolu均确认伊拉克26日提高全国警戒；Bloomberg 26日报道LNG船运安排；欧盟长期合同禁令2027年1月1日起适用。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S18"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "→ 消费基线未变、工业利润待公布",
+      "evidence": "BEA 23日公布11月名义个人消费支出环比+0.4%、储蓄率4.2%；国家统计局27日9:30计划发布工业经济效益。",
+      "sources": [
+        "S19",
+        "S20",
+        "S25"
+      ]
+    },
+    "inflation": {
+      "state": "→ 已公布通胀仍偏高",
+      "evidence": "东京12月核心CPI同比3.1%，修订前值2.8%、预期3.2%；欧洲俄LNG长期合同过渡期于2027年1月1日结束。",
+      "sources": [
+        "S15",
+        "S16",
+        "S23",
+        "S24"
+      ]
+    },
+    "rates": {
+      "state": "→ 高折现率约束未解除",
+      "evidence": "美国财政部24日2Y 4.85%、10Y 5.04%；日银28日8:50 JST发布12月会议意见摘要，尚非新利率决议。",
+      "sources": [
+        "S03",
+        "S22",
+        "S23"
+      ]
+    },
+    "earnings": {
+      "state": "→ 盈利修正暂未获新证据",
+      "evidence": "国家统计局11月27日公布1—10月规上工业利润同比+16.0%；上证25日-0.73%；未核实新的公司业绩或一致预期。",
+      "sources": [
+        "S06",
+        "S19",
+        "S21",
+        "S28"
+      ]
+    },
+    "liquidity": {
+      "state": "→ 最新信用与波动基线未变",
+      "evidence": "24日VIX 14.82（23日15.68）；23日HY OAS 3.55%（22日3.58%）；25日美国现金盘休市。",
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "geopolitics": {
+      "state": "↑ 伊拉克警戒及能源交付风险",
+      "evidence": "Reuters与Anadolu均确认伊拉克26日提高全国警戒；Bloomberg 26日报道LNG船运安排；欧盟长期合同禁令2027年1月1日起适用。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S17",
+        "S18"
+      ]
+    },
+    "overall": {
+      "state": "Event Risk / 周末能源尾部风险与节后数据验证",
+      "evidence": "伊拉克警戒升级与LNG过渡期临近为周末事件；美国24日现金盘与亚洲25日收盘早于新增报道，不能用于验证其资产价格影响。",
+      "sources": [
+        "S10",
+        "S11",
+        "S12",
+        "S14",
+        "S15"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7430.93",
+      "change_1d": "+0.71%",
+      "change_5d": "+3.26%",
+      "signal": "节前上涨、周末待验证",
+      "driver": "节前经贸延期与风险偏好修复；周末新增能源事件不在该次收盘信息集中。",
+      "status": "12月24日13:00 EST缩短现金盘收盘，25日圣诞休市，26—27日周末",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S10",
+        "S30"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "25187.15",
+      "change_1d": "+0.63%",
+      "change_5d": "+3.14%",
+      "signal": "节前上涨、周末待验证",
+      "driver": "节前经贸延期与风险偏好修复；周末新增能源事件不在该次收盘信息集中。",
+      "status": "12月24日13:00 EST缩短现金盘收盘，25日圣诞休市，26—27日周末",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S10",
+        "S30"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50539.15",
+      "change_1d": "+0.86%",
+      "change_5d": "+3.20%",
+      "signal": "节前上涨、周末待验证",
+      "driver": "节前经贸延期与风险偏好修复；周末新增能源事件不在该次收盘信息集中。",
+      "status": "12月24日13:00 EST缩短现金盘收盘，25日圣诞休市，26—27日周末",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S10",
+        "S30"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2701.40",
+      "change_1d": "+0.47%",
+      "change_5d": "+1.26%",
+      "signal": "节前上涨、周末待验证",
+      "driver": "节前经贸延期与风险偏好修复；周末新增能源事件不在该次收盘信息集中。",
+      "status": "12月24日13:00 EST缩短现金盘收盘，25日圣诞休市，26—27日周末",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S10",
+        "S30"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "14.82",
+      "change_1d": "-5.48%",
+      "change_5d": "-27.28%",
+      "signal": "节前隐波下降",
+      "driver": "假期前隐含波动回落，不代表周末警戒升级已经被消化。",
+      "status": "12月24日13:15 EST Cboe行情收盘，非FRED发布时间",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "节前固定期限收益率",
+      "driver": "短端略降而长端维持高位，能源供给风险可能改变后续通胀与期限溢价预期。",
+      "status": "美国财政部24日固定期限收益率估计，非单券实时成交",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.86%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "节前固定期限收益率",
+      "driver": "短端略降而长端维持高位，能源供给风险可能改变后续通胀与期限溢价预期。",
+      "status": "美国财政部24日固定期限收益率估计，非单券实时成交",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.04%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "节前固定期限收益率",
+      "driver": "短端略降而长端维持高位，能源供给风险可能改变后续通胀与期限溢价预期。",
+      "status": "美国财政部24日固定期限收益率估计，非单券实时成交",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.43%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "节前固定期限收益率",
+      "driver": "短端略降而长端维持高位，能源供给风险可能改变后续通胀与期限溢价预期。",
+      "status": "美国财政部24日固定期限收益率估计，非单券实时成交",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "+19bp",
+      "change_1d": "+2bp",
+      "change_5d": "+1bp",
+      "signal": "曲线节前陡化",
+      "driver": "长端相对短端偏高，不能仅凭利差归因于期限溢价。",
+      "status": "24日10Y减2Y固定期限，23日17bp、17日18bp",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "US 10s30s",
+      "level": "+39bp",
+      "change_1d": "0bp",
+      "change_5d": "0bp",
+      "signal": "远端曲线持平",
+      "driver": "长期借款成本仍处高位，利差不变不代表融资约束解除。",
+      "status": "24日30Y减10Y固定期限；23日、17日均39bp",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03"
+      ]
+    },
+    {
+      "asset": "Nikkei 225",
+      "level": "60245.04",
+      "change_1d": "-0.61%",
+      "change_5d": "-0.39%",
+      "signal": "亚洲节前下跌",
+      "driver": "东京通胀与科技政策不确定性提供背景，不作单因果归因。",
+      "status": "25日日本现金盘官方收盘",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S05",
+        "S23",
+        "S24"
+      ]
+    },
+    {
+      "asset": "Shanghai Composite",
+      "level": "3557.74",
+      "change_1d": "-0.72%",
+      "change_5d": "-1.71%",
+      "signal": "亚洲节前下跌",
+      "driver": "工业利润与贸易实施仍待确认；价格变化是风险偏好代理。",
+      "status": "25日上证现金盘收盘，按历史价格计算",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S06",
+        "S21",
+        "S26",
+        "S28"
+      ]
+    },
+    {
+      "asset": "US HY OAS",
+      "level": "3.55%",
+      "change_1d": "-3bp",
+      "change_5d": "-34bp",
+      "signal": "节前信用价差收窄",
+      "driver": "利差是风险溢价代理，不等于基金净申购；新事件尚无正式观测。",
+      "status": "ICE BofA指数最新公开观测23日，对22日及16日",
+      "as_of": "2026-12-23",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "asset": "Broad US Dollar Index",
+      "level": "125.8799",
+      "change_1d": "+0.08%",
+      "change_5d": "+0.58%",
+      "signal": "广义美元节前走强",
+      "driver": "广义贸易加权指数反映此前美元条件，不替代DXY及周末报价。",
+      "status": "美联储H.10最新观测18日，下一次计划28日更新",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "Brent Spot",
+      "level": "93.05 USD/bbl",
+      "change_1d": "+1.13%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "现货旧观测、周末供应风险",
+      "driver": "26日伊拉克警戒与LNG船运报道不能用22日现货价格验证。",
+      "status": "EIA/FRED 22日欧洲现货，非近月期货；五交易日前值本轮未可靠取得",
+      "as_of": "2026-12-22",
+      "sources": [
+        "S09",
+        "S11",
+        "S14",
+        "S15"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "昨日主线是东京通胀与首轮俄乌停火结束，伊拉克新增警戒尚未进入晨报。",
+      "today": "12月26日伊拉克宣布全国安全及军事力量提高至最高警戒，尚未确认石油生产或装运中断。",
+      "why": "新增的是供应尾部风险；需等实际装运和节后同口径能源价格才能确认风险溢价。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "yesterday": "昨日重点为停火执行及现有能源价格，未包含26日LNG船货新报道。",
+      "today": "Bloomberg 26日报道俄罗斯LNG船货争取在1月1日前抵欧，欧盟确认既有长期合同过渡期结束。",
+      "why": "潜在地区气价与电价冲击不等于全球原油已上涨；看实际到港与替代货源。",
+      "sources": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "yesterday": "昨日最先关注28日日银意见摘要。",
+      "today": "国家统计局日程确认27日9:30工业经济效益月度报告先于日银摘要公布，截止研究时尚未发布。",
+      "why": "工业利润可检验订单、成本和行业盈利分布，先于节后现金盘提供基本面信息。",
+      "sources": [
+        "S19",
+        "S20",
+        "S21",
+        "S22"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "伊拉克全国警戒升级｜中东能源供应尾部风险",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-26 EST（当日报道，命令精确时刻未核实）",
+      "event_time_sgt": "2026-12-26 SGT（当日报道）",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Reuters、Anadolu及伊拉克当地媒体26日分别报道，该国安全力量提高全国警戒并要求保护关键设施。事件发生于假期现金盘休市期间，尚无可靠证据显示石油生产、出口或关键运输已因此中断。",
+      "what_changed": "相较昨日首轮俄乌停火结束的风险，26日出现新的中东风险来源，不能用24日美股上涨或VIX下降来判断新事件已被市场消化。",
+      "why_it_matters": "伊拉克是重要产油国，若风险由安全警戒转化为实际装运受阻，能源风险溢价可能上升并通过通胀预期和贴现率压制高久期风险资产。",
+      "transmission": "安全警戒→实际装运风险→能源价格及通胀预期→长期收益率与权益估值",
+      "affected_assets": [
+        "Brent",
+        "US 10Y",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "confirmation": "节后核实出口终端与实际装运，再对照同合约油价、信用利差与股市广度，避免将仅有新闻标题当作实质供给损失。",
+      "invalidation": "若安全措施未影响实际出口，且节后油价、信用及波动没有相应恶化，则降低该事件对全球资产的传导权重。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "欧洲俄LNG长期合同过渡期届满｜能源交付观察",
+      "status": "Market Reporting",
+      "event_time_et": "2026-12-26 EST（船运报道；规则生效日另列）",
+      "event_time_sgt": "2026-12-26 SGT（船运报道）",
+      "importance": "★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Bloomberg于26日报道部分俄罗斯LNG船货尝试在年底前到达欧洲，具体目的港及实际交付仍需核实。欧盟法规明确，符合条件的既有长期LNG合同过渡期将在2027年1月1日结束，而部分短期合同此前已被限制。",
+      "what_changed": "昨日尚无26日船运报道；本次区分法规已确认的未来日期与船舶预计到港，不能将预期交付当成已到港，也不能将过渡期结束说成新宣布禁令。",
+      "why_it_matters": "欧洲地区天然气替代供给、库存和冬季需求共同决定天然气风险溢价，若替代货源昂贵，电力成本及欧洲周期企业利润可能受到挤压。",
+      "transmission": "LNG交付与替代货源→欧洲天然气和电价→工业成本及通胀预期→欧股与债券",
+      "affected_assets": [
+        "TTF Natural Gas",
+        "Euro Stoxx 50",
+        "Bunds",
+        "EURUSD"
+      ],
+      "confirmation": "核对实际到港、库存和替代LNG合同；比较节后欧洲气价与工业股相对收益，不能用Brent现货替代天然气。",
+      "invalidation": "若替代供给充足、实际库存与进口保持稳定，且欧洲气价未持续走强，则弱化能源成本冲击假设。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "中国工业利润月报待公布｜盈利质量与需求检验",
+      "status": "Confirmed Upcoming",
+      "event_time_et": "2026-12-26 20:30 EST",
+      "event_time_sgt": "2026-12-27 09:30 SGT",
+      "importance": "★★★★",
+      "direction": "Mixed / 待数据验证",
+      "what_happened": "国家统计局2026年发布日程及当前预告显示，工业经济效益月度报告计划于27日9:30公布。本次研究截止早于公布时间，实际结果与可靠一致预期均未取得；前次发布的1—10月规模以上工业企业利润同比增长16.0%。",
+      "what_changed": "与昨日先关注周一日银不同，今日首先迎来中国工业利润发布窗口；本次不提前给出新月份数值，也不将此前上证下跌视为数据反应。",
+      "why_it_matters": "工业利润与营收、成本、应收款及行业分布共同反映盈利质量，若改善集中于少数行业，不宜外推为全面需求回升或上市公司盈利一致上修。",
+      "transmission": "工业利润及行业广度→企业现金流与资本开支预期→中国周期股、离岸人民币及工业品",
+      "affected_assets": [
+        "Shanghai Composite",
+        "USD/CNH",
+        "Copper",
+        "Hang Seng"
+      ],
+      "confirmation": "先读取统计局原文与行业细分，再比较周一工业股、人民币及铜价是否同向重定价，单一指数波动不够充分。",
+      "invalidation": "若总量改善但应收账款、库存或行业广度恶化，或周一市场没有相应改善，则不支持全面盈利复苏的解释。",
+      "theme_id": "growth_macro",
+      "sources": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "中国11月工业经济效益月报",
+    "date": "2026-12-27",
+    "et": "2026-12-26 20:30 EST",
+    "sgt": "2026-12-27 09:30 SGT",
+    "consensus": "尚无法可靠确认",
+    "previous": "1—10月规上工业利润同比+16.0%；10月单月+20.1%",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "数据首先检验制造业利润改善是否具有行业广度及现金流质量；周日没有中国现金盘，待周一观察价格发现。",
+    "first_market": "USD/CNH",
+    "bull_interpretation": "若盈利改善覆盖多行业、营收与回款相符，可能改善周期资产盈利预期。",
+    "bear_interpretation": "若利润改善集中或成本、应收与库存压力上升，则需求复苏可信度下降。",
+    "watch_first": [
+      "读取国家统计局正式利润、营收及行业数据，区分累计同比与单月同比；两者不混用。",
+      "周一比较中国工业股与宽基指数、离岸人民币的相对变化；若价格与行业广度不一致，不认定广泛盈利改善。",
+      "检查铜价和周期股相对收益，同时观察能源成本变化，区分需求与成本驱动。"
+    ],
+    "sources": [
+      "S19",
+      "S20",
+      "S21"
+    ]
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "中国11月工业经济效益月报",
+      "date": "2026-12-27",
+      "et": "2026-12-26 20:30 EST",
+      "sgt": "2026-12-27 09:30 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "1—10月规上工业利润同比+16.0%；10月单月+20.1%",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "数据首先检验制造业利润改善是否具有行业广度及现金流质量；周日没有中国现金盘，待周一观察价格发现。",
+      "first_market": "USD/CNH",
+      "bull_interpretation": "若盈利改善覆盖多行业、营收与回款相符，可能改善周期资产盈利预期。",
+      "bear_interpretation": "若利润改善集中或成本、应收与库存压力上升，则需求复苏可信度下降。",
+      "watch_first": [
+        "读取国家统计局正式利润、营收及行业数据，区分累计同比与单月同比；两者不混用。",
+        "周一比较中国工业股与宽基指数、离岸人民币的相对变化；若价格与行业广度不一致，不认定广泛盈利改善。",
+        "检查铜价和周期股相对收益，同时观察能源成本变化，区分需求与成本驱动。"
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "event": "日银12月会议意见摘要",
+      "date": "2026-12-28",
+      "et": "2026-12-27 18:50 EST",
+      "sgt": "2026-12-28 07:50 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "12月政策利率1.5%（Reuters）",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "东京12月通胀持续偏高，会议意见摘要可揭示政策委员对通胀与实际利率的判断，并非新决议。",
+      "first_market": "USDJPY",
+      "bull_interpretation": "若委员强调渐进路径且日债收益率不升，全球高久期估值压力可能缓解。",
+      "bear_interpretation": "若意见强化持续紧缩预期，日元融资和跨境债券配置可能重新定价。",
+      "watch_first": [
+        "同时观察日元与日债长端，区分政策预期和假期流动性。",
+        "比较日本科技股与宽基，若利率上涨伴随相对收益走弱，才支持折现率传导。"
+      ],
+      "sources": [
+        "S22",
+        "S23",
+        "S24"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "事件风险与待发布数据",
+      "summary": "伊拉克安全警戒升级、欧洲LNG过渡期和中国工业利润构成三个不同时间窗口。",
+      "paragraphs": [
+        "节前市场行情仅提供基线；先确认实际出口和行业利润，再用节后价格与信用数据检验风险传导。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S12",
+        "S14",
+        "S15",
+        "S19",
+        "S20",
+        "S21"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实周末大型公司正式业绩披露或未来72小时重点财报时间。",
+      "paragraphs": [
+        "今日工业利润是宏观行业盈利统计，不能替代个股EPS修正；先进芯片管制仅为政策风险，未确认签署和实际许可变化。"
+      ],
+      "tables": [],
+      "sources": [
+        "S19",
+        "S21",
+        "S28"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "最新已发布基线",
+      "summary": "美国11月名义PCE环比增长0.4%，储蓄率4.2%，截至研究时未取得新的实体需求数据。",
+      "paragraphs": [
+        "BEA 23日数据说明节前消费基线，但能源供应风险变化尚未体现在下一轮通胀与消费统计中；不得提前推断新的实际增长率。"
+      ],
+      "tables": [],
+      "sources": [
+        "S25",
+        "S10"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "政策观察",
+      "summary": "东京核心通胀同比3.1%，日银12月意见摘要将于28日8:50日本时间公布。",
+      "paragraphs": [
+        "Reuters和Bloomberg确认11月修订前值2.8%；低于3.2%市场预期不等于趋势降温。摘要是会议意见而不是新一次加息结果。"
+      ],
+      "tables": [],
+      "sources": [
+        "S22",
+        "S23",
+        "S24"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "警戒升级",
+      "summary": "伊拉克26日提高安全警戒，俄乌停火结束后的设施损害获多方报道，尚未确认全球能源供给实际减少。",
+      "paragraphs": [
+        "Reuters与Anadolu交叉确认伊拉克警戒，Reuters与AP交叉确认乌克兰局势；美国在古巴周边的活动由美方描述为训练，不能写成已实施军事行动。关注实际生产、运输和保险条件，避免用未验证消息推导供应损失。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S17",
+        "S18",
+        "S31",
+        "S32"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "政策实施与数据待验证",
+      "summary": "中美经贸延期已有双方共识，欧洲俄气过渡期和日本国债预算构成独立政策约束。",
+      "paragraphs": [
+        "中国：商务部24日确认延期至2027年7月10日，各自国内程序落实公告仍待；Reuters报道先进芯片限制法案签署意向，未可靠确认实际签署和实施。27日工业利润尚待公布。",
+        "日本：财务省25日公布2027年度国债费用预算概算34.6657万亿日元，较上年度增加3.39万亿日元，预算概算不等于发行结果。欧洲：俄LNG既有长期合同过渡期于1月1日届满。加拿大：本次未可靠核实新增重大财政、货币或产业政策，不作假设。"
+      ],
+      "tables": [],
+      "sources": [
+        "S15",
+        "S16",
+        "S19",
+        "S26",
+        "S27",
+        "S28",
+        "S29"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。周末未核实新的重大指数调整正式公告或生效交易。",
+      "paragraphs": [
+        "指数调仓影响应在实际生效的收盘撮合或公告后验证，不能把节前宽基上涨自动解释为被动资金买入。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S10",
+        "S30"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "数据待验证",
+      "summary": "假期前美国信用利差和隐含波动回落，但未获得可靠的周末新增资金流数据。",
+      "paragraphs": [
+        "23日高收益债OAS 3.55%、24日VIX 14.82仅为旧风险溢价代理，不能据此推断ETF或机构账户实际净买入。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实周末新增ETF申赎或可比日期的官方净流量。",
+      "paragraphs": [
+        "假期现金盘关闭，节后观察正式基金份额变化及基金净资产，避免将市场价格变动误读为基金申赎。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S10"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "节前波动基线",
+      "summary": "VIX最近行情为12月24日14.82，较前一交易日回落，周末并无新的美国期权现金盘确认。",
+      "paragraphs": [
+        "未核实做市商Gamma、翻转点、0DTE仓位和真实成交分布，不对节后期权支撑或阻力做未经证实的数值推断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S10"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "固定期限曲线",
+      "summary": "美国财政部24日固定期限2Y为4.85%、10Y为5.04%、30Y为5.43%，周末没有新公布值。",
+      "paragraphs": [
+        "2s10s为19bp，较23日陡化2bp；长端利率高位是贴现率约束，不是单独测量期限溢价。未核实新增完成拍卖的WI、尾差与投标分配，本期不填造拍卖指标。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S10"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "供应风险待交易验证",
+      "summary": "欧洲Brent现货最新公开观测为22日93.05美元，26日能源事件尚无同口径新观测。",
+      "paragraphs": [
+        "俄LNG船货到港仍是预期，伊拉克警戒尚不等于产量中断。若实物供应受损，能源成本可能推升通胀预期和融资成本，再影响股票估值；若替代供给充足，该路径可能不成立。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S11",
+        "S12",
+        "S14",
+        "S15",
+        "S16"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠取得新数据中心、AI算力或电力项目已完成融资公告。",
+      "paragraphs": [
+        "不能将计划投入、承诺额度与实际到账相混淆；高长端利率和潜在能源成本上升仍是资本密集项目的约束。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S15",
+        "S29"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "26日新增信息",
+      "summary": "伊拉克提高全国警戒为当日新增事件；欧洲LNG船货情况是26日新增报道，不等同于船舶已交付。",
+      "paragraphs": [
+        "区分事件与报道时点：古巴周边活动发生于24日、26日获得后续报道，因此不作为过去24小时新军事行动；基辅停火结束后设施损害属于既有事件后续确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S17",
+        "S18",
+        "S31",
+        "S32"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "节后验证路径",
+      "summary": "事件风险偏高但现金盘尚未验证，先看实物能源和中国利润，再看日银摘要与跨资产价格。",
+      "paragraphs": [
+        "基准情景为假期后恢复价格发现，若能源与信用未同步恶化，勿将每条警戒新闻解读为广泛风险抛售。若实际供给中断且能源、利率、信用与高久期股票同向承压，则上调不利情景。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S07",
+        "S10",
+        "S11",
+        "S14",
+        "S19",
+        "S22"
+      ]
+    }
+  },
+  "top_risks": [
+    {
+      "risk": "伊拉克警戒升级转化为实物能源出口受阻",
+      "why_not_fully_priced": "事件发生在周末，新现金盘尚未验证，而且目前没有可靠生产或装运损失数据。",
+      "trigger": "出现可核实的装运或产量中断，随后同口径能源价格持续上升。",
+      "transmission": "能源供给→通胀预期与折现率→科技估值及信用风险溢价",
+      "first_asset": "Brent",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "risk": "欧洲LNG合同过渡期结束引发替代供应成本上升",
+      "why_not_fully_priced": "船货到港与替代供给仍不确定，实际冬季供需决定气价而非政策标题本身。",
+      "trigger": "实际到港不及预期或替代货源成本持续上升，并伴随欧洲气价上涨。",
+      "transmission": "天然气与电价→工业利润及通胀→欧洲股债估值",
+      "first_asset": "TTF Natural Gas",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "sources": [
+        "S14",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "risk": "日银紧缩预期与高美国长端利率共同压制估值",
+      "why_not_fully_priced": "东京核心通胀高于目标，日银意见摘要尚未公布，美债长端无周末新观测。",
+      "trigger": "日银意见强化紧缩预期，日债、日元和美国长端在恢复交易后出现相应重定价。",
+      "transmission": "融资成本→全球期限利率与折现率→高久期股票",
+      "first_asset": "Nikkei 225",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-27",
+      "sources": [
+        "S03",
+        "S22",
+        "S23",
+        "S24"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "警戒未转化为实际供应中断，工业利润和日银摘要未出现明显意外。",
+      "expected_market_reaction": "恢复交易后股市分化，能源风险溢价待实物流量验证，长端利率仍为估值约束。",
+      "assets_most_sensitive": [
+        "Brent",
+        "Nasdaq Composite",
+        "US 10Y"
+      ],
+      "what_confirms_it": "能源供货稳定，信用及股市广度没有持续恶化。",
+      "what_invalidates_it": "实际装运中断或政策预期明显转紧且跨资产同步恶化。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "20%（主观情景权重）",
+      "trigger": "能源实际供给稳定、工业盈利改善具有行业广度，日银措辞温和。",
+      "expected_market_reaction": "周期资产与科技可能改善相对表现，信用和隐含波动可能收敛。",
+      "assets_most_sensitive": [
+        "Shanghai Composite",
+        "Copper",
+        "VIX"
+      ],
+      "what_confirms_it": "利润行业广度与回款改善，随后周期股及信用方向一致。",
+      "what_invalidates_it": "利润集中、能源成本激升或日债融资成本大幅重定价。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "30%（主观情景权重）",
+      "trigger": "中东或欧洲供应出现真实缺口，同时数据指向成本压力或日银紧缩。",
+      "expected_market_reaction": "能源风险溢价扩大，高久期权益与信用可能承压，利率方向取决于通胀与避险力量。",
+      "assets_most_sensitive": [
+        "Brent",
+        "US 10Y",
+        "Nasdaq Composite",
+        "US HY OAS"
+      ],
+      "what_confirms_it": "实物供应受阻获独立证实，能源、信用与风险资产后续价格支持传导。",
+      "what_invalidates_it": "实际供应保持稳定且信用与市场广度改善，没有能源通胀重新定价。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32"
+  ]
+}
