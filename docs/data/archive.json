@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-26T09:05:00+08:00",
+  "updated_at": "2026-12-27T09:03:45+08:00",
   "entries": [
+    {
+      "schema_version": "1.1.0",
+      "date": "2026-12-27",
+      "thesis": "周末的新增信息集中在能源供应尾部风险，而不是已经发生的价格上涨。伊拉克警戒升级与欧洲俄气过渡期结束可能改变能源风险溢价，中国工业利润和日银意见摘要将先后检验盈利与折现率约束。",
+      "dominant_narrative": "伊拉克26日宣布全国安全力量提高警戒，尚未确认石油出口中断；Bloomberg报道俄罗斯LNG船货争取在2027年1月1日禁令适用前抵欧，欧盟法规确认既有长期合同的过渡期届满。俄乌首轮假日停火结束后公共设施受损已获交叉报道。美国25日休市，24日标普7430.93、纳指25187.15、VIX 14.82仅为事件前基线；25日日经及上证分别跌0.61%和0.73%。北京时间27日9:30工业经济效益、28日7:50日银意见摘要尚未公布，节后须区分真实盈利变化、能源交付和高利率约束。",
+      "sources_path": "data/sources/2026-12-27.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-27T09:03:45+08:00",
+      "overall_regime": "Event Risk / 周末能源尾部风险与节后数据验证",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-27.md",
+      "daily_json_path": "data/daily/2026-12-27.json"
+    },
     {
       "schema_version": "1.1.0",
       "date": "2026-12-26",
