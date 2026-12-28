@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-27T09:03:45+08:00",
+  "updated_at": "2026-12-28T09:00:07+08:00",
   "entries": [
+    {
+      "schema_version": "1.1.0",
+      "date": "2026-12-28",
+      "thesis": "工业利润增速放缓、日银对弱日元通胀的讨论及伊拉克安全风险，令年末市场的关键约束转向盈利广度与折现率。节前反弹尚不能验证新事件，须观察节后完整交易时段。",
+      "dominant_narrative": "中国27日公布11月工业利润同比增长4.9%，低于10月20.1%；累计增速从16.0%降至14.8%，电子行业仍是主要支撑。日银28日7:50 SGT公开12月会议意见摘要，既有委员主张继续正常化，也有委员强调等待工资消费及既往加息效果；这不是新的利率决定。伊拉克27日人事调整延续26日警戒，未确认石油出口实际中断。24日标普7430.93、纳指25187.15、VIX 14.82及10Y 5.04%是节前基线，25日日中股市下跌亦早于新数据。英加澳28日假期休市，美国恢复交易，成交深度与跨市场验证需区别。",
+      "sources_path": "data/sources/2026-12-28.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-28T09:00:07+08:00",
+      "overall_regime": "Event Risk / 盈利分化、政策约束与假期错位",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-28.md",
+      "daily_json_path": "data/daily/2026-12-28.json"
+    },
     {
       "schema_version": "1.1.0",
       "date": "2026-12-27",
