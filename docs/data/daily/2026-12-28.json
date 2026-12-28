@@ -1,0 +1,901 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-28",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-28T09:00:07+08:00",
+  "data_cutoff_sgt": "2026-12-28 09:00 SGT",
+  "data_cutoff_et": "2026-12-27 20:00 EST",
+  "sources_path": "data/sources/2026-12-28.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-28T09:00:00+08:00",
+    "started_at_sgt": "2026-12-28T08:58:25+08:00",
+    "research_cutoff_sgt": "2026-12-28T09:00:07+08:00",
+    "mode": "morning",
+    "note": "北京时间周一独立研究；保留最新已核实完整收盘，日银摘要已经公布，28日现金盘收盘尚未发生。"
+  },
+  "comparison_basis": "与12月27日正式晨报对比。美股、VIX及CMT为24日对23日及17日，日中股指为25日对24日及18日；其余序列按独立观测日计算五交易日变化。",
+  "thesis": "工业利润增速放缓、日银对弱日元通胀的讨论及伊拉克安全风险，令年末市场的关键约束转向盈利广度与折现率。节前反弹尚不能验证新事件，须观察节后完整交易时段。",
+  "dominant_narrative": "中国27日公布11月工业利润同比增长4.9%，低于10月20.1%；累计增速从16.0%降至14.8%，电子行业仍是主要支撑。日银28日7:50 SGT公开12月会议意见摘要，既有委员主张继续正常化，也有委员强调等待工资消费及既往加息效果；这不是新的利率决定。伊拉克27日人事调整延续26日警戒，未确认石油出口实际中断。24日标普7430.93、纳指25187.15、VIX 14.82及10Y 5.04%是节前基线，25日日中股市下跌亦早于新数据。英加澳28日假期休市，美国恢复交易，成交深度与跨市场验证需区别。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "↓ 工业利润增速放缓",
+      "yesterday": "→ 消费基线未变、工业利润待公布",
+      "change_reason": "利润减速提示盈利与需求质量约束，但利润亦受成本和基数影响，并非GDP读数。",
+      "evidence": "中国11月工业利润同比+4.9%，10月+20.1%；1—11月累计+14.8%，1—10月+16.0%。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↕ 弱日元通胀风险与增长分化",
+      "yesterday": "→ 已公布通胀仍偏高",
+      "change_reason": "日银委员担忧汇率传导，中国利润减速却不能直接证明新一轮通缩。",
+      "evidence": "28日意见摘要指出汇率对物价影响增强；无新CPI实绩，区分政策判断与实际通胀。",
+      "sources": [
+        "S14",
+        "S15",
+        "S11"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↑ 日银正常化预期约束",
+      "yesterday": "→ 高折现率约束未解除",
+      "change_reason": "部分委员支持继续调整宽松程度，亦有等待派；政策预期影响融资成本，非新加息。",
+      "evidence": "28日摘要讨论超过1.5%的利率路径；24日美债2Y 4.85%、10Y 5.04%。",
+      "sources": [
+        "S14",
+        "S15",
+        "S03"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↓ 工业盈利广度代理减弱",
+      "yesterday": "→ 盈利修正暂未获新证据",
+      "change_reason": "电子仍强但整体利润减速、汽车和电力利润下降；这是宏观盈利代理，非EPS一致预期修订。",
+      "evidence": "1—11月电子利润约翻倍、汽车利润同比-28.5%、电力热力生产供应-21.7%；10月单月整体增长20.1%。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↕ 年末交易深度与信用基线",
+      "yesterday": "→ 最新信用与波动基线未变",
+      "change_reason": "英加澳补假使交易不同步；信用和VIX仅反映旧观察，不代表新净流入。",
+      "evidence": "24日VIX 14.82、23日HY OAS 3.55%；28日美国正常交易而伦敦、多伦多休市。",
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↑ 伊拉克紧张局势延续",
+      "yesterday": "↑ 伊拉克警戒及能源交付风险",
+      "change_reason": "警戒后人事调整提示安全风险仍在，尚不能推断石油实际装运中断。",
+      "evidence": "Reuters与Anadolu 27日确认人事调整；26日当地媒体报道全国警戒升级。",
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "↓ 工业利润增速放缓",
+      "evidence": "中国11月工业利润同比+4.9%，10月+20.1%；1—11月累计+14.8%，1—10月+16.0%。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "inflation": {
+      "state": "↕ 弱日元通胀风险与增长分化",
+      "evidence": "28日意见摘要指出汇率对物价影响增强；无新CPI实绩，区分政策判断与实际通胀。",
+      "sources": [
+        "S14",
+        "S15",
+        "S11"
+      ]
+    },
+    "rates": {
+      "state": "↑ 日银正常化预期约束",
+      "evidence": "28日摘要讨论超过1.5%的利率路径；24日美债2Y 4.85%、10Y 5.04%。",
+      "sources": [
+        "S14",
+        "S15",
+        "S03"
+      ]
+    },
+    "earnings": {
+      "state": "↓ 工业盈利广度代理减弱",
+      "evidence": "1—11月电子利润约翻倍、汽车利润同比-28.5%、电力热力生产供应-21.7%；10月单月整体增长20.1%。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    "liquidity": {
+      "state": "↕ 年末交易深度与信用基线",
+      "evidence": "24日VIX 14.82、23日HY OAS 3.55%；28日美国正常交易而伦敦、多伦多休市。",
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "geopolitics": {
+      "state": "↑ 伊拉克紧张局势延续",
+      "evidence": "Reuters与Anadolu 27日确认人事调整；26日当地媒体报道全国警戒升级。",
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    },
+    "overall": {
+      "state": "Event Risk / 盈利分化、政策约束与假期错位",
+      "evidence": "中国工业利润及日银摘要为新增事实，伊拉克风险延续；节前价格早于新信息，不能视作验证。",
+      "sources": [
+        "S11",
+        "S14",
+        "S16",
+        "S10"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7430.93",
+      "change_1d": "+0.71%",
+      "change_5d": "+3.26%",
+      "signal": "节前上涨、等待验证",
+      "driver": "经贸延期与节前风险溢价改善；27—28日新信息尚未进入此收盘。",
+      "status": "24日13:00 EST缩短现金盘收盘，25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S22",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "25187.15",
+      "change_1d": "+0.63%",
+      "change_5d": "+3.14%",
+      "signal": "节前上涨、等待验证",
+      "driver": "经贸延期与节前风险溢价改善；27—28日新信息尚未进入此收盘。",
+      "status": "24日13:00 EST缩短现金盘收盘，25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S22",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50539.15",
+      "change_1d": "+0.86%",
+      "change_5d": "+3.20%",
+      "signal": "节前上涨、等待验证",
+      "driver": "经贸延期与节前风险溢价改善；27—28日新信息尚未进入此收盘。",
+      "status": "24日13:00 EST缩短现金盘收盘，25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S22",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2701.40",
+      "change_1d": "+0.47%",
+      "change_5d": "+1.26%",
+      "signal": "节前上涨、等待验证",
+      "driver": "经贸延期与节前风险溢价改善；27—28日新信息尚未进入此收盘。",
+      "status": "24日13:00 EST缩短现金盘收盘，25日休市",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S01",
+        "S02",
+        "S22",
+        "S10"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "14.82",
+      "change_1d": "-5.48%",
+      "change_5d": "-27.28%",
+      "signal": "节前波动回落",
+      "driver": "旧现金盘隐含波动，不反映周末后续风险。",
+      "status": "24日13:15 EST行情收盘，FRED正式日值暂滞后",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S04",
+        "S10"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "-1bp",
+      "change_5d": "+4bp",
+      "signal": "短端小幅回落",
+      "driver": "固定期限收益率反映政策利率预期，非新交易日变化。",
+      "status": "财政部24日CMT；25日假期",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S23",
+        "S25"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.04%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "长端仍高",
+      "driver": "固定期限长端收益率约束高久期资产估值。",
+      "status": "财政部24日CMT；25日假期",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S24",
+        "S25"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "+19bp",
+      "change_1d": "+2bp",
+      "change_5d": "+1bp",
+      "signal": "曲线陡化",
+      "driver": "10Y与2Y之差变化，非单独测量期限溢价。",
+      "status": "财政部24日固定期限曲线",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S03",
+        "S23",
+        "S24",
+        "S25"
+      ]
+    },
+    {
+      "asset": "Nikkei 225",
+      "level": "60245.04",
+      "change_1d": "-0.61%",
+      "change_5d": "-0.39%",
+      "signal": "节前亚洲走弱",
+      "driver": "芯片贸易限制忧虑；该次收盘早于日银28日摘要。",
+      "status": "25日东京现金盘收盘",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S05",
+        "S21"
+      ]
+    },
+    {
+      "asset": "Shanghai Composite",
+      "level": "3557.74",
+      "change_1d": "-0.72%",
+      "change_5d": "-1.71%",
+      "signal": "工业数据前基线",
+      "driver": "芯片限制忧虑压制风险偏好，早于27日利润。",
+      "status": "25日上海现金盘收盘",
+      "as_of": "2026-12-25",
+      "sources": [
+        "S06",
+        "S21"
+      ]
+    },
+    {
+      "asset": "US HY OAS",
+      "level": "3.55%",
+      "change_1d": "-3bp",
+      "change_5d": "-34bp",
+      "signal": "信用利差节前收窄",
+      "driver": "风险溢价代理，非实际资金流或新事件验证。",
+      "status": "ICE/FRED最新已发布23日观测",
+      "as_of": "2026-12-23",
+      "sources": [
+        "S07"
+      ]
+    },
+    {
+      "asset": "Broad US Dollar Index",
+      "level": "125.8799",
+      "change_1d": "+0.08%",
+      "change_5d": "+0.58%",
+      "signal": "美元基线偏强",
+      "driver": "广义贸易加权指数，不是DXY或实时汇率。",
+      "status": "联储H.10最新18日观测",
+      "as_of": "2026-12-18",
+      "sources": [
+        "S08"
+      ]
+    },
+    {
+      "asset": "Brent Spot",
+      "level": "93.05 USD/bbl",
+      "change_1d": "+1.13%",
+      "change_5d": "+11.66%",
+      "signal": "能源风险待确认",
+      "driver": "EIA现货为独立观测，不能代表周末事件后的成交。",
+      "status": "22日最新已发布欧洲现货，非期货",
+      "as_of": "2026-12-22",
+      "sources": [
+        "S09"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "中国工业利润仍待公布。",
+      "today": "27日工业利润公布，11月同比4.9%，明显低于10月20.1%。",
+      "why": "盈利增速与行业分布约束全面复苏叙事，需结合实际营收与现金流。",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "yesterday": "日银会议意见摘要尚未发布。",
+      "today": "28日摘要披露弱日元通胀传导与继续正常化的观点，也有主张等待的意见。",
+      "why": "需通过日元、日债和权益相对收益检验折现率渠道，而非把摘要等同加息。",
+      "sources": [
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "yesterday": "伊拉克26日安全警戒已提高。",
+      "today": "27日人事调整得到两家媒体独立报道，未确认石油供应减少。",
+      "why": "风险事件延续，但只有实际装运与同口径油价才可验证供应冲击。",
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "中国工业利润减速｜电子支撑与行业分化",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-26 20:30 EST",
+      "event_time_sgt": "2026-12-27 09:30 SGT",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "统计局公布1—11月规上工业利润增长14.8%，11月单月增长4.9%。电子行业利润翻倍，汽车制造利润下降28.5%，盈利呈现集中性。",
+      "what_changed": "昨日数据尚待公布，今天累计与单月均有实际读数；10月单月增长20.1%。",
+      "why_it_matters": "利润增速下降而行业表现分化，降低以电子强势外推全行业复苏的可信度，并可能影响周期股风险溢价。",
+      "transmission": "利润及行业广度→盈利预期与资本开支→周期股、人民币和工业品",
+      "affected_assets": [
+        "Shanghai Composite",
+        "USD/CNH",
+        "Copper"
+      ],
+      "confirmation": "比较28日周期股与宽基相对收益，同时检查回款及营收；单一股指波动不足以确认。",
+      "invalidation": "若盈利改善扩展到更多行业且周期股和信用表现持续改善，则减弱悲观解释。",
+      "theme_id": "growth_macro",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "日银意见摘要｜弱日元通胀及正常化分歧",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-27 18:50 EST",
+      "event_time_sgt": "2026-12-28 07:50 SGT",
+      "importance": "★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "日银于北京时间28日7:50公布12月17—18日会议意见摘要。部分委员认为日元贬值正在增强对进口成本和物价的传导，支持继续调整宽松程度；另有意见主张等待工资和消费改善以及此前加息的滞后影响。摘要所述为既往会议讨论而非28日新的政策决定。",
+      "what_changed": "昨日晨报只记录了28日公布意见摘要的官方日程，今天已经获得实际文本并与Reuters报道核对。新增信息是委员对弱日元通胀传导及后续正常化节奏的分歧，不是政策利率再次上调；25日日本股票收盘也不能视为该摘要的市场反应。",
+      "why_it_matters": "弱日元及政策正常化可能通过进口成本、日债与跨境融资约束高久期权益，方向仍取决于交易反应。",
+      "transmission": "汇率通胀→日银政策预期→日债与融资成本→高久期资产",
+      "affected_assets": [
+        "USDJPY",
+        "Nikkei 225",
+        "US 10Y"
+      ],
+      "confirmation": "观察日元与日债收益率，以及科技股相对宽基走势；注意假期流动性。",
+      "invalidation": "若日债未持续上行、融资条件稳定且风险资产相对表现改善，则减弱紧缩冲击假设。",
+      "theme_id": "central_banks_fiscal",
+      "sources": [
+        "S14",
+        "S15"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "伊拉克安全风险延续｜实际能源交付待验证",
+      "status": "Ongoing",
+      "event_time_et": "2026-12-27 EST（报道日）",
+      "event_time_sgt": "2026-12-27 SGT（事件日，精确时刻未核实）",
+      "importance": "★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Reuters和Anadolu均报道27日伊拉克军方人事调整，发生在前日提升全国安全警戒之后。尚未核实油气装运出现实际中断。",
+      "what_changed": "安全警戒不再只是孤立报道，出现后续人事变动，但未取得新增供应损失证据。",
+      "why_it_matters": "若紧张升级影响出口，能源价格和通胀预期可能上升，进而影响利率及信用；单纯人事调整不足以证明该传导。",
+      "transmission": "安全风险→实际能源出口→通胀预期及折现率→权益信用",
+      "affected_assets": [
+        "Brent",
+        "US 10Y",
+        "VIX"
+      ],
+      "confirmation": "跟踪实际装运、同口径油价及信用风险溢价，等待事件后的有效交易。",
+      "invalidation": "若出口稳定且能源价格和信用没有相应持续恶化，则降低事件权重。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美联储12月FOMC会议纪要",
+    "date": "2026-12-30",
+    "et": "2026-12-30 14:00 EST",
+    "sgt": "2026-12-31 03:00 SGT",
+    "consensus": "尚无法可靠确认",
+    "previous": "12月9日联邦基金目标区间上调25bp至4.00%—4.25%",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "纪要可揭示政策委员对通胀风险及进一步紧缩路径的看法，影响短端利率和成长股估值。",
+    "first_market": "US 2Y",
+    "bull_interpretation": "若政策讨论强调数据依赖且短端收益率回落，估值压力可能缓和。",
+    "bear_interpretation": "若纪要强化持续紧缩的预期，短端和长端可能上行并压制高久期资产。",
+    "watch_first": [
+      "观察美国2Y与10Y收益率的同步或分化，区分政策路径与长期融资约束。",
+      "观察纳指相对标普的变化及VIX，若利率上升伴随科技相对走弱才支持折现率传导。",
+      "观察信用利差和美元，若风险溢价同步恶化则提高紧缩冲击情景权重。"
+    ],
+    "sources": [
+      "S18",
+      "S19",
+      "S20",
+      "S27"
+    ]
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美联储12月FOMC会议纪要",
+      "date": "2026-12-30",
+      "et": "2026-12-30 14:00 EST",
+      "sgt": "2026-12-31 03:00 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "12月9日联邦基金目标区间上调25bp至4.00%—4.25%",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "纪要可揭示政策委员对通胀风险及进一步紧缩路径的看法，影响短端利率和成长股估值。",
+      "first_market": "US 2Y",
+      "bull_interpretation": "若政策讨论强调数据依赖且短端收益率回落，估值压力可能缓和。",
+      "bear_interpretation": "若纪要强化持续紧缩的预期，短端和长端可能上行并压制高久期资产。",
+      "watch_first": [
+        "观察美国2Y与10Y收益率的同步或分化，区分政策路径与长期融资约束。",
+        "观察纳指相对标普的变化及VIX，若利率上升伴随科技相对走弱才支持折现率传导。",
+        "观察信用利差和美元，若风险溢价同步恶化则提高紧缩冲击情景权重。"
+      ],
+      "sources": [
+        "S18",
+        "S19",
+        "S20",
+        "S27"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "新增事实与节后验证",
+      "summary": "工业利润减速、日银意见摘要发布、伊拉克人事调整是三个新增信息窗口。",
+      "paragraphs": [
+        "节前指数上涨不是对新增事实的市场确认，需关注首个可比交易时段。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S14",
+        "S16",
+        "S17"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实周末新的大型上市公司财报或未来72小时重要公司正式财报时间。",
+      "paragraphs": [
+        "工业利润统计反映行业整体，不代表个别公司盈利指引或EPS修订。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S13"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "政策基线与纪要待公布",
+      "summary": "联储12月9日加息25bp至4.00%—4.25%，周末未确认新美国宏观实绩。",
+      "paragraphs": [
+        "12月30日美东时间会议纪要及本周贸易、库存数据将检验政策路径和实体需求。"
+      ],
+      "tables": [],
+      "sources": [
+        "S18",
+        "S19",
+        "S20",
+        "S27"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "日银摘要已公布",
+      "summary": "日银意见摘要披露弱日元通胀风险以及进一步正常化与等待的不同观点。",
+      "paragraphs": [
+        "利率超过1.5%的路径仍需逐次决议评估；汇率和日债交易才会提供市场确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S14",
+        "S15"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "安全风险延续",
+      "summary": "伊拉克26日警戒升级后，27日出现军方人事调整；尚未确认能源供应实际受损。",
+      "paragraphs": [
+        "关注实物出口与替代供给，不将安全新闻直接写成油价已上涨或生产损失。"
+      ],
+      "tables": [],
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "工业利润与区域假期",
+      "summary": "中国工业利润增长降速，电子行业支撑与汽车等行业下滑并存；日本政策摘要已发布。",
+      "paragraphs": [
+        "中国芯片贸易限制仍为政策风险，未核实新增正式实施；英国和加拿大28日补假，欧洲多数市场恢复交易。加拿大未核实新增重大政策公告。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S12",
+        "S14",
+        "S21",
+        "S10"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实周末新的重大指数调整或正式生效公告。",
+      "paragraphs": [
+        "应以指数提供商公告和实际生效交易确认被动配置，不把节前价格当成资金流。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S10"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "假期深度观察",
+      "summary": "28日欧美交易日历错位，节前VIX和高收益信用价差回落。",
+      "paragraphs": [
+        "信用利差与波动是市场代理，不代表实际机构资金流；等待假期后正式流量记录。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S07",
+        "S10"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实新ETF份额变化及可比日期的净申赎。",
+      "paragraphs": [
+        "应将基金份额变化和标的资产价格变动分开，低流动性时段不宜外推持续资金需求。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S10"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "节前波动基线",
+      "summary": "24日VIX收14.82，较23日15.68回落；尚未取得周末后新现金盘波动确认。",
+      "paragraphs": [
+        "未可靠取得Gamma、翻转点或0DTE仓位，不填造期权定位及支撑阻力。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S10"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "固定期限曲线",
+      "summary": "24日美国2Y为4.85%、10Y为5.04%，2s10s为19bp。",
+      "paragraphs": [
+        "相比23日曲线陡化2bp，长端仍约束估值；未核实新增完成拍卖的详细指标，不作推断。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S23",
+        "S24",
+        "S25"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "能源现货及供应风险",
+      "summary": "Brent欧洲现货最新已发布观测为22日93.05美元，早于伊拉克后续事件。",
+      "paragraphs": [
+        "实际能源供给若受损可能经通胀预期推升融资成本；若替代供给充足，该传导可能不成立。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S16",
+        "S17"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实新的AI算力、数据中心、电力项目完成融资的正式公告。",
+      "paragraphs": [
+        "区分投资计划、资本承诺和已到账融资；日银与联储正常化预期仍影响资金成本。"
+      ],
+      "tables": [],
+      "sources": [
+        "S14",
+        "S18"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "过去24小时新增信息",
+      "summary": "27日9:30工业利润公布，28日7:50日银摘要公布；伊拉克27日人事调整获交叉报道。",
+      "paragraphs": [
+        "精确人事调整时刻未核实，不将26日警戒重复当作今日新事件；区分数据发布和实际交易。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S14",
+        "S16",
+        "S17"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "节后交叉资产观察",
+      "summary": "先检验中日盈利与政策信息的交易反应，再看欧美恢复交易及联储纪要。",
+      "paragraphs": [
+        "若日债、美国收益率上行伴随科技相对走弱与信用恶化，才支持折现率压制；若能源出口稳定则不自动上调供应冲击。"
+      ],
+      "tables": [],
+      "sources": [
+        "S11",
+        "S14",
+        "S16",
+        "S18",
+        "S10"
+      ]
+    }
+  },
+  "top_risks": [
+    {
+      "risk": "工业利润放缓扩散至更多行业",
+      "why_not_fully_priced": "电子盈利仍强可能掩盖其他行业增速放缓，周末数据尚未进入中国完整现金盘。",
+      "trigger": "周期行业相对表现持续走弱并伴随营收、应收指标恶化。",
+      "transmission": "行业盈利→资本开支→周期股及信用",
+      "first_asset": "Shanghai Composite",
+      "theme_id": "growth_macro",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "S11",
+        "S12",
+        "S13"
+      ]
+    },
+    {
+      "risk": "日银正常化与美国高长端利率共振",
+      "why_not_fully_priced": "摘要意见并不等于未来利率决议，节后债券重定价尚待验证。",
+      "trigger": "日债及美债收益率上升且高久期资产相对表现走弱。",
+      "transmission": "融资成本→折现率→高久期股票",
+      "first_asset": "US 10Y",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "S14",
+        "S15",
+        "S03",
+        "S18"
+      ]
+    },
+    {
+      "risk": "伊拉克紧张局势影响能源实物供应",
+      "why_not_fully_priced": "人事调整尚未造成可核实出口中断，节前市场价格早于事件。",
+      "trigger": "出现独立核实的装运损失并伴随同口径能源价格上升。",
+      "transmission": "能源供给→通胀预期→利率与信用风险",
+      "first_asset": "Brent",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "工业利润分化延续，能源供应未中断，纪要无明显超预期紧缩。",
+      "expected_market_reaction": "节后价格发现恢复，行业分化持续且高利率约束估值。",
+      "assets_most_sensitive": [
+        "Shanghai Composite",
+        "US 10Y",
+        "Nasdaq Composite"
+      ],
+      "what_confirms_it": "周期股相对表现分化，信用利差未持续扩大。",
+      "what_invalidates_it": "能源真实断供或利率与信用出现持续同步恶化。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "20%（主观情景权重）",
+      "trigger": "实际能源供应稳定，政策预期未进一步收紧，盈利分化未扩散。",
+      "expected_market_reaction": "成长及周期资产相对收益改善，波动和信用利差可能收敛。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "VIX",
+        "Copper"
+      ],
+      "what_confirms_it": "收益率稳定且市场广度改善，信用风险溢价未扩大。",
+      "what_invalidates_it": "融资成本持续上升或行业盈利压力扩散。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "30%（主观情景权重）",
+      "trigger": "政策紧缩重定价与工业盈利减速扩散，或能源运输发生实际中断。",
+      "expected_market_reaction": "高久期权益与信用可能承压，能源风险溢价在供应受损情景下扩大。",
+      "assets_most_sensitive": [
+        "US 2Y",
+        "Nasdaq Composite",
+        "Brent",
+        "US HY OAS"
+      ],
+      "what_confirms_it": "市场在事件后同步出现利率或能源风险溢价上升与权益信用走弱。",
+      "what_invalidates_it": "供应稳定且信用利差收敛、市场广度改善。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27"
+  ]
+}
