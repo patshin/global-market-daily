@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-27",
-  "window_start": "2026-11-28",
-  "window_end": "2026-12-27",
+  "as_of": "2026-12-28",
+  "window_start": "2026-11-29",
+  "window_end": "2026-12-28",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 11,
-    "reconstructed_daily_days": 19,
+    "native_daily_days": 12,
+    "reconstructed_daily_days": 18,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -112,100 +112,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-11-28",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "risk_on",
-      "regime_label": "Selective risk-on / 节后缩短交易时段反弹",
-      "dominant_theme_id": "ai_earnings",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↓",
-        "rates": "↑",
-        "earnings": "↑",
-        "liquidity": "↑",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "ai_earnings",
-          "theme_label": "AI / Earnings",
-          "category": "earnings_ai_semis",
-          "title": "2026-11-28 感恩节后科技与小盘股共同修复",
-          "evidence": "11月27日美国缩短现金盘，标普、纳指、道指及Russell 2000全部收涨；Reuters报道半导体指数涨约4.7%。缩短交易时段的上涨需要下一完整交易日验证。 2026-11-27美国现金盘：标普500 7,297.49（+1.60%），纳指 24,129.50（+2.31%），道指 50,774.94（+1.18%），Russell 2000 2,750.30（+1.71%），VIX 23.81。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
-          "confirmation": "下一完整现金盘中观察科技与小盘是否同向、波动率是否确认；以实际成交和公司公告验证，而非只看盘前。",
-          "invalidation": "若后续真实现金流、融资条款及市场广度与当前判断背离，则取消单一事件解释并重新审视驱动。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "2026-11-28 宏观增长与政策利率的可核约束",
-          "evidence": "美国11月25日GDP修订和PCE数据维持增长韧性与价格压力并存判断。下周12月1日JOLTS、12月4日就业报告将检验这一组合。 财政部2026-11-27固定期限收益率：2Y 4.69%（+8bp），10Y 4.94%（+9bp），30Y 5.33%；2s10s +25bp，曲线同口径比较。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "宏观实际数据与预期差→短端政策路径→长端期限溢价→美元融资与风险资产",
-          "confirmation": "核对下一官方经济数据与同日2Y、10Y变化，若增长和收益率同向则进一步区分实际利率与通胀预期。",
-          "invalidation": "如果官方数据转弱但长端收益率继续上升，需重新评估期限溢价、供给压力和通胀因素，避免单线归因。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "2026-11-28 原油供给风险与需求约束的交叉验证",
-          "evidence": "2026-11-27原油期货报道结算：Brent 95.44美元/桶（-1.2%），WTI 83.08美元/桶（-0.72%）。Brent较周四结算；WTI较周三，感恩节无WTI结算。 11月27日Brent较周四结算回落，WTI较周三下降；两个1D基准不同。Reuters报道本周油价总体回升，周日OPEC+会议在前。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "运输与供给预期→同合约油价→通胀和企业成本→利率与风险资产估值",
-          "confirmation": "检查实际原油装运、库存和下一同交割月结算，确认涨跌是否与真实供给变化而非仅新闻情绪相符。",
-          "invalidation": "若运输与库存证据未显示实质短缺且同合约油价回落，应削弱供给溢价持续扩大的解释。",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "↑ 需求与市场表现需交叉验证",
-          "basis": "日报原文",
-          "evidence": "美国11月25日GDP修订和PCE数据维持增长韧性与价格压力并存判断。下周12月1日JOLTS、12月4日就业报告将检验这一组合。"
-        },
-        "inflation": {
-          "text": "↓ 能源成本变化",
-          "basis": "日报原文",
-          "evidence": "2026-11-27原油期货报道结算：Brent 95.44美元/桶（-1.2%），WTI 83.08美元/桶（-0.72%）。Brent较周四结算；WTI较周三，感恩节无WTI结算。 美国11月25日GDP修订和PCE数据维持增长韧性与价格压力并存判断。下周12月1日JOLTS、12月4日就业报告将检验这一组合。"
-        },
-        "rates": {
-          "text": "↑ 官方曲线重定价",
-          "basis": "日报原文",
-          "evidence": "财政部2026-11-27固定期限收益率：2Y 4.69%（+8bp），10Y 4.94%（+9bp），30Y 5.33%；2s10s +25bp，曲线同口径比较。"
-        },
-        "earnings": {
-          "text": "↑ 盈利与估值分化",
-          "basis": "日报原文",
-          "evidence": "11月27日美国缩短现金盘，标普、纳指、道指及Russell 2000全部收涨；Reuters报道半导体指数涨约4.7%。缩短交易时段的上涨需要下一完整交易日验证。"
-        },
-        "liquidity": {
-          "text": "↑ 风险定价变化",
-          "basis": "日报原文",
-          "evidence": "2026-11-27美国现金盘：标普500 7,297.49（+1.60%），纳指 24,129.50（+2.31%），道指 50,774.94（+1.18%），Russell 2000 2,750.30（+1.71%），VIX 23.81。 股票反弹降低短期股权风险溢价，不直接降低AI项目实际借款利率；需看下一完整交易日信用、融资条款和公司现金流。"
-        },
-        "geopolitics": {
-          "text": "→ 供需与政策事件风险",
-          "basis": "日报原文",
-          "evidence": "11月27日Brent较周四结算回落，WTI较周三下降；两个1D基准不同。Reuters报道本周油价总体回升，周日OPEC+会议在前。"
-        }
-      }
-    },
     {
       "date": "2026-11-29",
       "source_mode": "reconstructed_daily",
@@ -3333,15 +3239,103 @@
           "evidence": "Reuters与Anadolu均确认伊拉克26日提高全国警戒；Bloomberg 26日报道LNG船运安排；欧盟长期合同禁令2027年1月1日起适用。"
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "source_mode": "native_daily",
+      "regime_code": "event_risk",
+      "regime_label": "Event Risk / 盈利分化、政策约束与假期错位",
+      "dominant_theme_id": "growth_macro",
+      "signals": {
+        "growth": "↓",
+        "inflation": "↕",
+        "rates": "↑",
+        "earnings": "↓",
+        "liquidity": "↕",
+        "geopolitics": "↑"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "growth_macro",
+          "theme_label": "Growth / Macro",
+          "category": "growth_macro",
+          "title": "中国工业利润减速｜电子支撑与行业分化",
+          "evidence": "统计局公布1—11月规上工业利润增长14.8%，11月单月增长4.9%。电子行业利润翻倍，汽车制造利润下降28.5%，盈利呈现集中性。",
+          "market_bias": "risk_off",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "利润及行业广度→盈利预期与资本开支→周期股、人民币和工业品",
+          "confirmation": "比较28日周期股与宽基相对收益，同时检查回款及营收；单一股指波动不足以确认。",
+          "invalidation": "若盈利改善扩展到更多行业且周期股和信用表现持续改善，则减弱悲观解释。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "central_banks_fiscal",
+          "theme_label": "Central Banks / Fiscal",
+          "category": "central_banks_fiscal",
+          "title": "日银意见摘要｜弱日元通胀及正常化分歧",
+          "evidence": "日银于北京时间28日7:50公布12月17—18日会议意见摘要。部分委员认为日元贬值正在增强对进口成本和物价的传导，支持继续调整宽松程度；另有意见主张等待工资和消费改善以及此前加息的滞后影响。摘要所述为既往会议讨论而非28日新的政策决定。",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "汇率通胀→日银政策预期→日债与融资成本→高久期资产",
+          "confirmation": "观察日元与日债收益率，以及科技股相对宽基走势；注意假期流动性。",
+          "invalidation": "若日债未持续上行、融资条件稳定且风险资产相对表现改善，则减弱紧缩冲击假设。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "伊拉克安全风险延续｜实际能源交付待验证",
+          "evidence": "Reuters和Anadolu均报道27日伊拉克军方人事调整，发生在前日提升全国安全警戒之后。尚未核实油气装运出现实际中断。",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "安全风险→实际能源出口→通胀预期及折现率→权益信用",
+          "confirmation": "跟踪实际装运、同口径油价及信用风险溢价，等待事件后的有效交易。",
+          "invalidation": "若出口稳定且能源价格和信用没有相应持续恶化，则降低事件权重。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "↓ 工业利润增速放缓",
+          "basis": "日报原文",
+          "evidence": "中国11月工业利润同比+4.9%，10月+20.1%；1—11月累计+14.8%，1—10月+16.0%。"
+        },
+        "inflation": {
+          "text": "↕ 弱日元通胀风险与增长分化",
+          "basis": "日报原文",
+          "evidence": "28日意见摘要指出汇率对物价影响增强；无新CPI实绩，区分政策判断与实际通胀。"
+        },
+        "rates": {
+          "text": "↑ 日银正常化预期约束",
+          "basis": "日报原文",
+          "evidence": "28日摘要讨论超过1.5%的利率路径；24日美债2Y 4.85%、10Y 5.04%。"
+        },
+        "earnings": {
+          "text": "↓ 工业盈利广度代理减弱",
+          "basis": "日报原文",
+          "evidence": "1—11月电子利润约翻倍、汽车利润同比-28.5%、电力热力生产供应-21.7%；10月单月整体增长20.1%。"
+        },
+        "liquidity": {
+          "text": "↕ 年末交易深度与信用基线",
+          "basis": "日报原文",
+          "evidence": "24日VIX 14.82、23日HY OAS 3.55%；28日美国正常交易而伦敦、多伦多休市。"
+        },
+        "geopolitics": {
+          "text": "↑ 伊拉克紧张局势延续",
+          "basis": "日报原文",
+          "evidence": "Reuters与Anadolu 27日确认人事调整；26日当地媒体报道全国警戒升级。"
+        }
+      }
     }
   ],
   "regime_transitions": [
-    {
-      "date": "2026-11-29",
-      "from": "Selective risk-on / 节后缩短交易时段反弹",
-      "to": "Weekend Event Risk / 等待能源政策与完整现金盘",
-      "dominant_theme_id": "energy_inflation"
-    },
     {
       "date": "2026-11-30",
       "from": "Weekend Event Risk / 等待能源政策与完整现金盘",
@@ -3420,9 +3414,9 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 19,
+      "days_in_top3": 18,
       "best_rank": 1,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "last_seen": "2026-12-19",
       "latest_rank": null,
       "state": "Resolved",
@@ -3436,9 +3430,9 @@
       "theme_id": "energy_inflation",
       "theme_label": "Energy Inflation",
       "category": "geopolitics_energy",
-      "days_in_top3": 16,
+      "days_in_top3": 15,
       "best_rank": 1,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "last_seen": "2026-12-18",
       "latest_rank": null,
       "state": "Resolved",
@@ -3468,13 +3462,13 @@
       "theme_id": "geopolitics_energy",
       "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
-      "days_in_top3": 10,
+      "days_in_top3": 11,
       "best_rank": 1,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-27",
-      "latest_rank": 1,
+      "last_seen": "2026-12-28",
+      "latest_rank": 3,
       "state": "Escalating",
-      "latest_transmission": "安全警戒→实际装运风险→能源价格及通胀预期→长期收益率与权益估值",
+      "latest_transmission": "安全风险→实际能源出口→通胀预期及折现率→权益信用",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3489,7 +3483,7 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-26",
       "latest_rank": null,
-      "state": "Escalating",
+      "state": "Persistent",
       "latest_transmission": "东京通胀→日银政策路径→日元融资及日债期限溢价→全球高久期估值",
       "source_modes": [
         "native_daily"
@@ -3499,9 +3493,9 @@
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
-      "days_in_top3": 5,
+      "days_in_top3": 4,
       "best_rank": 1,
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-12-02",
       "last_seen": "2026-12-18",
       "latest_rank": null,
       "state": "Resolved",
@@ -3509,6 +3503,21 @@
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
+      ]
+    },
+    {
+      "theme_id": "growth_macro",
+      "theme_label": "Growth / Macro",
+      "category": "growth_macro",
+      "days_in_top3": 4,
+      "best_rank": 1,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-28",
+      "latest_rank": 1,
+      "state": "Escalating",
+      "latest_transmission": "利润及行业广度→盈利预期与资本开支→周期股、人民币和工业品",
+      "source_modes": [
+        "native_daily"
       ]
     },
     {
@@ -3520,23 +3529,8 @@
       "first_seen": "2026-12-23",
       "last_seen": "2026-12-26",
       "latest_rank": null,
-      "state": "New",
-      "latest_transmission": "市场准入与合规→订单及供应链成本→盈利风险溢价→区域科技与美股估值",
-      "source_modes": [
-        "native_daily"
-      ]
-    },
-    {
-      "theme_id": "growth_macro",
-      "theme_label": "Growth / Macro",
-      "category": "growth_macro",
-      "days_in_top3": 3,
-      "best_rank": 2,
-      "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
-      "latest_rank": 3,
       "state": "Escalating",
-      "latest_transmission": "工业利润及行业广度→企业现金流与资本开支预期→中国周期股、离岸人民币及工业品",
+      "latest_transmission": "市场准入与合规→订单及供应链成本→盈利风险溢价→区域科技与美股估值",
       "source_modes": [
         "native_daily"
       ]
@@ -3555,6 +3549,21 @@
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
+      ]
+    },
+    {
+      "theme_id": "central_banks_fiscal",
+      "theme_label": "Central Banks / Fiscal",
+      "category": "central_banks_fiscal",
+      "days_in_top3": 2,
+      "best_rank": 1,
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-28",
+      "latest_rank": 2,
+      "state": "Persistent",
+      "latest_transmission": "汇率通胀→日银政策预期→日债与融资成本→高久期资产",
+      "source_modes": [
+        "native_daily"
       ]
     },
     {
@@ -3586,48 +3595,15 @@
       "source_modes": [
         "native_daily"
       ]
-    },
-    {
-      "theme_id": "central_banks_fiscal",
-      "theme_label": "Central Banks / Fiscal",
-      "category": "central_banks_fiscal",
-      "days_in_top3": 1,
-      "best_rank": 1,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "货币政策分化→日元与人民币融资条件→跨境配置与银行盈利→区域股票估值",
-      "source_modes": [
-        "native_daily"
-      ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "geopolitics_energy",
-    "theme_label": "Geopolitics / Energy",
-    "as_of": "2026-12-27",
+    "theme_id": "growth_macro",
+    "theme_label": "Growth / Macro",
+    "as_of": "2026-12-28",
     "confirming": [],
     "diverging": [],
     "unavailable": [
-      {
-        "series_id": "DCOILBRENTEU",
-        "label": "Brent",
-        "as_of": null,
-        "reason": "观测日期无法核实"
-      },
-      {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-24",
-        "reason": "观测早于事件"
-      },
-      {
-        "series_id": "DGS10",
-        "label": "US 10Y Treasury Yield",
-        "as_of": "2026-12-24",
-        "reason": "观测早于事件"
-      },
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
@@ -3635,15 +3611,21 @@
         "reason": "观测早于事件"
       },
       {
-        "series_id": "DTWEXBGS",
-        "label": "Broad Trade-Weighted USD",
-        "as_of": null,
-        "reason": "观测日期无法核实"
+        "series_id": "SP500",
+        "label": "S&P 500",
+        "as_of": "2026-12-24",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "VIXCLS",
+        "label": "VIX",
+        "as_of": "2026-12-24",
+        "reason": "观测早于事件"
       }
     ],
     "expectation_basis": "Explicit leading catalyst: Bearish / 偏空",
-    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 5 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
-    "what_would_flip_it": "若安全措施未影响实际出口，且节后油价、信用及波动没有相应恶化，则降低该事件对全球资产的传导权重。"
+    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 3 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
+    "what_would_flip_it": "若盈利改善扩展到更多行业且周期股和信用表现持续改善，则减弱悲观解释。"
   },
   "series": {
     "NASDAQCOM": {
@@ -4317,9 +4299,9 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-27",
-    "expected_days": 27,
-    "present_days": 27,
+    "through": "2026-12-28",
+    "expected_days": 28,
+    "present_days": 28,
     "missing_dates": [],
     "unclassified_dates": [
       "2026-12-03",
@@ -4345,7 +4327,8 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-24",
-      "2026-12-26"
+      "2026-12-26",
+      "2026-12-28"
     ],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
