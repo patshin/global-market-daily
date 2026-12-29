@@ -3712,6 +3712,10 @@
         {
           "date": "2026-12-24",
           "value": 25187.15
+        },
+        {
+          "date": "2026-12-28",
+          "value": 25090.63
         }
       ]
     },
@@ -4340,7 +4344,7 @@
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-24",
+      "last_observation": "2026-12-28",
       "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
