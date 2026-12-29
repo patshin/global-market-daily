@@ -1,0 +1,940 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-29",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-29T08:59:47+08:00",
+  "data_cutoff_sgt": "2026-12-29 08:59 SGT",
+  "data_cutoff_et": "2026-12-28 19:59 EST",
+  "sources_path": "data/sources/2026-12-29.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-29T09:00:00+08:00",
+    "started_at_sgt": "2026-12-29T08:57:08+08:00",
+    "research_cutoff_sgt": "2026-12-29T08:59:47+08:00",
+    "mode": "morning",
+    "note": "北京时间周二独立研究；美国28日完整现金盘及固定期限收益率已公布，保留不同资产的真实观测日期。"
+  },
+  "comparison_basis": "与12月28日正式晨报比较。美股及VIX以28日对24日及18日收盘计算1D与5D；固定期限国债同日期比较，广义美元为24日对23日及17日。油价为媒体报道的期货结算，未核实同合约五交易日前价格时保留缺项。",
+  "thesis": "节后市场的主要矛盾转向科技出口限制、美国贸易逆差扩大与古巴冲突的风险溢价叠加；美债长端仍在5%以上，抑制风险资产估值修复。能源期货回落提示尚不能将地缘升级直接等同于实物供给冲击。",
+  "dominant_narrative": "12月28日美股恢复完整交易，标普收7418.97、纳指25090.63，分别较节前下跌0.16%和0.38%；VIX收15.43，上升4.12%。美国人口普查局11月货物逆差初值1627亿美元，较10月1497亿美元扩大8.7%，出口下降且进口增加；库存初值变动置信区间包含零。美国总统27日表示不签署但允许芯片出口管制法案成为法律，AP报道预期1月1日生效，仍须区分法律与实施细则。28日有关美国对古巴打击的消息进一步增加外交与旅行行业风险；Brent及WTI期货反而收低，未证明出现新增直接供给损失。美国财政部2Y、10Y固定期限收益率分别为4.85%和5.04%，均持平；关注12月30日联储纪要而非预先填入结果。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "↓ 货物净出口约束加重",
+      "yesterday": "↓ 工业利润增速放缓",
+      "change_reason": "11月进口增、出口降提示净出口方向承压，库存初值不显著，不能直接推断实际GDP增速。",
+      "evidence": "12月28日公布11月货物逆差1627亿美元，10月1497亿美元；11月出口2109亿美元、进口3736亿美元。",
+      "sources": [
+        "S07",
+        "S24"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↕ 能源回落、贸易成本风险",
+      "yesterday": "↕ 弱日元通胀风险与增长分化",
+      "change_reason": "油价结算下跌削弱当日能源冲击，但出口限制及供应链重构仍有成本风险，暂无新增CPI实绩。",
+      "evidence": "28日Brent期货90.15美元（-0.7%）、WTI 79.89美元（-1.3%）；芯片限制预计1月1日成为法律。",
+      "sources": [
+        "S11",
+        "S08",
+        "S09"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "→ 美债长端高位持平",
+      "yesterday": "↑ 日银正常化预期约束",
+      "change_reason": "避险需求与债券拍卖偏弱相互抵消，固定期限收益率没有新的日变动；会议纪要尚未公布。",
+      "evidence": "财政部28日2Y 4.85%、10Y 5.04%，较24日均0bp；2Y拍卖投标倍数2.47，前次2.65。",
+      "sources": [
+        "S04",
+        "S18",
+        "S24"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↓ 科技盈利预期代理承压",
+      "yesterday": "↓ 工业盈利广度代理减弱",
+      "change_reason": "出口限制可能压缩可服务市场，科技相对走弱属于市场代理，不是已观测的分析师EPS一致预期下修。",
+      "evidence": "28日纳指较24日跌0.38%、标普跌0.16%；港股跌1.38%、韩国股指跌2.05%。",
+      "sources": [
+        "S01",
+        "S08",
+        "S21",
+        "S23"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↕ 波动回升、信用待更新",
+      "yesterday": "↕ 年末交易深度与信用基线",
+      "change_reason": "VIX上行与国债投标倍数下降反映价格和需求代理的变化，不等同资金净流出；信用序列仍有发布时滞。",
+      "evidence": "28日VIX 15.43，24日14.82；5Y拍卖投标倍数2.26，前次2.37；23日HY OAS为3.55%。",
+      "sources": [
+        "S05",
+        "S06",
+        "S19",
+        "S25"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↑ 古巴冲突与外交风险",
+      "yesterday": "↑ 伊拉克紧张局势延续",
+      "change_reason": "实际冲突及外交回应扩大尾部风险，油价收低说明不能直接断言新一轮实物短缺。",
+      "evidence": "28日Reuters、AP报道美国打击古巴及其后续外交回应；Brent期货结算下跌0.7%。",
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "↓ 货物净出口约束加重",
+      "evidence": "12月28日公布11月货物逆差1627亿美元，10月1497亿美元；11月出口2109亿美元、进口3736亿美元。",
+      "sources": [
+        "S07",
+        "S24"
+      ]
+    },
+    "inflation": {
+      "state": "↕ 能源回落、贸易成本风险",
+      "evidence": "28日Brent期货90.15美元（-0.7%）、WTI 79.89美元（-1.3%）；芯片限制预计1月1日成为法律。",
+      "sources": [
+        "S11",
+        "S08",
+        "S09"
+      ]
+    },
+    "rates": {
+      "state": "→ 美债长端高位持平",
+      "evidence": "财政部28日2Y 4.85%、10Y 5.04%，较24日均0bp；2Y拍卖投标倍数2.47，前次2.65。",
+      "sources": [
+        "S04",
+        "S18",
+        "S24"
+      ]
+    },
+    "earnings": {
+      "state": "↓ 科技盈利预期代理承压",
+      "evidence": "28日纳指较24日跌0.38%、标普跌0.16%；港股跌1.38%、韩国股指跌2.05%。",
+      "sources": [
+        "S01",
+        "S08",
+        "S21",
+        "S23"
+      ]
+    },
+    "liquidity": {
+      "state": "↕ 波动回升、信用待更新",
+      "evidence": "28日VIX 15.43，24日14.82；5Y拍卖投标倍数2.26，前次2.37；23日HY OAS为3.55%。",
+      "sources": [
+        "S05",
+        "S06",
+        "S19",
+        "S25"
+      ]
+    },
+    "geopolitics": {
+      "state": "↑ 古巴冲突与外交风险",
+      "evidence": "28日Reuters、AP报道美国打击古巴及其后续外交回应；Brent期货结算下跌0.7%。",
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    },
+    "overall": {
+      "state": "Risk-Off / 科技限制与地缘风险压制节后反弹",
+      "evidence": "28日四项美国股指均收跌、VIX上升，美元走强；油价回落且2Y与10Y固定期限持平，风险厌恶为温和而非全面流动性冲击。",
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S11"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7418.97",
+      "change_1d": "-0.16%",
+      "change_5d": "+1.61%",
+      "signal": "节后回落",
+      "driver": "科技及旅行板块回落，假期后风险溢价温和上升。",
+      "status": "28日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "25090.63",
+      "change_1d": "-0.38%",
+      "change_5d": "+0.81%",
+      "signal": "节后回落",
+      "driver": "科技出口管制及增长股相对压力；日跌幅高于标普。",
+      "status": "28日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50481.92",
+      "change_1d": "-0.11%",
+      "change_5d": "+1.83%",
+      "signal": "节后回落",
+      "driver": "科技及旅行板块回落，假期后风险溢价温和上升。",
+      "status": "28日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2692.19",
+      "change_1d": "-0.34%",
+      "change_5d": "+0.19%",
+      "signal": "节后回落",
+      "driver": "科技及旅行板块回落，假期后风险溢价温和上升。",
+      "status": "28日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S01",
+        "S02",
+        "S03",
+        "S10"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "15.43",
+      "change_1d": "+4.12%",
+      "change_5d": "-11.27%",
+      "signal": "波动回升",
+      "driver": "28日新事件后隐含波动回升但低于18日。",
+      "status": "28日16:15 EST行情收盘，非日内快照",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "0bp",
+      "change_5d": "+4bp",
+      "signal": "高位持平",
+      "driver": "固定期限收益率，拍卖需求与避险因素共同约束融资成本。",
+      "status": "财政部28日CMT，非盘中交易报价",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S04",
+        "S13",
+        "S14",
+        "S15",
+        "S24"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.87%",
+      "change_1d": "+1bp",
+      "change_5d": "+5bp",
+      "signal": "小幅上行",
+      "driver": "固定期限收益率，拍卖需求与避险因素共同约束融资成本。",
+      "status": "财政部28日CMT，非盘中交易报价",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S04",
+        "S13",
+        "S14",
+        "S15",
+        "S24"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.04%",
+      "change_1d": "0bp",
+      "change_5d": "+6bp",
+      "signal": "高位持平",
+      "driver": "固定期限收益率，拍卖需求与避险因素共同约束融资成本。",
+      "status": "财政部28日CMT，非盘中交易报价",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S04",
+        "S13",
+        "S14",
+        "S15",
+        "S24"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.44%",
+      "change_1d": "+1bp",
+      "change_5d": "+7bp",
+      "signal": "小幅上行",
+      "driver": "固定期限收益率，拍卖需求与避险因素共同约束融资成本。",
+      "status": "财政部28日CMT，非盘中交易报价",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S04",
+        "S13",
+        "S14",
+        "S15",
+        "S24"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "+19bp",
+      "change_1d": "0bp",
+      "change_5d": "+2bp",
+      "signal": "正斜率持平",
+      "driver": "10Y减2Y；不直接等同期限溢价。",
+      "status": "财政部28日同口径曲线",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S04",
+        "S15"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "$90.15",
+      "change_1d": "-0.7%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "期货回落",
+      "driver": "古巴不是主要产油国，油市仍关注中东供应与需求约束。",
+      "status": "28日媒体报道期货结算；未核实同合约5D",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S03",
+        "S11"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "$79.89",
+      "change_1d": "-1.3%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "期货回落",
+      "driver": "实际供应与需求预期共同影响价格，未证明古巴冲突直接减少供应。",
+      "status": "28日媒体报道期货结算；未核实同合约5D",
+      "as_of": "2026-12-28",
+      "sources": [
+        "S11"
+      ]
+    },
+    {
+      "asset": "US Broad Dollar Index",
+      "level": "125.3748",
+      "change_1d": "-0.27%",
+      "change_5d": "-0.32%",
+      "signal": "最新正式观测回落",
+      "driver": "广义美元为贸易加权指数，区别于28日即时美元指数涨势。",
+      "status": "FRED于28日公布24日观测，28日广义值未公布",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S16",
+        "S17"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "美国节前24日价格为最新基线，节后交易待验证。",
+      "today": "28日完整现金盘四股指回落，VIX上升4.12%。",
+      "why": "新的交易时段可以验证风险溢价变化，但不能将全部跌幅归因于单一事件。",
+      "sources": [
+        "S01",
+        "S03",
+        "S05"
+      ]
+    },
+    {
+      "yesterday": "芯片出口限制为待进一步确认的政策风险。",
+      "today": "27日总统表示不签署但允许法案成为法律；AP报道预计1月1日生效。",
+      "why": "关注实施、豁免和反制，而不是把总统表态写成所有限制已执行。",
+      "sources": [
+        "S08",
+        "S09",
+        "S21"
+      ]
+    },
+    {
+      "yesterday": "新增美国贸易与库存数据尚未公布。",
+      "today": "11月货物逆差初值扩大至1627亿美元，出口下降、进口增加。",
+      "why": "净出口可能拖累增长，库存估计的不确定性限制对GDP的直接推断。",
+      "sources": [
+        "S07",
+        "S24"
+      ]
+    },
+    {
+      "yesterday": "地缘风险集中关注伊拉克与中东实际供应。",
+      "today": "古巴冲突及外交风险成为新增焦点，原油期货收低。",
+      "why": "旅行行业、美元和风险溢价先反应；实物能源缺口仍需另证。",
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "芯片出口管制立法｜科技盈利与供应链约束",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-27 EST（总统表态日，精确时刻未核实）",
+      "event_time_sgt": "2026-12-28 SGT（媒体报道，精确事件时刻未核实）",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Reuters与AP报道，总统27日表示不签署芯片出口控制法案但允许其成为法律，改变此前公开签署意向。AP报道预期1月1日生效；设备、先进芯片和追踪义务涉及全球供应链，具体豁免及后续执行仍待核实。",
+      "what_changed": "昨日风险仍主要是法案立法进展与节前市场预期。现在总统明确不签署但不阻止其生效，节后纳指、港股及韩国股市相对承压；实际实施、企业订单和反制仍是不同事件。",
+      "why_it_matters": "出口范围、合规成本和反制措施可能降低科技企业的可服务市场并影响未来盈利质量。",
+      "transmission": "出口限制→可服务市场与合规成本→盈利预期→科技股与信用风险溢价",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "S&P 500",
+        "USD/CNH"
+      ],
+      "confirmation": "核对最终法律及执行文件，观察半导体相对宽基走势与公司正式订单、指引变化。",
+      "invalidation": "若执行范围较窄、豁免清晰且企业订单和相对收益持续改善，则降低风险权重。",
+      "theme_id": "ai_earnings",
+      "sources": [
+        "S08",
+        "S09",
+        "S21",
+        "S01",
+        "S23"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "古巴冲突升级｜风险溢价与实物能源分化",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-28 EST（报道日，精确时刻未核实）",
+      "event_time_sgt": "2026-12-28 SGT（报道日，精确时刻未核实）",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Reuters和AP报道美国对古巴军事目标实施打击，古巴及多国作出外交回应。旅行相关股票承压，美元走强；原油期货早段上升后回落，尚无证据确认古巴事件造成重大石油供应损失。",
+      "what_changed": "昨日重点关注伊拉克警戒和实际装运。28日新增古巴冲突及外交回应形成新的风险窗口，并已有事件后的美国股市、美元和原油价格观察；能源价格未与风险新闻同向。",
+      "why_it_matters": "外交升级可提高旅行、保险及风险资产风险溢价，但油价需由真实产量、出口或航运损失印证。",
+      "transmission": "冲突→外交与旅行风险→保险与需求预期→权益、美元及信用风险溢价",
+      "affected_assets": [
+        "VIX",
+        "S&P 500",
+        "Brent"
+      ],
+      "confirmation": "观察外交措施、旅行运营变化、风险溢价以及实际能源装运，而不是仅凭油价初次反应确认供应短缺。",
+      "invalidation": "若冲突未扩散、航运稳定且风险溢价持续回落，则弱化进一步冲击假设。",
+      "theme_id": "geopolitics_energy",
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "美国11月货物逆差扩大｜净出口与库存约束",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-28 08:30 EST",
+      "event_time_sgt": "2026-12-28 21:30 SGT",
+      "importance": "★★★★",
+      "direction": "Mixed / 混合",
+      "what_happened": "美国人口普查局28日公布11月货物贸易逆差初值1627亿美元，比10月1497亿美元扩大130亿美元；出口减少66亿美元，进口增加65亿美元。批发库存环比估计+0.2%、零售库存-0.1%，两者置信区间均包含零。",
+      "what_changed": "昨日仅有本周贸易、库存日程。今日已获得具体初值，新增证据是名义货物净出口走弱而进口仍增长，不能把库存估计直接当成确定的实际经济变化。",
+      "why_it_matters": "货物净出口可能拖累实际GDP，但进口增加也可能反映国内需求或库存安排，需要价格调整和服务贸易数据确认。",
+      "transmission": "贸易初值→实际净出口与库存贡献→增长及政策预期→周期股和国债",
+      "affected_assets": [
+        "US 2Y",
+        "US 10Y",
+        "Russell 2000"
+      ],
+      "confirmation": "关注后续完整贸易、实际消费及GDP估计，结合周期股相对收益验证需求。",
+      "invalidation": "若实际出口恢复、国内消费稳健且完整GDP估计未恶化，则削弱净出口拖累解释。",
+      "theme_id": "growth_macro",
+      "sources": [
+        "S07",
+        "S24"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美联储12月FOMC会议纪要",
+    "date": "2026-12-30",
+    "et": "2026-12-30 14:00 EST",
+    "sgt": "2026-12-31 03:00 SGT",
+    "consensus": "尚无法可靠确认",
+    "previous": "12月会议已上调目标区间；28日固定期限2Y 4.85%、10Y 5.04%。",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "纪要将提供委员在增长、通胀及进一步紧缩上的讨论信息，当前高长端收益率意味着政策路径变化对久期估值尤为重要。",
+    "first_market": "US 2Y",
+    "bull_interpretation": "若纪要体现政策数据依赖且短端收益率回落，科技估值的折现率约束可能减轻。",
+    "bear_interpretation": "若纪要强化持续紧缩预期且长短端上升，风险资产融资与估值可能继续受压。",
+    "watch_first": [
+      "观察美国2Y及10Y收益率的同步或分化，区分政策预期与长端融资成本。",
+      "观察纳指相对标普与VIX，确认科技走弱是否与收益率上升共同发生。",
+      "观察信用利差及美元，检验政策重定价是否扩散至融资条件。"
+    ],
+    "sources": [
+      "S12",
+      "S04",
+      "S26"
+    ]
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美联储12月FOMC会议纪要",
+      "date": "2026-12-30",
+      "et": "2026-12-30 14:00 EST",
+      "sgt": "2026-12-31 03:00 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "12月会议已上调目标区间；28日固定期限2Y 4.85%、10Y 5.04%。",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "纪要将提供委员在增长、通胀及进一步紧缩上的讨论信息，当前高长端收益率意味着政策路径变化对久期估值尤为重要。",
+      "first_market": "US 2Y",
+      "bull_interpretation": "若纪要体现政策数据依赖且短端收益率回落，科技估值的折现率约束可能减轻。",
+      "bear_interpretation": "若纪要强化持续紧缩预期且长短端上升，风险资产融资与估值可能继续受压。",
+      "watch_first": [
+        "观察美国2Y及10Y收益率的同步或分化，区分政策预期与长端融资成本。",
+        "观察纳指相对标普与VIX，确认科技走弱是否与收益率上升共同发生。",
+        "观察信用利差及美元，检验政策重定价是否扩散至融资条件。"
+      ],
+      "sources": [
+        "S12",
+        "S04",
+        "S26"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "三项新信息与跨资产确认",
+      "summary": "芯片法案总统表态、古巴冲突及美国货物贸易初值构成节后新增信息。",
+      "paragraphs": [
+        "科技股相对走弱、VIX上升与美元走强提供方向观察，但不能证明每个事件的独立贡献；油价回落提示能源供给冲击尚未获证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S07",
+        "S08",
+        "S10",
+        "S11"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实重要公司在过去24小时内发布正式财报或未来72小时正式财报日程。",
+      "paragraphs": [
+        "芯片股相对收益为盈利预期代理，不能代替分析师一致预期或公司新指引；待公司披露订单、合规及收入影响。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S08",
+        "S21"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "11月贸易及库存初值公布",
+      "summary": "货物逆差1627亿美元，10月1497亿美元；批发库存+0.2%、零售库存-0.1%为名义环比初值。",
+      "paragraphs": [
+        "两项库存变动的90%置信区间包含零。净出口方向可能拖累增长，但需价格调整、服务贸易及完整GDP数据确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07",
+        "S24"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "联储纪要确认日程",
+      "summary": "美联储官方日历显示12月30日14:00 EST公布12月8—9日会议纪要。",
+      "paragraphs": [
+        "周一财政部2Y与10Y固定期限持平，说明尚未发生明确的日度利率重定价；关注纪要公布后的短端反应。"
+      ],
+      "tables": [],
+      "sources": [
+        "S12",
+        "S04",
+        "S24"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "古巴冲突及外交回应",
+      "summary": "Reuters和AP确认美国对古巴打击及相关外交回应，旅行相关股票受到压力。",
+      "paragraphs": [
+        "中国公开谴责打击并提示旅行风险。尚未确认重大新增原油供应损失，油价结算反而下跌。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "芯片政策与区域表现",
+      "summary": "美国芯片法案预计1月1日成为法律，可能涉及中国及荷兰、日本、韩国的设备和供应链。",
+      "paragraphs": [
+        "港股与韩国股指28日分别下跌1.38%和2.05%，欧洲STOXX 600反而上涨0.4%；日本政策正常化及加拿大年末假期后交易深度仍需关注，未核实新增加拿大重大政策。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S08",
+        "S09",
+        "S21",
+        "S23",
+        "S27"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未核实28日新的重大指数调整正式公告。",
+      "paragraphs": [
+        "分离市场相对收益与实际被动调仓，等待指数提供商生效通知后确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "市场代理分化",
+      "summary": "VIX由14.82升至15.43，美元即时报价走强，美债拍卖需求偏弱。",
+      "paragraphs": [
+        "上述属于市场价格或拍卖需求代理，非机构真实净流量；信用OAS最新独立核实值仍是23日3.55%。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S05",
+        "S18",
+        "S19",
+        "S25"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实节后ETF净申赎及份额变化。",
+      "paragraphs": [
+        "价格下降不能等同资金净赎回；关注基金管理人公布的份额变化并按真实交易日核对。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "VIX收盘回升",
+      "summary": "28日16:15 EST VIX为15.43，较24日14.82上升4.12%，仍低于18日17.39。",
+      "paragraphs": [
+        "同一口径历史收盘与独立供应商确认一致；尚无可靠Gamma、0DTE及翻转点证据，不填造仓位或支撑阻力。"
+      ],
+      "tables": [],
+      "sources": [
+        "S05",
+        "S06"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "国债曲线及完成拍卖",
+      "summary": "财政部28日2Y 4.85%、10Y 5.04%，均持平；5Y 4.87%、30Y 5.44%，均升1bp。",
+      "paragraphs": [
+        "Dow Jones报道2Y公开发行690亿美元、高收益率4.864%、WI 4.863%（+0.1bp尾差）、投标倍数2.47，间接56%；FinancialJuice报道WI 4.860%（+0.4bp）、直接34.14%、一级交易商9.86%、间接56.01%，WI因报价时点不同需区别。5Y公开发行700亿美元、高收益率4.888%、WI 4.881%（+0.7bp）、投标倍数2.26、间接61.4%；直接及一级交易商分配尚无法可靠确认。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S18",
+        "S19",
+        "S20",
+        "S24"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "期货结算回落",
+      "summary": "Reuters报道28日Brent、WTI期货结算90.15和79.89美元/桶，分别下降0.7%和1.3%。",
+      "paragraphs": [
+        "古巴冲突并不自动造成全球供给损失。若中东装运实际减少，油价才可能通过通胀预期与利率压制风险资产；现货与期货、合约及观测日必须分开。"
+      ],
+      "tables": [],
+      "sources": [
+        "S03",
+        "S11"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未确认新AI算力、数据中心或能源基础设施融资正式完成。",
+      "paragraphs": [
+        "持续高企的固定期限收益率与出口限制可能改变资本开支回报，需公司或项目方披露实际融资与现金流后验证。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S08",
+        "S21"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "节后新增市场事件",
+      "summary": "28日美国货物贸易初值公布，古巴冲突及外交回应得到两家媒体报道；美国股市完整交易结束。",
+      "paragraphs": [
+        "27日总统芯片法案表态为已发生事件，具体生效日尚未到来；古巴精确事件时间未独立核实，不将报道时间冒充事件时间。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S07",
+        "S08",
+        "S10",
+        "S22"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "风险资产温和承压",
+      "summary": "标普与纳指回落、VIX升高，美元走强，但2Y与10Y固定期限收益率持平且能源期货下跌。",
+      "paragraphs": [
+        "若科技限制实际压缩订单且融资风险上升，将加深估值压力；若能源稳定、风险溢价回落则不支持全面供给冲击。等待纪要和公司实际披露。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05",
+        "S11",
+        "S12",
+        "S21"
+      ]
+    }
+  },
+  "top_risks": [
+    {
+      "risk": "芯片限制落地及贸易反制超预期",
+      "why_not_fully_priced": "总统不签署但允许生效，实施与豁免尚不清晰，企业盈利影响缺少正式指引。",
+      "trigger": "执行文件范围扩大或正式反制导致订单、供货或客户成本变化。",
+      "transmission": "贸易限制→供应链成本与订单→科技盈利和风险溢价",
+      "first_asset": "Nasdaq Composite",
+      "theme_id": "ai_earnings",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "S08",
+        "S09",
+        "S21"
+      ]
+    },
+    {
+      "risk": "古巴冲突进一步扩散",
+      "why_not_fully_priced": "风险资产已温和回落，但外交、旅行和实际物流影响尚未充分核实。",
+      "trigger": "新的外交限制或运营中断出现并得到独立核实。",
+      "transmission": "地缘升级→旅行及融资风险→波动与信用溢价",
+      "first_asset": "VIX",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "S03",
+        "S10",
+        "S11",
+        "S22"
+      ]
+    },
+    {
+      "risk": "高利率与增长压力共振",
+      "why_not_fully_priced": "贸易逆差初值与拍卖需求走弱是新观察，会议纪要尚未公开。",
+      "trigger": "纪要加强紧缩预期且收益率上升与周期股、信用共同走弱。",
+      "transmission": "净出口及折现率→盈利质量与融资成本→权益信用",
+      "first_asset": "US 2Y",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "sources": [
+        "S07",
+        "S04",
+        "S12",
+        "S18",
+        "S19"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "芯片政策按已报道路径推进，冲突未扩大且纪要未大幅超预期。",
+      "expected_market_reaction": "年末交易延续行业分化，科技风险溢价和高利率限制全面反弹。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "US 10Y",
+        "VIX"
+      ],
+      "what_confirms_it": "科技相对收益承压但信用未明显扩张，收益率变化有限。",
+      "what_invalidates_it": "出现实际供应中断或政策紧缩预期急剧改变。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "20%（主观情景权重）",
+      "trigger": "出口执行范围较窄、外交风险缓解、纪要体现数据依赖。",
+      "expected_market_reaction": "风险溢价收敛，久期资产及周期股相对表现改善。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "Russell 2000",
+        "VIX"
+      ],
+      "what_confirms_it": "收益率稳定或下降、权益广度改善且波动回落。",
+      "what_invalidates_it": "新贸易反制或信用溢价持续扩大。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "30%（主观情景权重）",
+      "trigger": "出口限制与反制升级、冲突扩散或联储纪要强化紧缩。",
+      "expected_market_reaction": "科技与信用承压，美元及隐含波动可能上升；原油方向取决实际供给。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "US 2Y",
+        "VIX",
+        "Brent"
+      ],
+      "what_confirms_it": "事件后科技相对走弱与信用、波动或利率压力共振。",
+      "what_invalidates_it": "冲突未扩散、企业指引稳定且风险溢价收敛。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27"
+  ]
+}
