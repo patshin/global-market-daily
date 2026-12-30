@@ -1,0 +1,953 @@
+{
+  "schema_version": "1.1.0",
+  "date": "2026-12-30",
+  "edition": "Morning Official",
+  "edition_status": "official",
+  "timezone": "Asia/Singapore",
+  "publication_cycle": {
+    "status": "official",
+    "cycle": "morning",
+    "is_final": true,
+    "archive_eligible": true,
+    "market_lens_native_eligible": true
+  },
+  "publication_policy": {
+    "effective_date": "2026-10-08",
+    "no_evening_edition": true,
+    "is_canonical_daily": true
+  },
+  "source_mode": "native_daily",
+  "section_order": [
+    "top_catalysts",
+    "earnings",
+    "us_macro",
+    "central_banks",
+    "geopolitics",
+    "regional_policy",
+    "index_changes",
+    "flows",
+    "etf",
+    "options",
+    "treasury",
+    "commodities",
+    "financing",
+    "breaking_news",
+    "market_impact"
+  ],
+  "last_updated": "2026-12-30T09:05:08+08:00",
+  "data_cutoff_sgt": "2026-12-30 09:05 SGT",
+  "data_cutoff_et": "2026-12-29 20:05 EST",
+  "sources_path": "data/sources/2026-12-30.json",
+  "run_timing": {
+    "scheduled_for_sgt": "2026-12-30T09:00:00+08:00",
+    "started_at_sgt": "2026-12-30T08:59:02+08:00",
+    "research_cutoff_sgt": "2026-12-30T09:05:08+08:00",
+    "mode": "morning",
+    "note": "北京时间周三独立研究；美国29日完整现金盘收盘，财政部29日CMT已发布；FRED部分序列尚滞后。"
+  },
+  "comparison_basis": "与12月29日正式晨报比较。美股及VIX以29日对28日、21日收盘计算1D与5D；国债用财政部同日固定期限曲线；广义美元为24日对23日及17日。油价为期货结算，未确认同合约5D时留缺。",
+  "thesis": "美国长端融资成本抬升与AI安全风险叠加，成为年末风险资产估值的主要约束。住房价格增速放缓而短端收益率未升，显示增长与长端折现压力并不同向；等待联储纪要验证政策路径。",
+  "dominant_narrative": "12月29日标普收7393.40、纳指24936.33，较28日分别跌0.34%和0.61%，VIX升至15.55。Alphabet在29日披露24—25日测试环境遭入侵、两款Gemini模型代码被复制，尚无证据显示客户或训练数据被访问；未核实损失金额，股价下跌不能直接等同盈利下修。7年期国债440亿美元拍卖高收益率4.985%，投标倍数2.30低于前次2.43；财政部2Y持平4.85%、10Y升3bp至5.07%。FHFA十月季调房价环比下降0.6%，Case-Shiller全国同比1.9%低于前值2.1%，但两者季调月度变化不完全一致。海湾航运风险仍在，Brent期货反而收低至89.37美元。联储纪要将于北京时间31日03:00公布，尚未获得内容。",
+  "signal_panel": {
+    "growth_impulse": {
+      "label": "增长脉冲",
+      "current": "↓ 住房价格动能放缓",
+      "yesterday": "↓ 货物净出口约束加重",
+      "change_reason": "10月房价指标公布，融资负担约束地产需求及抵押品升值；不同样本与季调结果不完全一致，不能等同GDP收缩。",
+      "evidence": "29日FHFA公布10月季调环比-0.6%（9月修正+0.1%），Case-Shiller全国同比1.9%（9月2.1%）、季调环比+0.1%。",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "inflation_impulse": {
+      "label": "通胀脉冲",
+      "current": "↓ 能源价格代理回落",
+      "yesterday": "↕ 能源回落、贸易成本风险",
+      "change_reason": "原油结算下跌减弱边际能源成本压力，海湾航运风险仍可能反向传导；这不是新增CPI观测。",
+      "evidence": "29日Brent期货89.37美元/桶（-0.87%），WTI 78.93美元/桶（-1.20%）；现货系列最新仅22日。",
+      "sources": [
+        "S13",
+        "S14",
+        "S23",
+        "S24"
+      ]
+    },
+    "rates_pressure": {
+      "label": "利率压力",
+      "current": "↑ 长端折现压力增加",
+      "yesterday": "→ 美债长端高位持平",
+      "change_reason": "7年期拍卖需求较弱，短端不变而长端上行，融资及估值约束增强；不能据此单独认定期限溢价变化。",
+      "evidence": "财政部29日2Y 4.85%（0bp）、10Y 5.07%（+3bp），7Y拍卖高收益率4.985%、投标倍数2.30（前次2.43）。",
+      "sources": [
+        "S04",
+        "S05",
+        "S11",
+        "S12"
+      ]
+    },
+    "earnings_revision": {
+      "label": "盈利修正",
+      "current": "↓ 科技盈利风险代理走弱",
+      "yesterday": "↓ 科技盈利预期代理承压",
+      "change_reason": "正式安全披露提高潜在合规与研发保护成本，纳指相对走弱是市场代理，不是分析师EPS一致预期已下修。",
+      "evidence": "29日纳指-0.61%、标普-0.34%，Alphabet 8-K确认两款模型代码被复制，Reuters报道股价跌约1.6%。",
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08"
+      ]
+    },
+    "liquidity": {
+      "label": "流动性",
+      "current": "↕ 波动微升、信用收窄",
+      "yesterday": "↕ 波动回升、信用待更新",
+      "change_reason": "股票风险价格与上一交易日信用指标分化；拍卖需求不是机构资金净流量，不能据此判断系统流动性冲击。",
+      "evidence": "VIX 29日15.55（+0.78%）；ICE BofA高收益OAS最新28日3.52%，24日3.53%；7Y投标倍数2.30。",
+      "sources": [
+        "S06",
+        "S11",
+        "S12",
+        "S17",
+        "S22"
+      ]
+    },
+    "geopolitical_risk": {
+      "label": "地缘风险",
+      "current": "↑ 外交及航运风险延续",
+      "yesterday": "↑ 古巴冲突与外交风险",
+      "change_reason": "伊朗谈判条件及油轮事件增加物流和保险尾部风险，古巴断交扩大外交不确定性，但未证实新增全面实物供应中断。",
+      "evidence": "29日Reuters及WSJ报道海湾船舶遇袭与伊朗谈判条件；Reuters报道古巴断交及国际回应，原油结算下跌。",
+      "sources": [
+        "S13",
+        "S14",
+        "S18",
+        "S25"
+      ]
+    }
+  },
+  "market_regime": {
+    "growth": {
+      "state": "↓ 住房价格动能放缓",
+      "evidence": "29日FHFA公布10月季调环比-0.6%（9月修正+0.1%），Case-Shiller全国同比1.9%（9月2.1%）、季调环比+0.1%。",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "inflation": {
+      "state": "↓ 能源价格代理回落",
+      "evidence": "29日Brent期货89.37美元/桶（-0.87%），WTI 78.93美元/桶（-1.20%）；现货系列最新仅22日。",
+      "sources": [
+        "S13",
+        "S14",
+        "S23",
+        "S24"
+      ]
+    },
+    "rates": {
+      "state": "↑ 长端折现压力增加",
+      "evidence": "财政部29日2Y 4.85%（0bp）、10Y 5.07%（+3bp），7Y拍卖高收益率4.985%、投标倍数2.30（前次2.43）。",
+      "sources": [
+        "S04",
+        "S05",
+        "S11",
+        "S12"
+      ]
+    },
+    "earnings": {
+      "state": "↓ 科技盈利风险代理走弱",
+      "evidence": "29日纳指-0.61%、标普-0.34%，Alphabet 8-K确认两款模型代码被复制，Reuters报道股价跌约1.6%。",
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08"
+      ]
+    },
+    "liquidity": {
+      "state": "↕ 波动微升、信用收窄",
+      "evidence": "VIX 29日15.55（+0.78%）；ICE BofA高收益OAS最新28日3.52%，24日3.53%；7Y投标倍数2.30。",
+      "sources": [
+        "S06",
+        "S11",
+        "S12",
+        "S17",
+        "S22"
+      ]
+    },
+    "geopolitics": {
+      "state": "↑ 外交及航运风险延续",
+      "evidence": "29日Reuters及WSJ报道海湾船舶遇袭与伊朗谈判条件；Reuters报道古巴断交及国际回应，原油结算下跌。",
+      "sources": [
+        "S13",
+        "S14",
+        "S18",
+        "S25"
+      ]
+    },
+    "overall": {
+      "state": "Risk-Off / 长端融资与科技安全风险压制估值",
+      "evidence": "29日四大美股指数均下跌，纳指跌幅更大，VIX微升，10Y固定期限升3bp；最新信用利差未同步扩大，油价回落，尚非全面流动性冲击。",
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S17",
+        "S13"
+      ]
+    }
+  },
+  "market_tape": [
+    {
+      "asset": "S&P 500",
+      "level": "7393.40",
+      "change_1d": "-0.34%",
+      "change_5d": "+0.60%",
+      "signal": "权益回落",
+      "driver": "年末风险溢价微升，科技与高融资成本约束广泛反弹。",
+      "status": "29日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "asset": "Nasdaq Composite",
+      "level": "24936.33",
+      "change_1d": "-0.61%",
+      "change_5d": "-0.32%",
+      "signal": "权益回落",
+      "driver": "高估值科技与安全事件叠加，长端收益率上行压制久期估值。",
+      "status": "29日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "asset": "Dow Jones",
+      "level": "50455.94",
+      "change_1d": "-0.05%",
+      "change_5d": "+1.32%",
+      "signal": "权益回落",
+      "driver": "年末风险溢价微升，科技与高融资成本约束广泛反弹。",
+      "status": "29日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "asset": "Russell 2000",
+      "level": "2686.33",
+      "change_1d": "-0.22%",
+      "change_5d": "-0.35%",
+      "signal": "权益回落",
+      "driver": "年末风险溢价微升，科技与高融资成本约束广泛反弹。",
+      "status": "29日16:00 EST完整现金盘收盘",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "asset": "VIX",
+      "level": "15.55",
+      "change_1d": "+0.78%",
+      "change_5d": "-8.53%",
+      "signal": "隐波微升",
+      "driver": "当日股票回落，隐含波动边际上行但仍低于21日。",
+      "status": "29日16:15 EST行情收盘，非FRED日值",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S06",
+        "S22"
+      ]
+    },
+    {
+      "asset": "US 2Y",
+      "level": "4.85%",
+      "change_1d": "0bp",
+      "change_5d": "-1bp",
+      "signal": "高位持平",
+      "driver": "固定期限同口径；拍卖需求偏弱与政策预期影响融资成本。",
+      "status": "财政部29日CMT，非盘中交易报价",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "asset": "US 5Y",
+      "level": "4.89%",
+      "change_1d": "+2bp",
+      "change_5d": "+3bp",
+      "signal": "收益率上行",
+      "driver": "固定期限同口径；拍卖需求偏弱与政策预期影响融资成本。",
+      "status": "财政部29日CMT，非盘中交易报价",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "asset": "US 7Y",
+      "level": "4.97%",
+      "change_1d": "+3bp",
+      "change_5d": "+4bp",
+      "signal": "收益率上行",
+      "driver": "固定期限同口径；拍卖需求偏弱与政策预期影响融资成本。",
+      "status": "财政部29日CMT，非盘中交易报价",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "asset": "US 10Y",
+      "level": "5.07%",
+      "change_1d": "+3bp",
+      "change_5d": "+5bp",
+      "signal": "收益率上行",
+      "driver": "固定期限同口径；拍卖需求偏弱与政策预期影响融资成本。",
+      "status": "财政部29日CMT，非盘中交易报价",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "asset": "US 30Y",
+      "level": "5.46%",
+      "change_1d": "+2bp",
+      "change_5d": "+5bp",
+      "signal": "收益率上行",
+      "driver": "固定期限同口径；拍卖需求偏弱与政策预期影响融资成本。",
+      "status": "财政部29日CMT，非盘中交易报价",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05",
+        "S11"
+      ]
+    },
+    {
+      "asset": "US 2s10s",
+      "level": "+22bp",
+      "change_1d": "+3bp",
+      "change_5d": "+6bp",
+      "signal": "曲线陡峭化",
+      "driver": "短端持平而长端上升；不能直接等同期限溢价。",
+      "status": "财政部29日同口径曲线",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S04",
+        "S05"
+      ]
+    },
+    {
+      "asset": "Brent",
+      "level": "$89.37",
+      "change_1d": "-0.87%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "期货结算下跌",
+      "driver": "航运风险未推动持续涨价，需求、库存预期及薄量交易共同影响。",
+      "status": "29日媒体核实期货结算；未核实同合约5D",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S13",
+        "S14",
+        "S24"
+      ]
+    },
+    {
+      "asset": "WTI",
+      "level": "$78.93",
+      "change_1d": "-1.20%",
+      "change_5d": "尚无法可靠确认",
+      "signal": "期货结算下跌",
+      "driver": "航运风险未推动持续涨价，需求、库存预期及薄量交易共同影响。",
+      "status": "29日媒体核实期货结算；未核实同合约5D",
+      "as_of": "2026-12-29",
+      "sources": [
+        "S13",
+        "S14",
+        "S24"
+      ]
+    },
+    {
+      "asset": "US Broad Dollar Index",
+      "level": "125.3748",
+      "change_1d": "-0.27%",
+      "change_5d": "-0.32%",
+      "signal": "最新正式观测回落",
+      "driver": "贸易加权指数仍为24日观测，不能代表29日即时美元走势。",
+      "status": "FRED于28日发布24日观测，下次更新1月4日",
+      "as_of": "2026-12-24",
+      "sources": [
+        "S16"
+      ]
+    }
+  ],
+  "what_changed": [
+    {
+      "yesterday": "节后科技风险与出口限制压制股市。",
+      "today": "29日Alphabet正式披露模型代码失窃，纳指再跌0.61%。",
+      "why": "安全与知识产权风险影响未来成本和竞争优势，但无已确认盈利下修。",
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "yesterday": "28日2Y与10Y固定期限均持平。",
+      "today": "29日2Y仍为4.85%，10Y升3bp至5.07%，7Y拍卖需求偏弱。",
+      "why": "长端融资成本再升，风险资产折现压力加强；短端未出现同幅重定价。",
+      "sources": [
+        "S04",
+        "S05",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "yesterday": "美国货物贸易数据提示净出口压力。",
+      "today": "新增10月房价指标，FHFA环比-0.6%，Case-Shiller同比增速放缓至1.9%。",
+      "why": "住宅资产与抵押品增值放缓是融资敏感部门的增长风险线索，而非全国经济衰退证明。",
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    {
+      "yesterday": "信用OAS最新确认仍为23日；原油期货回落。",
+      "today": "FRED更新28日OAS至3.52%，29日原油结算继续下跌。",
+      "why": "信用与能源未出现与股票和国债同向的全面风险恶化。",
+      "sources": [
+        "S13",
+        "S14",
+        "S17"
+      ]
+    }
+  ],
+  "top_catalysts": [
+    {
+      "rank": 1,
+      "event": "Alphabet安全披露｜AI资产与盈利质量风险",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-29 09:24 EST（8-K接收时刻；入侵发生于24—25日）",
+      "event_time_sgt": "2026-12-29 22:24 SGT（披露；入侵具体时刻未核实）",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "Alphabet于12月29日提交8-K，确认24—25日独立测试环境发生入侵，两款Gemini模型代码被复制。公司称目前没有模型遭篡改或客户、训练数据被访问迹象，调查继续；未披露损失金额或模型权重是否外泄。",
+      "what_changed": "昨日主要讨论出口限制及节后科技回落；本次新增公司正式安全披露，29日Alphabet及纳指下跌，市场对AI竞争优势、资本投入回报和保护成本的关注增加。",
+      "why_it_matters": "AI模型资产的保护、研发与合规成本可能影响未来资本回报率和估值；尚不能把代码外泄等同于模型权重外泄或分析师盈利下修。",
+      "transmission": "安全事件→知识产权与防护成本→潜在竞争优势及利润率→科技估值与融资溢价",
+      "affected_assets": [
+        "Nasdaq Composite",
+        "S&P 500",
+        "VIX"
+      ],
+      "confirmation": "跟踪公司后续正式调查与成本披露，观察科技相对宽基及信用表现是否持续走弱。",
+      "invalidation": "若公司确认影响局限、业务和成本指引稳定，且科技相对收益修复，则降低事件风险权重。",
+      "theme_id": "ai_earnings",
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "rank": 2,
+      "event": "美国7年期国债拍卖｜长端融资需求偏弱",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-29 13:00 EST（结果报道时点）",
+      "event_time_sgt": "2026-12-30 02:00 SGT（结果报道时点）",
+      "importance": "★★★★★",
+      "direction": "Bearish / 偏空",
+      "what_happened": "29日美国440亿美元7年期国债拍卖高收益率4.985%，投标倍数2.30低于前次2.43，间接投标人份额约50.5%；两家报道的WI为4.970%和4.971%，对应1.5bp及1.4bp尾差。财政部29日10Y固定期限收益率5.07%。",
+      "what_changed": "昨日2年和5年拍卖偏弱但2Y与10Y固定期限未变；29日新一场7年期拍卖需求低于前次，10Y固定期限升3bp而2Y持平，长端折现压力出现新增价格证据。",
+      "why_it_matters": "长端债券需求偏弱可能抬高风险资产折现率和融资门槛；假期交易深度及拍卖技术因素亦可能影响结果，不能直接推断持续期限溢价变化。",
+      "transmission": "国债需求偏弱→长端收益率上行→融资成本及折现率增加→久期权益与信用承压",
+      "affected_assets": [
+        "US 10Y",
+        "US 2Y",
+        "Nasdaq Composite"
+      ],
+      "confirmation": "观察纪要公布后长短端是否持续分化，结合信用利差与科技股相对表现判断压力是否扩大。",
+      "invalidation": "若后续债券需求恢复、长端收益率回落且信用及久期权益改善，则减弱当前融资约束判断。",
+      "theme_id": "inflation_rates",
+      "sources": [
+        "S04",
+        "S05",
+        "S11",
+        "S12",
+        "S26"
+      ]
+    },
+    {
+      "rank": 3,
+      "event": "美国10月房价数据｜高利率下需求动能分化",
+      "status": "Released/Occurred",
+      "event_time_et": "2026-12-29 EST（官方发布日，精确时刻未核实）",
+      "event_time_sgt": "2026-12-29 SGT（发布日，精确时刻未核实）",
+      "importance": "★★★★",
+      "direction": "Mixed / 混合",
+      "what_happened": "FHFA于29日公布10月全国季调房价环比-0.6%，9月修正+0.1%，同比+1.5%。S&P同期公布Case-Shiller全国同比+1.9%低于9月2.1%，季调环比+0.1%；两个指标样本与方法不同，不能将房价同比放缓等同成交量下降。",
+      "what_changed": "昨日新增贸易数据提示净出口压力；今日两个住宅价格指数提供不同维度的新证据，年度涨幅趋缓，但季调月度读数分化，住房需求及抵押品压力仍需更多数据验证。",
+      "why_it_matters": "住宅价格增速下降与高抵押利率可能约束财富效应和地产融资，而季调结果分化要求避免仅凭一个月的房价读数推断整体经济收缩。",
+      "transmission": "房价及抵押融资成本→家庭财富与住宅投资→消费、增长和银行信用预期→周期资产",
+      "affected_assets": [
+        "Russell 2000",
+        "US 10Y",
+        "US 2Y"
+      ],
+      "confirmation": "后续观察住宅成交、按揭申请与贷款信用表现，并核实不同房价指数是否持续同向走弱。",
+      "invalidation": "若按揭成本下降、成交回升且价格数据稳定，则降低住房需求进一步放缓的情景权重。",
+      "theme_id": "growth_macro",
+      "sources": [
+        "S09",
+        "S10",
+        "S04"
+      ]
+    }
+  ],
+  "next_catalyst": {
+    "event": "美联储12月FOMC会议纪要",
+    "date": "2026-12-30",
+    "et": "2026-12-30 14:00 EST",
+    "sgt": "2026-12-31 03:00 SGT",
+    "consensus": "尚无法可靠确认",
+    "previous": "12月会议上调目标区间；29日财政部2Y 4.85%、10Y 5.07%，7Y拍卖需求较前次弱。",
+    "actual": "待公布",
+    "importance": "★★★★★",
+    "status": "Confirmed Upcoming",
+    "why_it_matters": "长端收益率已经上升，纪要可能揭示委员会对通胀、进一步紧缩和增长风险的权衡；纪要反映8—9日讨论而非此后数据。",
+    "first_market": "US 2Y",
+    "bull_interpretation": "若纪要显示政策仍依赖数据且短端回落，观察长端和科技股是否同步改善。",
+    "bear_interpretation": "若纪要强化继续紧缩预期且长短端共振上行，权益和信用融资条件可能承压。",
+    "watch_first": [
+      "观察2Y、10Y收益率在纪要发布后的变动，区分政策预期与长端风险。",
+      "观察纳指相对标普及VIX是否与利率共振，检验折现率冲击。",
+      "观察高收益信用利差与美元，待实际观测更新后判断融资条件是否恶化。"
+    ],
+    "sources": [
+      "S15",
+      "S04",
+      "S11",
+      "S27"
+    ]
+  },
+  "upcoming_market_watch": [
+    {
+      "event": "美联储12月FOMC会议纪要",
+      "date": "2026-12-30",
+      "et": "2026-12-30 14:00 EST",
+      "sgt": "2026-12-31 03:00 SGT",
+      "consensus": "尚无法可靠确认",
+      "previous": "12月会议上调目标区间；29日财政部2Y 4.85%、10Y 5.07%，7Y拍卖需求较前次弱。",
+      "actual": "待公布",
+      "importance": "★★★★★",
+      "status": "Confirmed Upcoming",
+      "why_it_matters": "长端收益率已经上升，纪要可能揭示委员会对通胀、进一步紧缩和增长风险的权衡；纪要反映8—9日讨论而非此后数据。",
+      "first_market": "US 2Y",
+      "bull_interpretation": "若纪要显示政策仍依赖数据且短端回落，观察长端和科技股是否同步改善。",
+      "bear_interpretation": "若纪要强化继续紧缩预期且长短端共振上行，权益和信用融资条件可能承压。",
+      "watch_first": [
+        "观察2Y、10Y收益率在纪要发布后的变动，区分政策预期与长端风险。",
+        "观察纳指相对标普及VIX是否与利率共振，检验折现率冲击。",
+        "观察高收益信用利差与美元，待实际观测更新后判断融资条件是否恶化。"
+      ],
+      "sources": [
+        "S15",
+        "S04",
+        "S11",
+        "S27"
+      ]
+    }
+  ],
+  "sections": {
+    "top_catalysts": {
+      "number": 1,
+      "title": "Top Market Catalysts",
+      "status": "三项新信息及风险传导",
+      "summary": "Alphabet安全披露、7年期拍卖及住宅价格数据构成三个重要新增证据。",
+      "paragraphs": [
+        "科技股与长端收益率变化提供市场验证；住房价格样本分化及信用观测时滞限制单一因果解释。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S07",
+        "S09",
+        "S10",
+        "S11"
+      ]
+    },
+    "earnings": {
+      "number": 2,
+      "title": "Important Earnings",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实过去24小时重要公司的正式财报或未来72小时正式财报安排。",
+      "paragraphs": [
+        "Alphabet的8-K属于安全事件披露，并非财报或盈利指引；科技相对收益为市场代理。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S07",
+        "S08"
+      ],
+      "reported": [],
+      "upcoming_72h": []
+    },
+    "us_macro": {
+      "number": 3,
+      "title": "US Macro",
+      "status": "美国10月房价数据公布",
+      "summary": "FHFA季调10月环比-0.6%、同比+1.5%；Case-Shiller全国同比+1.9%、季调环比+0.1%。",
+      "paragraphs": [
+        "FHFA九月环比修正为+0.1%，Case-Shiller九月同比2.1%；不同指数不可机械混合，抵押贷款利率高位可能影响住宅需求。"
+      ],
+      "tables": [],
+      "sources": [
+        "S09",
+        "S10"
+      ]
+    },
+    "central_banks": {
+      "number": 4,
+      "title": "Central Banks",
+      "status": "联储纪要待公布",
+      "summary": "官方日历确认12月30日14:00 EST公布12月8—9日会议纪要，即北京时间31日03:00。",
+      "paragraphs": [
+        "29日固定期限2Y持平而10Y升3bp，纪要需要区分政策路径与长端供需；未使用尚未发布的会议内容。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S15",
+        "S27"
+      ]
+    },
+    "geopolitics": {
+      "number": 5,
+      "title": "Geopolitics",
+      "status": "海湾航运与古巴外交风险",
+      "summary": "Reuters与WSJ报道海湾航运风险及伊朗谈判条件仍构成不确定性，古巴断交后的外交讨论持续。",
+      "paragraphs": [
+        "油价期货结算下跌不支持立即发生全面供给中断的判断；观察船运、保险及实际装运，而非用风险报道替代实物数据。"
+      ],
+      "tables": [],
+      "sources": [
+        "S13",
+        "S14",
+        "S18",
+        "S25"
+      ]
+    },
+    "regional_policy": {
+      "number": 6,
+      "title": "China / Japan / Europe / Canada Policy",
+      "status": "区域政策与风险分化",
+      "summary": "29日亚太及欧洲市场表现分化，全球科技风险与美国长端利率可能影响中国、日本、欧洲及加拿大融资环境。",
+      "paragraphs": [
+        "欧洲DAX市场快照小涨，日经及恒指表现与美国不同；未核实四地新的重大财政、地产或产业政策，不将旧政策当作新增事实。"
+      ],
+      "tables": [],
+      "sources": [
+        "S22",
+        "S25",
+        "S18"
+      ]
+    },
+    "index_changes": {
+      "number": 7,
+      "title": "Index Changes",
+      "status": "指数调整生效日在假期后",
+      "summary": "S&P DJI于28日发更正公告：IonQ将于1月4日开盘前替换Equitable Holdings进入S&P MidCap 400。",
+      "paragraphs": [
+        "29日Reuters报道IonQ股价上涨约8.4%；生效日期尚未到来，股价反应不能等同已经完成被动基金调仓。"
+      ],
+      "tables": [],
+      "sources": [
+        "S19",
+        "S02"
+      ]
+    },
+    "flows": {
+      "number": 8,
+      "title": "Capital Flows",
+      "status": "信用与股票波动分化",
+      "summary": "VIX 29日升至15.55，最新高收益OAS为28日3.52%，较24日收窄1bp。",
+      "paragraphs": [
+        "7Y拍卖投标倍数下降属于发行需求，VIX及OAS属于价格代理；没有可靠证据确认机构真实净流量。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S11",
+        "S12",
+        "S17"
+      ]
+    },
+    "etf": {
+      "number": 9,
+      "title": "ETF",
+      "status": "无重大新增事件",
+      "summary": "无重大新增事件。未可靠核实29日主要ETF净申赎、份额及现金流的正式观测。",
+      "paragraphs": [
+        "价格和成交不能替代管理人披露的基金份额变化；指数调整计划也不等同实际被动资金净流。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S19"
+      ]
+    },
+    "options": {
+      "number": 10,
+      "title": "Options",
+      "status": "VIX边际上行",
+      "summary": "29日16:15 EST VIX行情收15.55，28日15.43，21日17.00。",
+      "paragraphs": [
+        "隐波微升与股市回落相符，但5D仍下行；未可靠核实Gamma、翻转点或0DTE仓位，不以猜测填补。"
+      ],
+      "tables": [],
+      "sources": [
+        "S06",
+        "S22"
+      ]
+    },
+    "treasury": {
+      "number": 11,
+      "title": "Treasury",
+      "status": "7年期拍卖与曲线",
+      "summary": "29日财政部2Y 4.85%、5Y 4.89%、7Y 4.97%、10Y 5.07%、30Y 5.46%；2s10s扩大至22bp。",
+      "paragraphs": [
+        "440亿美元7Y拍卖高收益率4.985%，投标倍数2.30（前2.43），FinancialJuice：WI 4.970%、尾差1.5bp、一级交易商15.46%、直接34.01%、间接50.53%；Dow Jones WI 4.971%、尾差1.4bp。WI报价时点差异保留，财政部发行日12月31日；固定期限曲线不等同拍卖收益率。"
+      ],
+      "tables": [],
+      "sources": [
+        "S04",
+        "S05",
+        "S11",
+        "S12",
+        "S26"
+      ]
+    },
+    "commodities": {
+      "number": 12,
+      "title": "Commodities",
+      "status": "原油结算下跌",
+      "summary": "29日Brent期货89.37美元/桶（-0.87%）、WTI 78.93美元/桶（-1.20%）；Brent现货最新22日93.05美元。",
+      "paragraphs": [
+        "即使航运风险延续，油价期货结算仍下跌；若实际供给减少并持续推升油价，才可能经通胀预期及利率影响风险资产。现货和期货不能混作序列。"
+      ],
+      "tables": [],
+      "sources": [
+        "S13",
+        "S14",
+        "S23",
+        "S24"
+      ]
+    },
+    "financing": {
+      "number": 13,
+      "title": "Financing",
+      "status": "AI资本投入与安全成本观察",
+      "summary": "无重大新增事件。未可靠确认29日新AI算力、数据中心或电力项目融资正式交割。",
+      "paragraphs": [
+        "公司安全披露和长期收益率上行可能改变投资回报及风险预算，未取得正式融资金额与现金流资料，不将计划当成已部署资本。"
+      ],
+      "tables": [],
+      "sources": [
+        "S02",
+        "S04",
+        "S07",
+        "S08"
+      ]
+    },
+    "breaking_news": {
+      "number": 14,
+      "title": "Breaking News",
+      "status": "新公布的市场事件",
+      "summary": "29日Alphabet公布安全事件、FHFA及S&P发布10月房价数据，7Y国债完成拍卖。",
+      "paragraphs": [
+        "安全入侵发生于24—25日，29日为正式披露而非入侵日；纪要仍为未来事件，未填入未经公布的结果。"
+      ],
+      "tables": [],
+      "sources": [
+        "S07",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S15"
+      ]
+    },
+    "market_impact": {
+      "number": 15,
+      "title": "Cross-Asset Market Impact",
+      "status": "权益与长端风险共振",
+      "summary": "29日四美股指数回落，纳指相对弱于标普，VIX微升，10Y固定期限升3bp而2Y持平。",
+      "paragraphs": [
+        "若融资成本及科技安全成本继续上升，估值与信用可能承压；目前最新信用利差收窄且油价下跌，不支持全市场流动性危机假设。"
+      ],
+      "tables": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S13",
+        "S17"
+      ]
+    }
+  },
+  "top_risks": [
+    {
+      "risk": "AI安全及出口风险向盈利传导",
+      "why_not_fully_priced": "公司确认代码被复制，但损失金额、权重影响和后续投入尚未确定。",
+      "trigger": "公司进一步披露重大成本、业务影响或订单变化。",
+      "transmission": "安全与合规成本→竞争优势及盈利预期→科技估值与信用风险",
+      "first_asset": "Nasdaq Composite",
+      "theme_id": "ai_earnings",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "S02",
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "risk": "长端融资需求持续偏弱",
+      "why_not_fully_priced": "7Y拍卖需求下滑且长端收益率上行，纪要未发布，年末成交深度也可能放大波动。",
+      "trigger": "纪要后长短端进一步上行，后续债券需求仍弱且信用开始扩张。",
+      "transmission": "国债需求与政策预期→融资成本和折现率→权益与信用",
+      "first_asset": "US 10Y",
+      "theme_id": "inflation_rates",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "S04",
+        "S11",
+        "S12",
+        "S15"
+      ]
+    },
+    {
+      "risk": "海湾航运与古巴外交升级",
+      "why_not_fully_priced": "油价仍下跌，尚未观察到明确的全面供应中断；外交及实际物流损失仍有尾部不确定性。",
+      "trigger": "出现可独立核实的实际装运中断或新外交限制。",
+      "transmission": "地缘风险→物流与保险成本→商品、通胀及风险溢价",
+      "first_asset": "Brent",
+      "theme_id": "geopolitics_energy",
+      "lifecycle_state": "watch",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "sources": [
+        "S13",
+        "S14",
+        "S18"
+      ]
+    }
+  ],
+  "scenario_matrix": {
+    "base_case": {
+      "label": "基准",
+      "probability": "50%（主观情景权重）",
+      "trigger": "纪要未显著改变政策预期，安全事件尚无新增重大损失，海湾供给维持。",
+      "expected_market_reaction": "年末权益行业分化，长端高位限制全面反弹，信用未见广泛恶化。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "US 10Y",
+        "VIX"
+      ],
+      "what_confirms_it": "短端变动有限，科技相对承压但信用及波动未持续上升。",
+      "what_invalidates_it": "纪要导致利率急剧重定价，或出现新重大实际供给冲击。"
+    },
+    "bull_case": {
+      "label": "乐观",
+      "probability": "20%（主观情景权重）",
+      "trigger": "纪要表明紧缩仍取决于数据，安全影响有限且后续债券需求改善。",
+      "expected_market_reaction": "长端收益率回落，科技及其他久期资产风险溢价收敛。",
+      "assets_most_sensitive": [
+        "Nasdaq Composite",
+        "US 10Y",
+        "Russell 2000"
+      ],
+      "what_confirms_it": "长端回落、权益广度扩大、VIX及信用压力同时减轻。",
+      "what_invalidates_it": "新增重大公司损失或融资需求持续走弱。"
+    },
+    "bear_case": {
+      "label": "悲观",
+      "probability": "30%（主观情景权重）",
+      "trigger": "纪要强化进一步紧缩预期，安全成本或航运供应风险继续扩大。",
+      "expected_market_reaction": "长短端可能共振上行，科技估值与信用承压，原油取决实际供给。",
+      "assets_most_sensitive": [
+        "US 2Y",
+        "US 10Y",
+        "Nasdaq Composite",
+        "VIX"
+      ],
+      "what_confirms_it": "纪要后收益率上行且科技、信用与隐波共振走弱。",
+      "what_invalidates_it": "收益率回落、信用稳定或安全与供应影响明确受限。"
+    }
+  },
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27"
+  ]
+}
