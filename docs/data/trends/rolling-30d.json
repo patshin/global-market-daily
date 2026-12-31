@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-30",
-  "window_start": "2026-12-01",
-  "window_end": "2026-12-30",
+  "as_of": "2026-12-31",
+  "window_start": "2026-12-02",
+  "window_end": "2026-12-31",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 14,
-    "reconstructed_daily_days": 16,
+    "native_daily_days": 15,
+    "reconstructed_daily_days": 15,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -112,100 +112,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-01",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "risk_on",
-      "regime_label": "Selective risk-on / 科技修复与利率约束",
-      "dominant_theme_id": "market_structure",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↓",
-        "rates": "↓",
-        "earnings": "↑",
-        "liquidity": "↑",
-        "geopolitics": "→"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "2026-12-01 11月最后交易日科技延续修复但小盘滞后",
-          "evidence": "11月30日标普500、纳指继续上涨，Russell 2000接近平收；VIX低于11月20日急跌时的35.89。市场偏向大市值成长修复，广度尚不足以证明全面风险释放。 2026-11-30美国现金盘：标普500 7,344.73（+0.65%），纳指 24,479.21（+1.45%），道指 50,823.73（+0.10%），Russell 2000 2,751.26（+0.03%），VIX 21.96。",
-          "market_bias": "mixed",
-          "importance_level": 5,
-          "importance": "★★★★★",
-          "transmission": "事件与已完成行情→现金流预期→估值与风险溢价→信用和股票相对价格",
-          "confirmation": "下一完整现金盘中观察科技与小盘是否同向、波动率是否确认；以实际成交和公司公告验证，而非只看盘前。",
-          "invalidation": "若后续真实现金流、融资条款及市场广度与当前判断背离，则取消单一事件解释并重新审视驱动。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "china_industrial_policy",
-          "theme_label": "China Industrial Policy",
-          "category": "china_trade_policy",
-          "title": "2026-12-01 宏观增长与政策利率的可核约束",
-          "evidence": "中国11月制造业PMI 49.4，新订单仍低于50；美国10月JOLTS在12月1日10:00 EST发布，本期截止时不得填入实际值。 财政部2026-11-30固定期限收益率：2Y 4.74%（+5bp），10Y 4.93%（-1bp），30Y 5.31%；2s10s +19bp，曲线同口径比较。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "宏观实际数据与预期差→短端政策路径→长端期限溢价→美元融资与风险资产",
-          "confirmation": "核对下一官方经济数据与同日2Y、10Y变化，若增长和收益率同向则进一步区分实际利率与通胀预期。",
-          "invalidation": "如果官方数据转弱但长端收益率继续上升，需重新评估期限溢价、供给压力和通胀因素，避免单线归因。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "energy_inflation",
-          "theme_label": "Energy Inflation",
-          "category": "geopolitics_energy",
-          "title": "2026-12-01 原油供给风险与需求约束的交叉验证",
-          "evidence": "2026-11-30原油期货报道结算：Brent 90.44美元/桶（约-0.4%），WTI 82.40美元/桶（-0.82%）。Brent 2月较活跃合约，非到期的1月95.66；不跨合约计算。 11月30日Brent换月；到期的1月约95.66与2月较活跃合约90.44不能直接相减为当日跌幅。采用Reuters所报道的2月合约口径，WTI为82.40。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "运输与供给预期→同合约油价→通胀和企业成本→利率与风险资产估值",
-          "confirmation": "检查实际原油装运、库存和下一同交割月结算，确认涨跌是否与真实供给变化而非仅新闻情绪相符。",
-          "invalidation": "若运输与库存证据未显示实质短缺且同合约油价回落，应削弱供给溢价持续扩大的解释。",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "↑ 需求与市场表现需交叉验证",
-          "basis": "日报原文",
-          "evidence": "中国11月制造业PMI 49.4，新订单仍低于50；美国10月JOLTS在12月1日10:00 EST发布，本期截止时不得填入实际值。"
-        },
-        "inflation": {
-          "text": "↓ 能源成本变化",
-          "basis": "日报原文",
-          "evidence": "2026-11-30原油期货报道结算：Brent 90.44美元/桶（约-0.4%），WTI 82.40美元/桶（-0.82%）。Brent 2月较活跃合约，非到期的1月95.66；不跨合约计算。 中国11月制造业PMI 49.4，新订单仍低于50；美国10月JOLTS在12月1日10:00 EST发布，本期截止时不得填入实际值。"
-        },
-        "rates": {
-          "text": "↓ 官方曲线重定价",
-          "basis": "日报原文",
-          "evidence": "财政部2026-11-30固定期限收益率：2Y 4.74%（+5bp），10Y 4.93%（-1bp），30Y 5.31%；2s10s +19bp，曲线同口径比较。"
-        },
-        "earnings": {
-          "text": "↑ 盈利与估值分化",
-          "basis": "日报原文",
-          "evidence": "11月30日标普500、纳指继续上涨，Russell 2000接近平收；VIX低于11月20日急跌时的35.89。市场偏向大市值成长修复，广度尚不足以证明全面风险释放。"
-        },
-        "liquidity": {
-          "text": "↑ 风险定价变化",
-          "basis": "日报原文",
-          "evidence": "2026-11-30美国现金盘：标普500 7,344.73（+0.65%），纳指 24,479.21（+1.45%），道指 50,823.73（+0.10%），Russell 2000 2,751.26（+0.03%），VIX 21.96。 科技价格连续回升不等于全产业链的现金流改善；需验证真实融资条款、收入兑现及资金用途，不把报价复苏当作资本投入完成。"
-        },
-        "geopolitics": {
-          "text": "→ 供需与政策事件风险",
-          "basis": "日报原文",
-          "evidence": "11月30日Brent换月；到期的1月约95.66与2月较活跃合约90.44不能直接相减为当日跌幅。采用Reuters所报道的2月合约口径，WTI为82.40。"
-        }
-      }
-    },
     {
       "date": "2026-12-02",
       "source_mode": "native_daily",
@@ -3331,6 +3237,100 @@
           "evidence": "29日Reuters及WSJ报道海湾船舶遇袭与伊朗谈判条件；Reuters报道古巴断交及国际回应，原油结算下跌。"
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "source_mode": "native_daily",
+      "regime_code": "risk_off",
+      "regime_label": "Risk-Off / 鹰派政策路径与年末权益风险溢价",
+      "dominant_theme_id": "fed_policy_path",
+      "signals": {
+        "growth": "→",
+        "inflation": "↕",
+        "rates": "↓",
+        "earnings": "↓",
+        "liquidity": "↕",
+        "geopolitics": "↑"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "fed_policy_path",
+          "theme_label": "Fed Policy Path",
+          "category": "central_banks_fiscal",
+          "title": "联储12月会议纪要｜进一步紧缩路径与通胀风险",
+          "evidence": "12月8—9日FOMC会议纪要30日正式发布。全部与会者支持当时加息25bp至4.00%—4.25%；多数认为通胀回归2%的进展停滞，几乎所有与会者认为基准前景下继续上调利率可能适宜，少数讨论更大幅度调整的条件。",
+          "market_bias": "risk_off",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "通胀持续性与政策预期→短端利率路径→企业融资和折现率→权益估值与信用风险溢价",
+          "confirmation": "观察未来数据公布后短端利率、信用价格与科技相对表现是否持续共振，区分纪要信息与年末流动性。",
+          "invalidation": "若通胀实际数据显著缓和、短端下行且信用与权益广度同步改善，则减弱紧缩风险主导的判断。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "energy_inflation",
+          "theme_label": "Energy Inflation",
+          "category": "geopolitics_energy",
+          "title": "美国原油库存超预期上升｜能源通胀代理降温",
+          "evidence": "EIA截至12月25日当周商业原油库存约增加500万桶至4.283亿桶，而Reuters调查预期减少210万桶；炼厂利用率由98.2%降至97.3%，出口放缓。Brent、WTI期货30日分别收87.03及76.36美元。",
+          "market_bias": "mixed",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "商业库存与加工出口→原油现货和期货价格→投入成本及通胀预期→利率与行业相对收益",
+          "confirmation": "核对下一期EIA库存、炼厂运行及同交割月结算，观察能源股与非能源行业是否持续分化。",
+          "invalidation": "若持续的实物运输中断使库存转为快速下降且同合约油价回升，则撤销库存主导的短期降温判断。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "红海航运风险更新｜沙特能源供应尾部风险",
+          "evidence": "12月30日Reuters及Anadolu援引UKMTO称沙特红海炼厂附近一艘油轮受到不明物体袭击，船员安全且未发现环境影响。沙特方面确认区域安全事件，但有关其他设施受损的声明未获全面确认。尚无可靠证据证明出口全面中断。",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "海事风险与保险成本→能源实际装运及供应预期→油价与通胀风险→全球融资和权益风险溢价",
+          "confirmation": "跟踪经独立确认的装运、保险价格和出口量，以及同合约原油结算能否持续上升。",
+          "invalidation": "若航运持续正常、没有新增可证实的设施损害且油价继续承压，则降低持续能源供给冲击判断。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "→ 新增增长硬数据待验证",
+          "basis": "日报原文",
+          "evidence": "12月8—9日联储会议判断活动仍强、劳动力市场大致平衡；中国11月制造业PMI 49.4，新订单49.4，12月值计划31日09:30公布。"
+        },
+        "inflation": {
+          "text": "↕ 政策通胀风险与油价分化",
+          "basis": "日报原文",
+          "evidence": "30日公布的纪要显示多数与会者认为通胀回落进展停滞；截至25日当周商业原油库存增加约500万桶，Brent期货30日跌2.62%。"
+        },
+        "rates": {
+          "text": "↓ 现货曲线短端小幅回落",
+          "basis": "日报原文",
+          "evidence": "财政部30日2Y 4.83%（-2bp），10Y 5.06%（-1bp），30Y 5.47%（+1bp）；会议目标区间4.00%—4.25%。"
+        },
+        "earnings": {
+          "text": "↓ 科技及广度市场代理走弱",
+          "basis": "日报原文",
+          "evidence": "30日纳指-0.83%、Russell 2000 -1.53%，Alphabet约-1.2%、Nvidia约-2.5%；AP报道约86%的标普成份股下跌。"
+        },
+        "liquidity": {
+          "text": "↕ 隐波升高、信用尚滞后",
+          "basis": "日报原文",
+          "evidence": "VIX 30日16.82（+8.17%）；高收益OAS最新29日3.51%，28日3.52%，30日信用值尚未发布。"
+        },
+        "geopolitics": {
+          "text": "↑ 红海航运事件增加",
+          "basis": "日报原文",
+          "evidence": "30日Reuters和Anadolu援引英国海事机构报道沙特红海炼厂附近油轮遇袭，船员安全，未发现环境影响；更广泛袭击声明尚未全部获独立确认。"
+        }
+      }
     }
   ],
   "regime_transitions": [
@@ -3425,32 +3425,32 @@
       ]
     },
     {
-      "theme_id": "energy_inflation",
-      "theme_label": "Energy Inflation",
+      "theme_id": "geopolitics_energy",
+      "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
       "days_in_top3": 13,
-      "best_rank": 2,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-18",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "供应风险增加燃料成本。运费与炼化价差改变终端燃料价格，进而影响运输企业利润率。",
+      "best_rank": 1,
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-31",
+      "latest_rank": 3,
+      "state": "Persistent",
+      "latest_transmission": "海事风险与保险成本→能源实际装运及供应预期→油价与通胀风险→全球融资和权益风险溢价",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
       ]
     },
     {
-      "theme_id": "geopolitics_energy",
-      "theme_label": "Geopolitics / Energy",
+      "theme_id": "energy_inflation",
+      "theme_label": "Energy Inflation",
       "category": "geopolitics_energy",
-      "days_in_top3": 12,
-      "best_rank": 1,
-      "first_seen": "2026-12-13",
-      "last_seen": "2026-12-29",
-      "latest_rank": null,
+      "days_in_top3": 13,
+      "best_rank": 2,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-31",
+      "latest_rank": 2,
       "state": "Persistent",
-      "latest_transmission": "冲突→外交与旅行风险→保险与需求预期→权益、美元及信用风险溢价",
+      "latest_transmission": "商业库存与加工出口→原油现货和期货价格→投入成本及通胀预期→利率与行业相对收益",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3460,9 +3460,9 @@
       "theme_id": "market_structure",
       "theme_label": "Market Structure",
       "category": "market_structure",
-      "days_in_top3": 11,
+      "days_in_top3": 10,
       "best_rank": 1,
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-03",
       "last_seen": "2026-12-20",
       "latest_rank": null,
       "state": "Resolved",
@@ -3480,7 +3480,7 @@
       "best_rank": 1,
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-30",
-      "latest_rank": 2,
+      "latest_rank": null,
       "state": "Persistent",
       "latest_transmission": "国债需求偏弱→长端收益率上行→融资成本及折现率增加→久期权益与信用承压",
       "source_modes": [
@@ -3495,7 +3495,7 @@
       "best_rank": 1,
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-30",
-      "latest_rank": 1,
+      "latest_rank": null,
       "state": "Escalating",
       "latest_transmission": "安全事件→知识产权与防护成本→潜在竞争优势及利润率→科技估值与融资溢价",
       "source_modes": [
@@ -3511,7 +3511,7 @@
       "best_rank": 1,
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-30",
-      "latest_rank": 3,
+      "latest_rank": null,
       "state": "Escalating",
       "latest_transmission": "房价及抵押融资成本→家庭财富与住宅投资→消费、增长和银行信用预期→周期资产",
       "source_modes": [
@@ -3537,13 +3537,13 @@
       "theme_id": "fed_policy_path",
       "theme_label": "Fed Policy Path",
       "category": "central_banks_fiscal",
-      "days_in_top3": 2,
+      "days_in_top3": 3,
       "best_rank": 1,
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-10",
-      "latest_rank": null,
-      "state": "Resolved",
-      "latest_transmission": "权重股→指数→风险偏好。市值权重放大龙头波动，进而影响被动组合的净值。",
+      "last_seen": "2026-12-31",
+      "latest_rank": 1,
+      "state": "Persistent",
+      "latest_transmission": "通胀持续性与政策预期→短端利率路径→企业融资和折现率→权益估值与信用风险溢价",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3580,65 +3580,69 @@
       ]
     },
     {
-      "theme_id": "china_industrial_policy",
-      "theme_label": "China Industrial Policy",
-      "category": "china_trade_policy",
+      "theme_id": "earnings_ai_semis",
+      "theme_label": "Earnings / AI / Semiconductors",
+      "category": "earnings_ai_semis",
       "days_in_top3": 1,
-      "best_rank": 2,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "best_rank": 3,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "latest_rank": null,
       "state": "Resolved",
-      "latest_transmission": "宏观实际数据与预期差→短端政策路径→长端期限溢价→美元融资与风险资产",
+      "latest_transmission": "长期电力需求→购电协议与项目可行性→电网及发电资本开支→成本回收与科技资产盈利质量",
       "source_modes": [
-        "reconstructed_daily"
+        "native_daily"
       ]
     }
   ],
   "cross_asset_confirmation": {
-    "theme_id": "ai_earnings",
-    "theme_label": "AI / Earnings",
-    "as_of": "2026-12-30",
+    "theme_id": "fed_policy_path",
+    "theme_label": "Fed Policy Path",
+    "as_of": "2026-12-31",
     "confirming": [
       {
         "series_id": "NASDAQCOM",
         "label": "Nasdaq Composite",
-        "as_of": "2026-12-29",
+        "as_of": "2026-12-30",
         "source_mode": "native_daily",
-        "change": "-0.61%"
-      },
-      {
-        "series_id": "SP500",
-        "label": "S&P 500",
-        "as_of": "2026-12-29",
-        "source_mode": "native_daily",
-        "change": "-0.34%"
-      },
-      {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-29",
-        "source_mode": "native_daily",
-        "change": "+0.78%"
+        "change": "-0.83%"
       }
     ],
-    "diverging": [],
-    "unavailable": [],
+    "diverging": [
+      {
+        "series_id": "DGS2",
+        "label": "US 2Y Treasury Yield",
+        "as_of": "2026-12-30",
+        "source_mode": "native_daily",
+        "change": "-2bp"
+      },
+      {
+        "series_id": "DGS10",
+        "label": "US 10Y Treasury Yield",
+        "as_of": "2026-12-30",
+        "source_mode": "native_daily",
+        "change": "-1bp"
+      }
+    ],
+    "unavailable": [
+      {
+        "series_id": "DTWEXBGS",
+        "label": "Broad Trade-Weighted USD",
+        "as_of": null,
+        "reason": "观测日期无法核实"
+      }
+    ],
     "expectation_basis": "Explicit leading catalyst: Bearish / 偏空",
-    "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。",
-    "what_would_flip_it": "若公司确认影响局限、业务和成本指引稳定，且科技相对收益修复，则降低事件风险权重。"
+    "interpretation_note": "1 项资产方向与当前主线一致，2 项出现背离；不是因果证明。 1 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
+    "what_would_flip_it": "若通胀实际数据显著缓和、短端下行且信用与权益广度同步改善，则减弱紧缩风险主导的判断。"
   },
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
       "unit": "Index",
-      "source": "Nasdaq, Inc. via FRED · 最新 AP",
+      "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 24800.05
-        },
         {
           "date": "2026-12-02",
           "value": 24689.01
@@ -3713,23 +3717,16 @@
         },
         {
           "date": "2026-12-29",
-          "value": 24936.33,
-          "source_url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-          "verified_on": "2026-12-30",
-          "provider": "AP"
+          "value": 24936.33
         }
       ]
     },
     "SP500": {
       "label": "S&P 500",
       "unit": "Index",
-      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
+      "source": "S&P Dow Jones Indices via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 7404.2
-        },
         {
           "date": "2026-12-02",
           "value": 7401.26
@@ -3804,23 +3801,16 @@
         },
         {
           "date": "2026-12-29",
-          "value": 7393.4,
-          "source_url": "https://apnews.com/article/a258be904578b15928e8122c9aebd531",
-          "verified_on": "2026-12-30",
-          "provider": "AP"
+          "value": 7393.4
         }
       ]
     },
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
+      "source": "CBOE via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 19.08
-        },
         {
           "date": "2026-12-02",
           "value": 18.21
@@ -3895,23 +3885,16 @@
         },
         {
           "date": "2026-12-29",
-          "value": 15.55,
-          "source_url": "https://au.finance.yahoo.com/quote/%5EVIX/history/",
-          "verified_on": "2026-12-30",
-          "provider": "Cboe 16:15 EST / Yahoo daily close"
+          "value": 15.55
         }
       ]
     },
     "DGS2": {
       "label": "US 2Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 4.84
-        },
         {
           "date": "2026-12-02",
           "value": 4.86
@@ -3986,23 +3969,16 @@
         },
         {
           "date": "2026-12-29",
-          "value": 4.85,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "verified_on": "2026-12-30",
-          "provider": "US Treasury"
+          "value": 4.85
         }
       ]
     },
     "DGS10": {
       "label": "US 10Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 5.06
-        },
         {
           "date": "2026-12-02",
           "value": 5.07
@@ -4077,10 +4053,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 5.07,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "verified_on": "2026-12-30",
-          "provider": "US Treasury"
+          "value": 5.07
         }
       ]
     },
@@ -4090,10 +4063,6 @@
       "source": "U.S. EIA via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 98.28
-        },
         {
           "date": "2026-12-02",
           "value": 101.81
@@ -4153,6 +4122,18 @@
         {
           "date": "2026-12-22",
           "value": 93.05
+        },
+        {
+          "date": "2026-12-23",
+          "value": 90.23
+        },
+        {
+          "date": "2026-12-24",
+          "value": 90.11
+        },
+        {
+          "date": "2026-12-29",
+          "value": 88.09
         }
       ]
     },
@@ -4162,10 +4143,6 @@
       "source": "Federal Reserve via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-01",
-          "value": 124.3031
-        },
         {
           "date": "2026-12-02",
           "value": 124.4114
@@ -4243,10 +4220,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-12-01",
-          "value": 3.51
-        },
-        {
           "date": "2026-12-02",
           "value": 3.48
         },
@@ -4317,6 +4290,10 @@
         {
           "date": "2026-12-28",
           "value": 3.52
+        },
+        {
+          "date": "2026-12-29",
+          "value": 3.51
         }
       ]
     }
@@ -4329,10 +4306,12 @@
   },
   "monthly_coverage": {
     "month": "2026-12",
-    "through": "2026-12-30",
-    "expected_days": 30,
+    "through": "2026-12-31",
+    "expected_days": 31,
     "present_days": 30,
-    "missing_dates": [],
+    "missing_dates": [
+      "2026-12-01"
+    ],
     "unclassified_dates": [
       "2026-12-03",
       "2026-12-04"
@@ -4360,38 +4339,39 @@
       "2026-12-26",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "note": "Calendar coverage, editorial provenance and underlying-provider freshness are separate; price proxies do not restore missing original judgments."
   },
   "series_freshness": {
     "NASDAQCOM": {
       "last_observation": "2026-12-29",
-      "source": "Nasdaq, Inc. via FRED · 最新 AP",
+      "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
       "last_observation": "2026-12-29",
-      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
+      "source": "S&P Dow Jones Indices via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
       "last_observation": "2026-12-29",
-      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
+      "source": "CBOE via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
       "last_observation": "2026-12-29",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
       "last_observation": "2026-12-29",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DCOILBRENTEU": {
-      "last_observation": "2026-12-22",
+      "last_observation": "2026-12-29",
       "source": "U.S. EIA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
@@ -4401,7 +4381,7 @@
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "BAMLH0A0HYM2": {
-      "last_observation": "2026-12-28",
+      "last_observation": "2026-12-29",
       "source": "ICE BofA via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     }
