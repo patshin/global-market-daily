@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-31",
+  "retrieved_at": "2026-12-31T09:04:02+08:00",
+  "sources": [
+    {
+      "id": "S01",
+      "source_name": "AP",
+      "source_title": "美国12月30日四大股指收盘",
+      "source_url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "股指收盘、日变动",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S02",
+      "source_name": "AP",
+      "source_title": "12月22日美国股指收盘",
+      "source_url": "https://apnews.com/article/81b7338f9b46570a9ce82b7cd2427304",
+      "published_at": "2026-12-22",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "五交易日比较",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S03",
+      "source_name": "Reuters",
+      "source_title": "美股收盘及AI投资风险",
+      "source_url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "权益交叉核对",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S04",
+      "source_name": "Federal Reserve",
+      "source_title": "December 8–9 FOMC minutes",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "会议纪要原文与政策路径",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S05",
+      "source_name": "Reuters",
+      "source_title": "Fed December meeting minutes",
+      "source_url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "纪要独立核对",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S06",
+      "source_name": "U.S. Treasury",
+      "source_title": "Daily Treasury par yield curve rates",
+      "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "22、29、30日CMT",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S07",
+      "source_name": "Yahoo Finance / Cboe",
+      "source_title": "VIX historical prices",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "VIX 22、29、30日收盘",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S08",
+      "source_name": "Reuters",
+      "source_title": "Oil settlement and US stocks",
+      "source_url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "原油结算及库存",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S09",
+      "source_name": "WSJ",
+      "source_title": "U.S. crude oil stockpiles",
+      "source_url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "库存交叉验证",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S10",
+      "source_name": "EIA",
+      "source_title": "Weekly Petroleum Status Report",
+      "source_url": "https://www.eia.gov/petroleum/supply/weekly/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "官方周报发布日期",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S11",
+      "source_name": "Reuters",
+      "source_title": "Saudi maritime incident and official response",
+      "source_url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "区分确认事件和各方声明",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S12",
+      "source_name": "Anadolu Agency",
+      "source_title": "UKMTO report on tanker incident",
+      "source_url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "航运事件独立核对",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S13",
+      "source_name": "FRED / ICE",
+      "source_title": "US High Yield OAS table",
+      "source_url": "https://fred.stlouisfed.org/data/BAMLH0A0HYM2",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "21、28、29日信用利差",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S14",
+      "source_name": "FRED / Federal Reserve",
+      "source_title": "Broad dollar index table",
+      "source_url": "https://fred.stlouisfed.org/data/DTWEXBGS",
+      "published_at": "2026-12-28",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "17、23、24日广义美元",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S15",
+      "source_name": "FRED / EIA",
+      "source_title": "Brent spot table",
+      "source_url": "https://fred.stlouisfed.org/data/DCOILBRENTEU",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "18、24、29日Brent现货",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S16",
+      "source_name": "国家统计局",
+      "source_title": "2026年统计数据发布日历",
+      "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html",
+      "published_at": "2025-12-26",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "12月31日PMI日程",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S17",
+      "source_name": "国家统计局",
+      "source_title": "2026年11月中国采购经理指数运行情况",
+      "source_url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "published_at": "2026-11-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "PMI前值及分项",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S18",
+      "source_name": "Reuters",
+      "source_title": "全球市场与联储纪要",
+      "source_url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "跨资产收盘及欧洲市场",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S19",
+      "source_name": "Reuters",
+      "source_title": "Canada TSX close",
+      "source_url": "https://www.reuters.com/markets/europe/canada-futures-flat-investors-await-fed-minutes-2026-12-30/",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "加拿大市场",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S20",
+      "source_name": "AP",
+      "source_title": "Wall Street year-end selloff",
+      "source_url": "https://apnews.com/article/0251181728131a5f5d53b2f2fbecf9ad",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "市场广度、成交清淡及科技价格代理",
+      "tier": "Press",
+      "confidence": "High"
+    },
+    {
+      "id": "S21",
+      "source_name": "DAX Futures",
+      "source_title": "World markets December 30 close",
+      "source_url": "https://daxfutures.org/world-markets/",
+      "published_at": "2026-12-31",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "亚洲及欧洲收盘快照",
+      "tier": "Market Data",
+      "confidence": "Medium"
+    },
+    {
+      "id": "S22",
+      "source_name": "FRED",
+      "source_title": "DGS2 latest observation",
+      "source_url": "https://fred.stlouisfed.org/series/DGS2",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "FRED两年期发布时滞",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S23",
+      "source_name": "FRED",
+      "source_title": "DGS10 latest observation",
+      "source_url": "https://fred.stlouisfed.org/series/DGS10",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "FRED十年期发布时滞",
+      "tier": "Primary",
+      "confidence": "High"
+    },
+    {
+      "id": "S24",
+      "source_name": "CEO Economy",
+      "source_title": "December 30 market close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+      "published_at": "2026-12-30",
+      "retrieved_at": "2026-12-31T09:04:02+08:00",
+      "used_for": "VIX和股指独立核对",
+      "tier": "Press",
+      "confidence": "High"
+    }
+  ]
+}

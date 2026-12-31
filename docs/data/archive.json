@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-30T09:05:08+08:00",
+  "updated_at": "2026-12-31T09:04:02+08:00",
   "entries": [
+    {
+      "schema_version": "1.1.0",
+      "date": "2026-12-31",
+      "thesis": "年末权益风险溢价上升与联储进一步紧缩讨论构成主要估值约束，但短端收益率回落、原油库存增加及较早的信用数据不支持单一通胀冲击解释。",
+      "dominant_narrative": "12月30日美股四大指数连续回落，标普收7331.44（-0.84%），纳指24729.82（-0.83%），小盘Russell 2000跌1.53%，VIX升至16.82。美联储12月8—9日会议纪要正式公布，几乎所有与会者预计基准情景下进一步加息可能适宜；这不是新的利率决议。财政部30日2Y降2bp至4.83%，10Y降1bp至5.06%，30Y反升1bp至5.47%。截至25日当周原油库存意外增加约500万桶，Brent及WTI期货结算下跌；红海海事事件提高尾部风险，但尚未证实广泛供应中断。信用OAS最新29日3.51%，不能替代30日信用反应。关注中国12月PMI，北京时间09:30待公布。",
+      "sources_path": "data/sources/2026-12-31.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2026-12-31T09:04:02+08:00",
+      "overall_regime": "Risk-Off / 鹰派政策路径与年末权益风险溢价",
+      "publication_cycle": "morning",
+      "report_path": "reports/2026/12/2026-12-31.md",
+      "daily_json_path": "data/daily/2026-12-31.json"
+    },
     {
       "schema_version": "1.1.0",
       "date": "2026-12-30",
