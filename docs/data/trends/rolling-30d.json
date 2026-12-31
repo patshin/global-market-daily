@@ -3640,7 +3640,7 @@
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
       "unit": "Index",
-      "source": "Nasdaq, Inc. via FRED",
+      "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "kind": "price",
       "points": [
         {
@@ -3718,13 +3718,17 @@
         {
           "date": "2026-12-29",
           "value": 24936.33
+        },
+        {
+          "date": "2026-12-30",
+          "value": 24729.82
         }
       ]
     },
     "SP500": {
       "label": "S&P 500",
       "unit": "Index",
-      "source": "S&P Dow Jones Indices via FRED",
+      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
       "kind": "price",
       "points": [
         {
@@ -3802,13 +3806,17 @@
         {
           "date": "2026-12-29",
           "value": 7393.4
+        },
+        {
+          "date": "2026-12-30",
+          "value": 7331.44
         }
       ]
     },
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED",
+      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
       "kind": "price",
       "points": [
         {
@@ -3865,7 +3873,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17.0
+          "value": 17
         },
         {
           "date": "2026-12-22",
@@ -3886,13 +3894,17 @@
         {
           "date": "2026-12-29",
           "value": 15.55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 16.82
         }
       ]
     },
     "DGS2": {
       "label": "US 2Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
         {
@@ -3970,13 +3982,17 @@
         {
           "date": "2026-12-29",
           "value": 4.85
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4.83
         }
       ]
     },
     "DGS10": {
       "label": "US 10Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
         {
@@ -4054,6 +4070,10 @@
         {
           "date": "2026-12-29",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.06
         }
       ]
     },
@@ -4346,28 +4366,28 @@
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-29",
-      "source": "Nasdaq, Inc. via FRED",
+      "last_observation": "2026-12-30",
+      "source": "Nasdaq, Inc. via FRED · 最新 AP",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
-      "last_observation": "2026-12-29",
-      "source": "S&P Dow Jones Indices via FRED",
+      "last_observation": "2026-12-30",
+      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-29",
-      "source": "CBOE via FRED",
+      "last_observation": "2026-12-30",
+      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-29",
-      "source": "Federal Reserve H.15 via FRED",
+      "last_observation": "2026-12-30",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-29",
-      "source": "Federal Reserve H.15 via FRED",
+      "last_observation": "2026-12-30",
+      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DCOILBRENTEU": {
