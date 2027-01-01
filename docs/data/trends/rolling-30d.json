@@ -3621,14 +3621,14 @@
       {
         "series_id": "DCOILBRENTEU",
         "label": "Brent",
-        "as_of": "2026-12-29",
-        "reason": "最近可靠观测早于当前事件；仅作基线，不计入印证或背离。"
+        "as_of": null,
+        "reason": "观测日期无法核实"
       },
       {
         "series_id": "DTWEXBGS",
         "label": "Broad Trade-Weighted USD",
-        "as_of": "2026-12-24",
-        "reason": "最近可靠观测早于当前事件；仅作基线，不计入印证或背离。"
+        "as_of": null,
+        "reason": "观测日期无法核实"
       }
     ],
     "expectation_basis": "Explicit leading catalyst: Bearish / 偏空",
@@ -3639,7 +3639,7 @@
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
       "unit": "Index",
-      "source": "Nasdaq, Inc. via FRED · 最新 AP",
+      "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
         {
@@ -3717,20 +3717,13 @@
         {
           "date": "2026-12-30",
           "value": 24729.82
-        },
-        {
-          "date": "2026-12-31",
-          "value": 24493.17,
-          "source_url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
-          "verified_on": "2027-01-01",
-          "provider": "AP"
         }
       ]
     },
     "SP500": {
       "label": "S&P 500",
       "unit": "Index",
-      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
+      "source": "S&P Dow Jones Indices via FRED",
       "kind": "price",
       "points": [
         {
@@ -3808,20 +3801,13 @@
         {
           "date": "2026-12-30",
           "value": 7331.44
-        },
-        {
-          "date": "2026-12-31",
-          "value": 7265.61,
-          "source_url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
-          "verified_on": "2027-01-01",
-          "provider": "AP"
         }
       ]
     },
     "VIXCLS": {
       "label": "VIX",
       "unit": "Index",
-      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
+      "source": "CBOE via FRED",
       "kind": "price",
       "points": [
         {
@@ -3874,7 +3860,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17
+          "value": 17.0
         },
         {
           "date": "2026-12-22",
@@ -3899,20 +3885,13 @@
         {
           "date": "2026-12-30",
           "value": 16.82
-        },
-        {
-          "date": "2026-12-31",
-          "value": 17.69,
-          "source_url": "https://finance.yahoo.com/quote/%5EVIX/history/",
-          "verified_on": "2027-01-01",
-          "provider": "Cboe 16:15 EST / Yahoo daily close"
         }
       ]
     },
     "DGS2": {
       "label": "US 2Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
         {
@@ -3990,20 +3969,13 @@
         {
           "date": "2026-12-30",
           "value": 4.83
-        },
-        {
-          "date": "2026-12-31",
-          "value": 4.98,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=0&type=daily_treasury_yield_curve",
-          "verified_on": "2027-01-01",
-          "provider": "US Treasury"
         }
       ]
     },
     "DGS10": {
       "label": "US 10Y Treasury Yield",
       "unit": "%",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "source": "Federal Reserve H.15 via FRED",
       "kind": "yield",
       "points": [
         {
@@ -4081,13 +4053,6 @@
         {
           "date": "2026-12-30",
           "value": 5.06
-        },
-        {
-          "date": "2026-12-31",
-          "value": 5.21,
-          "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?page=0&type=daily_treasury_yield_curve",
-          "verified_on": "2027-01-01",
-          "provider": "US Treasury"
         }
       ]
     },
@@ -4345,28 +4310,28 @@
   },
   "series_freshness": {
     "NASDAQCOM": {
-      "last_observation": "2026-12-31",
-      "source": "Nasdaq, Inc. via FRED · 最新 AP",
+      "last_observation": "2026-12-30",
+      "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
-      "last_observation": "2026-12-31",
-      "source": "S&P Dow Jones Indices via FRED · 最新 AP",
+      "last_observation": "2026-12-30",
+      "source": "S&P Dow Jones Indices via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "VIXCLS": {
-      "last_observation": "2026-12-31",
-      "source": "CBOE via FRED · 最新 Cboe 16:15 EST / Yahoo daily close",
+      "last_observation": "2026-12-30",
+      "source": "CBOE via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS2": {
-      "last_observation": "2026-12-31",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "last_observation": "2026-12-30",
+      "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DGS10": {
-      "last_observation": "2026-12-31",
-      "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
+      "last_observation": "2026-12-30",
+      "source": "Federal Reserve H.15 via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "DCOILBRENTEU": {
