@@ -1421,6 +1421,13 @@
         {
           "date": "2026-12-30",
           "value": 24729.82
+        },
+        {
+          "date": "2026-12-31",
+          "value": 24493.17,
+          "source_url": "https://fred.stlouisfed.org/data/NASDAQCOM",
+          "verified_on": "2027-01-01",
+          "provider": "Nasdaq via FRED"
         }
       ]
     },
@@ -2842,6 +2849,13 @@
         {
           "date": "2026-12-30",
           "value": 7331.44
+        },
+        {
+          "date": "2026-12-31",
+          "value": 7265.61,
+          "source_url": "https://apnews.com/article/5100e06c7dfd3bae4fc2b18021c0b273",
+          "verified_on": "2027-01-01",
+          "provider": "AP"
         }
       ]
     },
@@ -4380,6 +4394,13 @@
         {
           "date": "2026-12-30",
           "value": 16.82
+        },
+        {
+          "date": "2026-12-31",
+          "value": 17.69,
+          "source_url": "https://www.cboe.com/data/quotes/vix/metrics",
+          "verified_on": "2027-01-01",
+          "provider": "Cboe"
         }
       ]
     },
@@ -5788,6 +5809,13 @@
         {
           "date": "2026-12-30",
           "value": 4.83
+        },
+        {
+          "date": "2026-12-31",
+          "value": 4.98,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2027-01-01",
+          "provider": "US Treasury"
         }
       ]
     },
@@ -7196,6 +7224,13 @@
         {
           "date": "2026-12-30",
           "value": 5.06
+        },
+        {
+          "date": "2026-12-31",
+          "value": 5.21,
+          "source_url": "https://www.treas.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+          "verified_on": "2027-01-01",
+          "provider": "US Treasury"
         }
       ]
     },
