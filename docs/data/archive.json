@@ -1,7 +1,22 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-31T09:04:02+08:00",
+  "updated_at": "2027-01-01T09:04:52+08:00",
   "entries": [
+    {
+      "schema_version": "1.1.0",
+      "date": "2027-01-01",
+      "thesis": "年末风险资产的主要约束由能源供应尾部风险与进口成本预期推升的利率压力共同构成；中国订单疲弱及美国就业数据失真使增长判断仍不宜单向外推。",
+      "dominant_narrative": "12月31日美股第四个交易日下跌，标普7265.61（-0.90%）、纳指24493.17（-0.96%）、VIX 17.69（+5.17%）。财政部固定期限2Y升15bp至4.98%、10Y升15bp至5.21%。美国讨论对伊朗进一步行动，但总统表示尚未决定；Brent、WTI期货分别报90.33及80.87美元，报道日涨7.1%及5.9%，Brent换月不能与昨日不同合约直接比较。美国精炼铜15%进口关税将于1月1日00:01 EST生效，2028年升至30%；铜价波动不等于全球铜短缺。中国12月制造业PMI 49.5，生产51.2而新订单49.3；美国截至26日初请18.8万，州系统故障限制解读。元旦休市，等待下一个真实交易时段确认冲击。",
+      "sources_path": "data/sources/2027-01-01.json",
+      "edition": "Morning Official",
+      "edition_status": "official",
+      "source_mode": "native_daily",
+      "last_updated": "2027-01-01T09:04:52+08:00",
+      "overall_regime": "Risk-Off / 能源与利率压力共振",
+      "publication_cycle": "morning",
+      "report_path": "reports/2027/01/2027-01-01.md",
+      "daily_json_path": "data/daily/2027-01-01.json"
+    },
     {
       "schema_version": "1.1.0",
       "date": "2026-12-31",
