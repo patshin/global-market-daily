@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "retrieved_for": "Global Market Daily 30D Lens",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
@@ -276,7 +276,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 23004.54
+          "value": 23004.54,
+          "source_url": "https://fred.stlouisfed.org/series/NASDAQCOM"
         },
         {
           "date": "2025-11-10",
@@ -1424,10 +1425,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 24493.17,
-          "source_url": "https://fred.stlouisfed.org/data/NASDAQCOM",
-          "verified_on": "2027-01-01",
-          "provider": "Nasdaq via FRED"
+          "value": 24493.17
         }
       ]
     },
@@ -1704,7 +1702,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 6728.8
+          "value": 6728.8,
+          "source_url": "https://fred.stlouisfed.org/series/SP500"
         },
         {
           "date": "2025-11-10",
@@ -3217,7 +3216,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 19.08
+          "value": 19.08,
+          "source_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
         },
         {
           "date": "2025-11-10",
@@ -4672,7 +4672,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 3.55
+          "value": 3.55,
+          "source_url": "https://fred.stlouisfed.org/series/DGS2"
         },
         {
           "date": "2025-11-10",
@@ -6087,7 +6088,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 4.11
+          "value": 4.11,
+          "source_url": "https://fred.stlouisfed.org/series/DGS10"
         },
         {
           "date": "2025-11-10",
@@ -7507,7 +7509,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 63.72
+          "value": 63.72,
+          "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
         },
         {
           "date": "2025-11-10",
@@ -8927,7 +8930,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 121.388
+          "value": 121.388,
+          "source_url": "https://fred.stlouisfed.org/series/DTWEXBGS"
         },
         {
           "date": "2025-11-10",
@@ -10338,7 +10342,8 @@
         },
         {
           "date": "2025-11-07",
-          "value": 3.15
+          "value": 3.15,
+          "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
         },
         {
           "date": "2025-11-10",

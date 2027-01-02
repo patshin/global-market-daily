@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2027-01-01",
-  "window_start": "2026-12-03",
-  "window_end": "2027-01-01",
+  "as_of": "2027-01-02",
+  "window_start": "2026-12-04",
+  "window_end": "2027-01-02",
   "coverage": {
     "market_sessions": 30,
-    "native_daily_days": 15,
-    "reconstructed_daily_days": 15,
+    "native_daily_days": 16,
+    "reconstructed_daily_days": 14,
     "reconstructed_days": 0,
     "partial_days": 0,
     "verified_event_days": 0,
@@ -112,133 +112,6 @@
     }
   },
   "days": [
-    {
-      "date": "2026-12-03",
-      "source_mode": "reconstructed_daily",
-      "regime_code": "unclassified",
-      "regime_label": "多数股票上涨，英伟达拖累纳指",
-      "dominant_theme_id": "market_structure",
-      "signals": {
-        "growth": "↑",
-        "inflation": "↓",
-        "rates": "↕",
-        "earnings": "↑",
-        "liquidity": "↑",
-        "geopolitics": "↑"
-      },
-      "catalysts": [
-        {
-          "rank": 1,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "美股收盘与市场广度｜权重与小盘表现分化",
-          "evidence": "标普约三分之二成分股上涨。英伟达因国会质询争议承压，道指与小盘反向走高。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；Nasdaq Composite 24,689.01（日变动 -0.45%）；Russell 2000 2,781.24（日变动 +0.55%）。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "权重股拖累市值加权指数。市值权重放大龙头波动，进而影响被动组合的净值。",
-          "confirmation": "纳指继续跑输小盘。下一交易日观察上述信号能否延续。对照罗素2000和纳指的相对涨跌幅，区分行业轮动与普遍重估。",
-          "invalidation": "纳指转为领涨。若出现这一反向信号，应重新评估原判断。少数高权重股足以改变大盘方向，小盘股相对表现能帮助判断资金是否扩大配置范围。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 2,
-          "theme_id": "global_duration",
-          "theme_label": "Global Duration / Term Premium",
-          "category": "inflation_rates",
-          "title": "美国利率与融资条件｜短端利差变化",
-          "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。同期市场观察，US T-Bill 4W (coupon equivalent) 4.20%（日变动 +0bp）；US T-Bill 6W (coupon equivalent) 4.21%（日变动 -1bp）；US T-Bill 8W (coupon equivalent) 4.20%（日变动 +0bp）。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "再融资成本上升压低估值。基准利率改变融资成本，并通过折现率影响远期盈利的现值。",
-          "confirmation": "一年期相对13周走高。下一交易日观察上述信号能否延续。比较不同期限收益率变动，检验短端定价能否传至长期融资成本。",
-          "invalidation": "利差持续收窄。若出现这一反向信号，应重新评估原判断。短债对政策路径敏感，长期收益率还包含期限溢价，两端分化时不能直接推断下一次议息结果。",
-          "source_mode": "reconstructed_daily"
-        },
-        {
-          "rank": 3,
-          "theme_id": "market_structure",
-          "theme_label": "Market Structure",
-          "category": "market_structure",
-          "title": "期权市场与风险偏好｜波动率重估",
-          "evidence": "CBOE VIX 18.38（-0.88点）。波动率回落与多数成分股上涨一致，纳指下跌更像权重压力。同期市场观察，S&P 500 7,401.26（日变动 -0.04%）；CBOE VIX 18.38（日变动 -0.88点）。",
-          "market_bias": "mixed",
-          "importance_level": 4,
-          "importance": "★★★★",
-          "transmission": "保护成本上升加大减仓压力。对冲需求改变期权溢价，影响持有股票组合的保护成本。",
-          "confirmation": "VIX突破22并维持。下一交易日观察上述信号能否延续。将隐含波动与标普实际振幅对照，判断保护成本是否持续变化。",
-          "invalidation": "VIX回落至18以下。若出现这一反向信号，应重新评估原判断。隐含波动反映保护性期权的定价，方向与现货不一定相反，单日变化无法识别实际资金流向。",
-          "source_mode": "reconstructed_daily"
-        }
-      ],
-      "signal_context": {
-        "growth": {
-          "text": "就业增长代理 · ADP月报",
-          "basis": "历史补证 · 发布 2026-12-02",
-          "evidence": "11月美国私营就业净增7.6万人，10月修订后为6.7万人。仅反映私营就业，官方非农尚未公布。",
-          "original": "待公布",
-          "supplemented": true,
-          "title": "ADP · November 2026 National Employment Report",
-          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
-          "related": []
-        },
-        "inflation": {
-          "text": "价格压力代理 · ISM月报",
-          "basis": "历史补证 · 发布 2026-12-01",
-          "evidence": "11月制造业购进价格指数从75.2降至70.2。价格仍在上涨，涨价范围收窄。",
-          "original": "待核",
-          "supplemented": true,
-          "title": "ISM · Manufacturing PMI, November 2026",
-          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/november/",
-          "related": []
-        },
-        "rates": {
-          "text": "期限分化",
-          "basis": "日报原文",
-          "evidence": "52周券收益率4.72%（+3bp），较13周券高40bp。一年期升幅超过13周，较长锁定期的资金成本上升。"
-        },
-        "earnings": {
-          "text": "盈利预期修正 · FactSet周报 11-20",
-          "basis": "历史补证 · 发布 2026-11-20",
-          "evidence": "标普500成分公司2026年四季度盈利同比增速预期从上期28.3%调整至28.9%。比较相邻两期周报，11月27日停刊。按报告标注日期，未提供发布时分。",
-          "original": "盈利预测未核",
-          "supplemented": true,
-          "title": "FactSet · Earnings Insight 11-20",
-          "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf",
-          "related": [
-            "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
-          ]
-        },
-        "liquidity": {
-          "text": "美元隔夜融资代理 · SOFR减IORB，非资金流向",
-          "basis": "历史补证 · 发布 2026-12-02",
-          "evidence": "12月1日SOFR为4.02%，同期准备金利率为3.90%。两者之差由上个交易日+13bp变为+12bp。利差扩大对应融资趋紧，收窄对应趋松。周末显示最近已发布读数。",
-          "original": "波动代理",
-          "supplemented": true,
-          "title": "纽约联储 / FRED · SOFR 与 IORB",
-          "url": "https://fred.stlouisfed.org/data/SOFR",
-          "related": [
-            "https://fred.stlouisfed.org/data/IORB",
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
-            "https://www.newyorkfed.org/markets/reference-rates/sofr"
-          ]
-        },
-        "geopolitics": {
-          "text": "当期事件影响 · 新增风险，非连续风险指数",
-          "basis": "历史补证 · 发布 2026-12-02T19:09:00+03:00",
-          "evidence": "12月2日英国UKMTO通报，1艘液化天然气船驶出霍尔木兹海峡时遭不明弹体击中，船员安全。由出航转为遇袭，航运风险上升。",
-          "original": "待核",
-          "supplemented": true,
-          "title": "LNG tanker struck in Hormuz strait: maritime agency",
-          "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
-          "related": [
-            "https://www.reuters.com/world/middle-east/lng-tanker-hit-by-projectile-strait-hormuz-ukmto-says-2026-12-02/"
-          ]
-        }
-      }
-    },
     {
       "date": "2026-12-04",
       "source_mode": "reconstructed_daily",
@@ -3331,6 +3204,100 @@
           "evidence": "30日官员讨论，31日Axios报道总统否认已作决定；31日两种原油期货结算明显反弹。"
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "source_mode": "native_daily",
+      "regime_code": "event_risk",
+      "regime_label": "Event Risk / 假期军事升级与贸易成本尾险",
+      "dominant_theme_id": "geopolitics_energy",
+      "signals": {
+        "growth": "↓",
+        "inflation": "↑",
+        "rates": "→",
+        "earnings": "↕",
+        "liquidity": "→",
+        "geopolitics": "↑"
+      },
+      "catalysts": [
+        {
+          "rank": 1,
+          "theme_id": "geopolitics_energy",
+          "theme_label": "Geopolitics / Energy",
+          "category": "geopolitics_energy",
+          "title": "美以确认新一轮对伊朗行动｜能源供应尾部风险升级",
+          "evidence": "1月1日晚美国总统公开确认对伊朗采取新一轮军事行动，美联社独立报道美以联合行动；英国外交部已因安全情势暂时撤出在伊朗人员。新增能源出口实际损失及持续时间尚无法可靠确认。",
+          "market_bias": "risk_off",
+          "importance_level": 5,
+          "importance": "★★★★★",
+          "transmission": "地区紧张及运输风险→能源供应预期与运费→通胀预期和融资成本→权益及信用风险溢价",
+          "confirmation": "下一有效交易时段核对同交割月油价、实物运输和风险价格；若油价与隐波持续上升则加强判断。",
+          "invalidation": "若正式外交进展限制升级且实物流量未恶化、能源溢价回落，需减弱持续成本冲击的情景权重。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 2,
+          "theme_id": "china_trade_policy",
+          "theme_label": "China / Trade / Industrial Policy",
+          "category": "china_trade_policy",
+          "title": "美国提高加拿大汽车关税安排｜北美产业链成本再定价",
+          "evidence": "白宫12月31日发布汽车关税事实说明，将加拿大乘用车税率由25%提高至35%，核心汽车零件适用35%；符合USMCA优惠条件的产品按非美国成分征税，生效须等待商务部在联邦公报刊发通知后一周内。",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "进口关税和合规成本→北美跨境汽车供应链→制造利润、终端价格与区域货币",
+          "confirmation": "关注联邦公报正式通知、USMCA非美成分执行说明及汽车企业披露，验证成本是否实际转嫁。",
+          "invalidation": "若生效安排延后、实质豁免扩大或双方达成缓解协议，需降低短期利润及价格冲击预期。",
+          "source_mode": "native_daily"
+        },
+        {
+          "rank": 3,
+          "theme_id": "china_trade_policy",
+          "theme_label": "China / Trade / Industrial Policy",
+          "category": "china_trade_policy",
+          "title": "中国明确反制网联汽车法案｜汽车经营量与准入分化",
+          "evidence": "中国商务部1月1日中午就美国网联汽车安全法案答记者问，明确称将采取反制措施但具体条款待公布。同期Reuters据公司披露报道比亚迪全年约460万辆、同比近乎持平，12月同比增长15.1%。",
+          "market_bias": "risk_off",
+          "importance_level": 4,
+          "importance": "★★★★",
+          "transmission": "市场准入及政策成本→车企海外销量和定价→产业链盈利及人民币风险溢价",
+          "confirmation": "关注商务部反制清单、车企正式公告及后续汽车行业相对表现，验证市场准入变化和盈利预期。",
+          "invalidation": "若反制范围较窄、海外本地化生产及订单持续改善且利润率未受损，则下调产业链冲击判断。",
+          "source_mode": "native_daily"
+        }
+      ],
+      "signal_context": {
+        "growth": {
+          "text": "↓ 汽车贸易阻力增加",
+          "basis": "日报原文",
+          "evidence": "1月1日中国商务部称将适时公布反制；12月31日美方公告加拿大汽车税率25%拟升至35%。"
+        },
+        "inflation": {
+          "text": "↑ 能源及进口成本尾险",
+          "basis": "日报原文",
+          "evidence": "1月1日美以行动得到确认；12月31日Brent结算90.33美元，前一交易日涨幅报道为7.1%；铜税法定15%于1月1日生效。"
+        },
+        "rates": {
+          "text": "→ 高收益率基线未更新",
+          "basis": "日报原文",
+          "evidence": "12月31日2Y 4.98%、10Y 5.21%，较12月30日各升15bp；1月1日NYSE休市。"
+        },
+        "earnings": {
+          "text": "↕ 汽车销量与成本分化",
+          "basis": "日报原文",
+          "evidence": "比亚迪2026年销量约460万辆、同比近乎持平，12月同比增15.1%；印度Nifty IT 1月1日跌0.65%、Nifty Auto涨0.51%。"
+        },
+        "liquidity": {
+          "text": "→ 假期流动性基线未更新",
+          "basis": "日报原文",
+          "evidence": "VIX 12月31日17.69（前16.82）；高收益OAS 12月30日3.56%（29日3.51%）；印度1月1日假期交易偏薄。"
+        },
+        "geopolitics": {
+          "text": "↑ 伊朗军事升级已确认",
+          "basis": "日报原文",
+          "evidence": "1月1日美国总统确认行动，AP独立报道联合行动；英国外交部同日更新撤离人员安排。"
+        }
+      }
     }
   ],
   "regime_transitions": [
@@ -3399,6 +3366,12 @@
       "from": "Event Risk / 盈利分化、政策约束与假期错位",
       "to": "Risk-Off / 科技限制与地缘风险压制节后反弹",
       "dominant_theme_id": "ai_earnings"
+    },
+    {
+      "date": "2027-01-02",
+      "from": "Risk-Off / 能源与利率压力共振",
+      "to": "Event Risk / 假期军事升级与贸易成本尾险",
+      "dominant_theme_id": "geopolitics_energy"
     }
   ],
   "persistent_themes": [
@@ -3406,9 +3379,9 @@
       "theme_id": "global_duration",
       "theme_label": "Global Duration / Term Premium",
       "category": "inflation_rates",
-      "days_in_top3": 16,
+      "days_in_top3": 15,
       "best_rank": 1,
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-04",
       "last_seen": "2026-12-19",
       "latest_rank": null,
       "state": "Resolved",
@@ -3422,13 +3395,13 @@
       "theme_id": "geopolitics_energy",
       "theme_label": "Geopolitics / Energy",
       "category": "geopolitics_energy",
-      "days_in_top3": 14,
+      "days_in_top3": 15,
       "best_rank": 1,
       "first_seen": "2026-12-13",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "latest_rank": 1,
       "state": "Persistent",
-      "latest_transmission": "外交及运输风险→原油期货风险溢价→能源投入成本及通胀预期→收益率和权益风险溢价",
+      "latest_transmission": "地区紧张及运输风险→能源供应预期与运费→通胀预期和融资成本→权益及信用风险溢价",
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
@@ -3454,9 +3427,9 @@
       "theme_id": "market_structure",
       "theme_label": "Market Structure",
       "category": "market_structure",
-      "days_in_top3": 10,
+      "days_in_top3": 9,
       "best_rank": 1,
-      "first_seen": "2026-12-03",
+      "first_seen": "2026-12-04",
       "last_seen": "2026-12-20",
       "latest_rank": null,
       "state": "Resolved",
@@ -3474,7 +3447,7 @@
       "best_rank": 1,
       "first_seen": "2026-12-19",
       "last_seen": "2027-01-01",
-      "latest_rank": 3,
+      "latest_rank": null,
       "state": "Escalating",
       "latest_transmission": "制造业生产及订单分化→库存与企业定价能力→盈利及工业品需求→人民币和周期资产",
       "source_modes": [
@@ -3497,6 +3470,21 @@
       ]
     },
     {
+      "theme_id": "china_trade_policy",
+      "theme_label": "China / Trade / Industrial Policy",
+      "category": "china_trade_policy",
+      "days_in_top3": 6,
+      "best_rank": 1,
+      "first_seen": "2026-12-23",
+      "last_seen": "2027-01-02",
+      "latest_rank": 2,
+      "state": "Persistent",
+      "latest_transmission": "进口关税和合规成本→北美跨境汽车供应链→制造利润、终端价格与区域货币",
+      "source_modes": [
+        "native_daily"
+      ]
+    },
+    {
       "theme_id": "ai_earnings",
       "theme_label": "AI / Earnings",
       "category": "earnings_ai_semis",
@@ -3510,21 +3498,6 @@
       "source_modes": [
         "native_daily",
         "reconstructed_daily"
-      ]
-    },
-    {
-      "theme_id": "china_trade_policy",
-      "theme_label": "China / Trade / Industrial Policy",
-      "category": "china_trade_policy",
-      "days_in_top3": 5,
-      "best_rank": 1,
-      "first_seen": "2026-12-23",
-      "last_seen": "2027-01-01",
-      "latest_rank": 2,
-      "state": "Persistent",
-      "latest_transmission": "进口税率及适用范围→美国铜进口成本和地区价差→制造企业成本与利润→通胀及行业估值",
-      "source_modes": [
-        "native_daily"
       ]
     },
     {
@@ -3592,60 +3565,52 @@
   "cross_asset_confirmation": {
     "theme_id": "geopolitics_energy",
     "theme_label": "Geopolitics / Energy",
-    "as_of": "2027-01-01",
-    "confirming": [
-      {
-        "series_id": "VIXCLS",
-        "label": "VIX",
-        "as_of": "2026-12-31",
-        "source_mode": "native_daily",
-        "change": "+5.17%"
-      },
-      {
-        "series_id": "DGS10",
-        "label": "US 10Y Treasury Yield",
-        "as_of": "2026-12-31",
-        "source_mode": "native_daily",
-        "change": "+15bp"
-      },
-      {
-        "series_id": "NASDAQCOM",
-        "label": "Nasdaq Composite",
-        "as_of": "2026-12-31",
-        "source_mode": "native_daily",
-        "change": "-0.96%"
-      }
-    ],
+    "as_of": "2027-01-02",
+    "confirming": [],
     "diverging": [],
     "unavailable": [
       {
         "series_id": "DCOILBRENTEU",
         "label": "Brent",
-        "as_of": "2026-12-29",
-        "reason": "最近可靠观测早于当前事件；仅作基线，不计入印证或背离。"
+        "as_of": null,
+        "reason": "观测日期无法核实"
+      },
+      {
+        "series_id": "VIXCLS",
+        "label": "VIX",
+        "as_of": "2026-12-31",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "DGS10",
+        "label": "US 10Y Treasury Yield",
+        "as_of": "2026-12-31",
+        "reason": "观测早于事件"
+      },
+      {
+        "series_id": "NASDAQCOM",
+        "label": "Nasdaq Composite",
+        "as_of": "2026-12-31",
+        "reason": "观测早于事件"
       },
       {
         "series_id": "DTWEXBGS",
         "label": "Broad Trade-Weighted USD",
-        "as_of": "2026-12-24",
-        "reason": "最近可靠观测早于当前事件；仅作基线，不计入印证或背离。"
+        "as_of": null,
+        "reason": "观测日期无法核实"
       }
     ],
     "expectation_basis": "Explicit leading catalyst: Bearish / 偏空",
-    "interpretation_note": "3 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 2 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
-    "what_would_flip_it": "若后续无新增可核实供应冲击、油价回吐且收益率回落，应减弱能源风险溢价持续扩大的判断。"
+    "interpretation_note": "事件尚无符合时间条件的可核实市场反应。0 项资产方向与当前主线一致，0 项出现背离；不是因果证明。 5 项行情早于事件、事件尚未发生或时间无法核实，仅作观察基线，不计入印证或背离。",
+    "what_would_flip_it": "若正式外交进展限制升级且实物流量未恶化、能源溢价回落，需减弱持续成本冲击的情景权重。"
   },
   "series": {
     "NASDAQCOM": {
       "label": "Nasdaq Composite",
       "unit": "Index",
-      "source": "Nasdaq, Inc. via FRED · 最新 Nasdaq via FRED",
+      "source": "Nasdaq, Inc. via FRED",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-03",
-          "value": 24773.02
-        },
         {
           "date": "2026-12-04",
           "value": 24186.78
@@ -3720,10 +3685,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 24493.17,
-          "source_url": "https://fred.stlouisfed.org/data/NASDAQCOM",
-          "verified_on": "2027-01-01",
-          "provider": "Nasdaq via FRED"
+          "value": 24493.17
         }
       ]
     },
@@ -3733,10 +3695,6 @@
       "source": "S&P Dow Jones Indices via FRED · 最新 AP",
       "kind": "price",
       "points": [
-        {
-          "date": "2026-12-03",
-          "value": 7405.98
-        },
         {
           "date": "2026-12-04",
           "value": 7297.07
@@ -3825,10 +3783,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-12-03",
-          "value": 18.46
-        },
-        {
           "date": "2026-12-04",
           "value": 21.67
         },
@@ -3915,10 +3869,6 @@
       "source": "Federal Reserve H.15 via FRED · 最新 US Treasury",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-12-03",
-          "value": 4.86
-        },
         {
           "date": "2026-12-04",
           "value": 4.79
@@ -4007,10 +3957,6 @@
       "kind": "yield",
       "points": [
         {
-          "date": "2026-12-03",
-          "value": 5.08
-        },
-        {
           "date": "2026-12-04",
           "value": 5.01
         },
@@ -4098,10 +4044,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-12-03",
-          "value": 99.52
-        },
-        {
           "date": "2026-12-04",
           "value": 96.89
         },
@@ -4174,10 +4116,6 @@
       "kind": "price",
       "points": [
         {
-          "date": "2026-12-03",
-          "value": 124.6154
-        },
-        {
           "date": "2026-12-04",
           "value": 124.5892
         },
@@ -4245,10 +4183,6 @@
       "source": "ICE BofA via FRED",
       "kind": "yield",
       "points": [
-        {
-          "date": "2026-12-03",
-          "value": 3.48
-        },
         {
           "date": "2026-12-04",
           "value": 3.55
@@ -4326,15 +4260,15 @@
   },
   "signal_audit": {
     "cells": 180,
-    "supplemented": 56,
+    "supplemented": 51,
     "unresolved": [],
     "basis": "Historical evidence added after publication. Periodic indicators use the latest documented release, not daily changes. Date-only records use publication date, not a verified intraday timestamp."
   },
   "monthly_coverage": {
     "month": "2027-01",
-    "through": "2027-01-01",
-    "expected_days": 1,
-    "present_days": 1,
+    "through": "2027-01-02",
+    "expected_days": 2,
+    "present_days": 2,
     "missing_dates": [],
     "unclassified_dates": [],
     "unknown_signal_cells": 0,
@@ -4346,7 +4280,7 @@
   "series_freshness": {
     "NASDAQCOM": {
       "last_observation": "2026-12-31",
-      "source": "Nasdaq, Inc. via FRED · 最新 Nasdaq via FRED",
+      "source": "Nasdaq, Inc. via FRED",
       "note": "Independent provider as_of; no forward-fill or cross-instrument substitution."
     },
     "SP500": {
