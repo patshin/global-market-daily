@@ -3572,8 +3572,8 @@
       {
         "series_id": "DCOILBRENTEU",
         "label": "Brent",
-        "as_of": null,
-        "reason": "观测日期无法核实"
+        "as_of": "2026-12-29",
+        "reason": "观测早于事件"
       },
       {
         "series_id": "VIXCLS",
@@ -3596,8 +3596,8 @@
       {
         "series_id": "DTWEXBGS",
         "label": "Broad Trade-Weighted USD",
-        "as_of": null,
-        "reason": "观测日期无法核实"
+        "as_of": "2026-12-24",
+        "reason": "观测早于事件"
       }
     ],
     "expectation_basis": "Explicit leading catalyst: Bearish / 偏空",
@@ -3828,7 +3828,7 @@
         },
         {
           "date": "2026-12-21",
-          "value": 17.0
+          "value": 17
         },
         {
           "date": "2026-12-22",
