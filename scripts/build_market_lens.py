@@ -581,6 +581,9 @@ def build(refresh=True):
         display_delta=None
         # native tape parsing when possible
         asset=tape.get(aliases.get(sid,''))
+        # Match only equivalent native tape instruments, never Brent futures or DXY.
+        if not asset and sid=='DCOILBRENTEU':asset=tape.get('Brent Spot')
+        if not asset and sid=='DTWEXBGS':asset=tape.get('US Broad Dollar Index')
         if not asset and sid in ('DGS2','DGS10'):
             asset=tape.get('US '+sid[3:]+'Y')
         if asset is None and sid=='VIXCLS':asset=tape.get('CBOE VIX') or tape.get('Cboe VIX')
